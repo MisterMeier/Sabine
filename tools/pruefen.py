@@ -10,14 +10,17 @@ GROESSEN = {'ipad-quer': (1180, 820), 'ipad-hoch': (820, 1180), 'handy': (390, 8
 
 PRUEF_JS = r"""() => {
   const lum = c => { const m = c.match(/[\d.]+/g).map(Number); const [r,g,b] = m.slice(0,3).map(v => { v/=255; return v<=.03928? v/12.92 : Math.pow((v+.055)/1.055, 2.4); }); return [.2126*r+.7152*g+.0722*b, m[3]===undefined?1:m[3]]; };
-  const hg = el => { while (el) { const c = getComputedStyle(el).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c) && lum(c)[1] > .5) return c; el = el.parentElement; } return 'rgb(251,247,240)'; };
+  const kon = (a, b) => (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+  const hg = (el, textLum) => { while (el) { const st = getComputedStyle(el);
+      if (/gradient/.test(st.backgroundImage)) { const cs = (st.backgroundImage.match(/rgba?\([^)]*\)/g) || []).filter(c => lum(c)[1] > .5); if (cs.length) return cs.reduce((w, c) => kon(textLum, lum(c)[0]) < kon(textLum, lum(w)[0]) ? c : w); }
+      const c = st.backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c) && lum(c)[1] > .5) return c; el = el.parentElement; } return 'rgb(251,247,240)'; };
   const fehler = [];
   document.querySelectorAll('body *').forEach(el => {
     if (!el.offsetParent && getComputedStyle(el).position !== 'fixed') return;
     const txt = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join('');
     if (!txt) return;
     const st = getComputedStyle(el); if (st.visibility === 'hidden' || +st.opacity < .9) return;
-    const a = lum(st.color)[0], b = lum(hg(el))[0], k = (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+    const a = lum(st.color)[0], b = lum(hg(el, a))[0], k = (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
     const px = parseFloat(st.fontSize);
     if (k < 7) fehler.push(`Kontrast ${k.toFixed(1)}: "${txt.slice(0,40)}"`);
     if (px < 22 && !el.closest('#nav') && !el.closest('.klein') && !el.closest('.tag') && !el.closest('.stempel') && !el.closest('.station') && !el.closest('.hinweis,.fortschritt,.status,.zk span,.liste.klein'))

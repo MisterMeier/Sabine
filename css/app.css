@@ -267,3 +267,82 @@ input[type=text], textarea {
 .reise-kachel h3 { margin: 18px 0 6px; }
 .reise-kachel p:last-child { padding-bottom: 22px; }
 .reise-bild { display: block; aspect-ratio: 16 / 7; background-size: cover; background-position: center; }
+
+/* =====================================================================
+   Milchglas-Ebene: Glaskarten, große Rundungen, Verlauf-Heldenknopf, federnde Bewegung.
+   Nur Variablen. Schriftgrößen, Tasten (≥ 60 px) und Kontrast bleiben wie oben festgelegt.
+   ===================================================================== */
+:root {
+  --haupt: #1d4e6b; --haupt-2: #1e5775; --haupt-dunkel: #143a50; --haupt-hell: #e1eef4;
+  --akzent: #e0a100;
+  --glas: rgba(255,255,255,.72); --glas-stark: rgba(255,255,255,.9); --glas-linie: rgba(255,255,255,.9); --glas-unschaerfe: 22px;
+  --r-klein: 14px; --r-mittel: 22px; --r-gross: 30px;
+  --radius: 28px;
+  --grad-held: linear-gradient(135deg, var(--haupt-dunkel), var(--haupt-2));
+  --sch-glas: inset 0 1px 0 rgba(255,255,255,.95), 0 1px 2px rgba(20,58,80,.06), 0 14px 34px rgba(20,58,80,.12);
+  --sch-hoch: inset 0 1px 0 rgba(255,255,255,.95), 0 2px 4px rgba(20,58,80,.08), 0 24px 48px rgba(20,58,80,.2);
+  --sch-held: 0 18px 40px rgba(29,78,107,.38);
+  --anzeige: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --feder: cubic-bezier(.34,1.56,.64,1); --weich: cubic-bezier(.2,.8,.2,1);
+}
+html, body { min-height: 100%; }
+html {
+  background:
+    radial-gradient(620px 440px at 6% 8%, rgba(35,100,131,.16), transparent 70%),
+    radial-gradient(560px 480px at 94% 6%, rgba(224,161,0,.14), transparent 70%),
+    linear-gradient(160deg, #f6f3ec, #e9f0f3);
+  background-attachment: fixed;
+}
+body { background: transparent; }
+h1, h2, h3, .nav-titel, .knopf.gross { font-family: var(--anzeige); }
+h1 { font-size: 1.7em; letter-spacing: -.01em; }
+
+.kachel, .tipp, .detail {
+  background: var(--glas); border: 1px solid var(--glas-linie); border-radius: var(--r-gross);
+  box-shadow: var(--sch-glas);
+  -webkit-backdrop-filter: blur(var(--glas-unschaerfe)) saturate(1.4); backdrop-filter: blur(var(--glas-unschaerfe)) saturate(1.4);
+}
+.tipp { border-left: 1px solid var(--glas-linie); position: relative; padding-left: 28px; }
+.tipp::before { content: ""; position: absolute; left: 10px; top: 18px; bottom: 18px; width: 6px; border-radius: 6px; background: var(--warm); }
+
+/* Seitenleiste: schwebende Glasfläche, aktiver Eintrag als weiße Pille */
+#app { padding: 0; }
+#nav {
+  margin: 16px 0 16px 16px; height: calc(100dvh - 32px); top: 16px;
+  background: var(--glas); border: 1px solid var(--glas-linie); border-radius: var(--r-gross); box-shadow: var(--sch-glas);
+  -webkit-backdrop-filter: blur(var(--glas-unschaerfe)) saturate(1.4); backdrop-filter: blur(var(--glas-unschaerfe)) saturate(1.4);
+}
+#nav a { border-radius: 18px; color: var(--leise); transition: transform .22s var(--feder), background .22s var(--weich), box-shadow .22s var(--weich); }
+#nav a.aktiv { background: #fff; color: var(--text); box-shadow: 0 6px 18px rgba(20,58,80,.16); }
+#nav a.aktiv .ic { color: var(--haupt); }
+@media (max-width: 700px) {
+  #nav { margin: 0 8px max(8px, env(safe-area-inset-bottom)) 8px; height: auto; top: auto; border-radius: 26px; border-top: 1px solid var(--glas-linie); }
+}
+
+/* Tasten: Hauptknopf als Verlauf, Rest weiß, rund */
+.knopf { border-radius: 999px; border-width: 2px; transition: transform .22s var(--feder), box-shadow .22s var(--weich), background .22s var(--weich); }
+.knopf.zweit, .knopf.leise { background: var(--glas-stark); box-shadow: 0 6px 16px rgba(20,58,80,.1); }
+.knopf.haupt { background: var(--grad-held); border-color: transparent; box-shadow: 0 10px 24px rgba(29,78,107,.32); }
+.knopf.gross { border-radius: var(--r-gross); box-shadow: var(--sch-held); }
+.knopf:active, .kachel.klick:active, .bk:active { transform: scale(.96); }
+.knopf.haupt:active { background: var(--haupt-dunkel); }
+.kachel.klick { transition: transform .22s var(--feder), box-shadow .22s var(--weich); }
+@media (hover: hover) { .kachel.klick:hover { transform: translateY(-3px); box-shadow: var(--sch-hoch); } }
+
+/* Bildkarten */
+.bk { border-radius: var(--r-gross); box-shadow: var(--sch-glas); transition: transform .3s var(--feder), box-shadow .22s var(--weich); }
+.bk.bk-offen, .bk:hover { box-shadow: var(--sch-hoch); }
+.bk-titel { font-family: var(--anzeige); background: var(--grad-held); }
+.bk-marke { background: rgba(20,58,80,.92); }
+.reise-kachel { border-radius: var(--r-gross); }
+.detail { border-radius: var(--r-gross); }
+.detail-bild { border-radius: var(--r-mittel); box-shadow: var(--sch-glas); }
+.detail:not([hidden]) { animation: auf .42s var(--feder) both; }
+
+/* Bewegung: Inhalt erscheint gestaffelt von unten */
+@keyframes auf { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+#inhalt > * { animation: auf .42s var(--feder) both; }
+#inhalt > :nth-child(2) { animation-delay: 40ms; } #inhalt > :nth-child(3) { animation-delay: 80ms; }
+#inhalt > :nth-child(4) { animation-delay: 120ms; } #inhalt > :nth-child(5) { animation-delay: 160ms; }
+#inhalt > :nth-child(n+6) { animation-delay: 200ms; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
