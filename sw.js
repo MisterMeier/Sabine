@@ -1,11 +1,11 @@
 // Offline: zuerst aus dem Netz (damit Updates sofort da sind, Grenze 6 Sekunden), sonst aus dem Zwischenspeicher.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.5.0';
+const VERSION = 'sabine-0.5.1';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',
-  'js/reise.js', 'js/karte.js', 'js/lesen.js', 'js/woerter.js', 'js/mehr.js', 'js/start.js',
-  'daten/ziele.json', 'daten/lesen.json', 'daten/wortschatz.json', 'daten/welt.json', 'daten/flughaefen.json', 'daten/vorab.json',
+  'js/reise.js', 'js/karte.js', 'js/lesen.js', 'js/grammatik.js', 'js/woerter.js', 'js/mehr.js', 'js/start.js',
+  'daten/ziele.json', 'daten/lesen.json', 'daten/wortschatz.json', 'daten/grammatik.json', 'daten/welt.json', 'daten/flughaefen.json', 'daten/vorab.json',
   'bilder/pass-deckel.webp', 'bilder/start.webp', 'bilder/z01.webp', 'bilder/z02.webp', 'bilder/z03.webp', 'bilder/z04.webp', 'bilder/z05.webp', 'bilder/z06.webp', 'bilder/z07.webp', 'bilder/z08.webp', 'bilder/z09.webp', 'bilder/z10.webp', 'bilder/z11.webp', 'bilder/z12.webp', 'bilder/z13.webp', 'bilder/z14.webp', 'bilder/z15.webp', 'bilder/z16.webp', 'bilder/z17.webp', 'bilder/z18.webp', 'bilder/z19.webp',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
 ];

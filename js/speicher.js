@@ -3,7 +3,7 @@
 const App = window.App = {};
 
 App.KEY = 'sabine-v1';
-App.VERSION = '0.5.0';
+App.VERSION = '0.5.1';
 App.BEGLEITERIN = 'Emma';
 
 const pad2 = n => String(n).padStart(2, '0');
@@ -19,6 +19,7 @@ App.standard = () => ({
   eigene: [],          // eigene Wörter {id, en, de, t}
   eigeneZK: [],        // (nicht mehr genutzt, bleibt wegen alter Sicherungen)
   themen: {},          // gestartete Wortschatz-Themen: ID → true
+  grammatik: {},       // Grammatik: Thema-ID → beste Punktzahl
   gelesen: {},         // Lesen: Artikel-ID → beste Punktzahl
   tage: [],            // Tage mit Training ['JJJJ-MM-TT']
   sekunden: {},        // Lernzeit je Tag in Sekunden

@@ -392,3 +392,7 @@ p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
 
 .beispiel { margin-top: 16px; display: flex; flex-direction: column; gap: 4px; font-size: .95em; }
 .liste li .niveau { margin-left: 10px; vertical-align: middle; }
+
+.merke { background: var(--fast-hell); color: var(--fast); border-radius: var(--r-mittel); padding: 14px 20px; margin-top: 8px; font-weight: 600; }
+.fehlerpaar { padding: 10px 0; border-top: 1px solid var(--rand); } .fehlerpaar:first-of-type { border-top: 0; } .fehlerpaar p { margin: 2px 0; }
+.satzzeile { min-height: 72px; padding: 14px 18px; border: 2px dashed var(--rand); border-radius: var(--r-mittel); margin: 8px 0 16px; background: var(--glas-stark); }

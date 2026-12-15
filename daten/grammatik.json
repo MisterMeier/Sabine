@@ -1,0 +1,1190 @@
+{
+"hinweis": "Grammatik „So funktioniert's“ – eigens geschrieben, Reihenfolge nach CEFR-J-Grammatikprofil (A2–B2).",
+"themen": [
+{
+"id": "bitten",
+"niveau": "A2",
+"titel": "Höflich bitten",
+"frage": "Wie bitte ich im Ausland freundlich um etwas?",
+"regel": [
+"„I want a coffee“ klingt hart. Freundlicher ist **I'd like …** (ich hätte gern …).",
+"Wenn du etwas haben willst, frag mit **Could I have …?**",
+"Wenn jemand etwas für dich tun soll, nimm **Could you …?** Danach steht das Verb ohne „to“.",
+"Noch höflicher: **Would you mind …ing?** (Würde es Ihnen etwas ausmachen, …?)"
+],
+"beispiele": [
+{
+"en": "I'd like a table for two, please.",
+"de": "Ich hätte gern einen Tisch für zwei."
+},
+{
+"en": "Could I have the bill, please?",
+"de": "Könnte ich bitte die Rechnung haben?"
+},
+{
+"en": "Could you help me with my suitcase?",
+"de": "Könnten Sie mir mit meinem Koffer helfen?"
+},
+{
+"en": "Would you mind closing the window?",
+"de": "Würde es Ihnen etwas ausmachen, das Fenster zu schließen?"
+}
+],
+"fehler": [
+{
+"falsch": "I want a coffee.",
+"richtig": "I'd like a coffee, please.",
+"warum": "„I want“ klingt wie ein Befehl."
+},
+{
+"falsch": "Could you to help me?",
+"richtig": "Could you help me?",
+"warum": "Nach „could“ steht das Verb ohne „to“."
+}
+],
+"merke": "Mit „please“ und „could“ klingst du immer höflich.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "___ I have the menu, please?",
+"optionen": [
+"Could",
+"Do",
+"Am"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "I'd ___ a table for two, please.",
+"loesung": "like"
+},
+{
+"typ": "wahl",
+"satz": "Could you ___ me the way to the station?",
+"optionen": [
+"tell",
+"to tell",
+"telling"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "Could you help me with my suitcase?"
+},
+{
+"typ": "wahl",
+"satz": "Would you mind ___ the window?",
+"optionen": [
+"closing",
+"close",
+"to close"
+],
+"r": 0
+}
+]
+},
+{
+"id": "praesens",
+"niveau": "A2",
+"titel": "Gegenwart: Present Simple und Continuous",
+"frage": "Was ist der Unterschied zwischen „I work“ und „I'm working“?",
+"regel": [
+"**Present Simple** für Gewohnheiten und Fakten: *I drink tea every morning. The shop opens at nine.*",
+"**Present Continuous** (be + -ing) für das, was gerade passiert oder für diese Woche: *I'm sitting on the terrace. We're staying in Crete.*",
+"Signalwörter Simple: always, usually, every day, often, never. Signalwörter Continuous: now, at the moment, today, this week.",
+"Bei er/sie/es braucht Present Simple ein **-s**: *She likes the sea.*"
+],
+"beispiele": [
+{
+"en": "The ferry leaves at eight every morning.",
+"de": "Die Fähre fährt jeden Morgen um acht ab."
+},
+{
+"en": "I'm looking for a pharmacy.",
+"de": "Ich suche gerade eine Apotheke."
+},
+{
+"en": "She doesn't eat fish.",
+"de": "Sie isst keinen Fisch."
+},
+{
+"en": "Are you enjoying your holiday?",
+"de": "Genießt du deinen Urlaub?"
+}
+],
+"fehler": [
+{
+"falsch": "He like the beach.",
+"richtig": "He likes the beach.",
+"warum": "Bei he/she/it kommt ein -s an das Verb."
+},
+{
+"falsch": "I am knowing the way.",
+"richtig": "I know the way.",
+"warum": "„know“ steht nicht in der -ing-Form."
+}
+],
+"merke": "Gewohnheit = Simple. Jetzt gerade = Continuous.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "She ___ tea every morning.",
+"optionen": [
+"drinks",
+"is drinking",
+"drink"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "Look! The ship ___ .",
+"optionen": [
+"is leaving",
+"leaves",
+"leave"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "We ___ (stay) in a small hotel this week.",
+"loesung": "are staying"
+},
+{
+"typ": "ordnen",
+"satz": "The shop opens at nine."
+},
+{
+"typ": "wahl",
+"satz": "He ___ eat meat.",
+"optionen": [
+"doesn't",
+"don't",
+"isn't"
+],
+"r": 0
+}
+]
+},
+{
+"id": "vergangenheit",
+"niveau": "A2",
+"titel": "Vergangenheit: Past Simple",
+"frage": "Wie erzähle ich, was gestern oder letztes Jahr passiert ist?",
+"regel": [
+"Regelmäßige Verben bekommen **-ed**: *visit → visited, walk → walked.*",
+"Viele wichtige Verben sind unregelmäßig: *go → went, see → saw, eat → ate, buy → bought.*",
+"Verneinung mit **didn't** + Grundform: *We didn't go out. (nicht „didn't went“)*",
+"Frage mit **Did** + Grundform: *Did you like the hotel?*",
+"Signalwörter: yesterday, last week, in 2019, two days ago."
+],
+"beispiele": [
+{
+"en": "We visited the old town yesterday.",
+"de": "Wir haben gestern die Altstadt besucht."
+},
+{
+"en": "I bought a hat at the market.",
+"de": "Ich habe auf dem Markt einen Hut gekauft."
+},
+{
+"en": "We didn't see the museum.",
+"de": "Wir haben das Museum nicht gesehen."
+},
+{
+"en": "Did you enjoy the trip?",
+"de": "Hat dir der Ausflug gefallen?"
+}
+],
+"fehler": [
+{
+"falsch": "We didn't went to the beach.",
+"richtig": "We didn't go to the beach.",
+"warum": "Nach „didn't“ steht die Grundform."
+},
+{
+"falsch": "I goed to Italy.",
+"richtig": "I went to Italy.",
+"warum": "„go“ ist unregelmäßig: went."
+}
+],
+"merke": "Nach did/didn't immer die Grundform.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "We ___ to Crete last summer.",
+"optionen": [
+"went",
+"go",
+"goed"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "She ___ a lovely café yesterday.",
+"optionen": [
+"found",
+"finded",
+"find"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "I ___ (not/see) the dolphins.",
+"loesung": "didn't see/did not see"
+},
+{
+"typ": "ordnen",
+"satz": "Did you enjoy the trip?"
+},
+{
+"typ": "wahl",
+"satz": "___ you like the hotel?",
+"optionen": [
+"Did",
+"Do",
+"Were"
+],
+"r": 0
+}
+]
+},
+{
+"id": "perfekt",
+"niveau": "B1",
+"titel": "Present Perfect: Erfahrungen",
+"frage": "Wie sage ich „Ich war schon einmal dort“?",
+"regel": [
+"Bildung: **have/has + 3. Form des Verbs** (been, seen, eaten, visited).",
+"Für Erfahrungen ohne genaue Zeitangabe: *I have been to Egypt. Have you ever tried octopus?*",
+"Mit **since** (seit einem Zeitpunkt) und **for** (seit einer Dauer): *We have lived here for ten years.*",
+"Mit einer genauen Zeit (yesterday, in 2019) nimmst du **Past Simple**: *We went to Egypt in 2019.*"
+],
+"beispiele": [
+{
+"en": "Have you ever been to Egypt?",
+"de": "Warst du schon einmal in Ägypten?"
+},
+{
+"en": "I've never travelled by plane.",
+"de": "Ich bin noch nie geflogen."
+},
+{
+"en": "We have just arrived.",
+"de": "Wir sind gerade angekommen."
+},
+{
+"en": "She has lived here for ten years.",
+"de": "Sie wohnt seit zehn Jahren hier."
+}
+],
+"fehler": [
+{
+"falsch": "I have seen him yesterday.",
+"richtig": "I saw him yesterday.",
+"warum": "Mit „yesterday“ brauchst du Past Simple."
+},
+{
+"falsch": "I am here since Monday.",
+"richtig": "I have been here since Monday.",
+"warum": "Dauer bis jetzt = Present Perfect."
+}
+],
+"merke": "Erfahrung bis heute = have + 3. Form.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "___ you ever been to Greece?",
+"optionen": [
+"Have",
+"Did",
+"Are"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "I've never ___ (eat) octopus.",
+"loesung": "eaten"
+},
+{
+"typ": "wahl",
+"satz": "We ___ in Egypt in 2019.",
+"optionen": [
+"were",
+"have been",
+"are"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "I have never been to Italy."
+},
+{
+"typ": "wahl",
+"satz": "She has lived here ___ ten years.",
+"optionen": [
+"for",
+"since",
+"from"
+],
+"r": 0
+}
+]
+},
+{
+"id": "thereis",
+"niveau": "A2",
+"titel": "There is / There are, some / any",
+"frage": "Wie sage ich, was es gibt – und wie viel?",
+"regel": [
+"**There is** + Einzahl: *There is a pool.* **There are** + Mehrzahl: *There are two restaurants.*",
+"Frage: **Is there …? / Are there …?** Verneinung: **There isn't / There aren't**.",
+"**some** in Aussagen: *There are some towels.* **any** in Fragen und Verneinungen: *Is there any milk? There aren't any rooms.*",
+"Bei Bitten und Angeboten nimmt man **some**: *Would you like some tea?*"
+],
+"beispiele": [
+{
+"en": "There is a lift next to the stairs.",
+"de": "Neben der Treppe gibt es einen Aufzug."
+},
+{
+"en": "Are there any free tables?",
+"de": "Gibt es freie Tische?"
+},
+{
+"en": "There aren't any towels in the room.",
+"de": "Im Zimmer sind keine Handtücher."
+},
+{
+"en": "Would you like some water?",
+"de": "Möchten Sie etwas Wasser?"
+}
+],
+"fehler": [
+{
+"falsch": "There is two beds.",
+"richtig": "There are two beds.",
+"warum": "Mehrzahl = there are."
+},
+{
+"falsch": "Do you have some milk?",
+"richtig": "Do you have any milk?",
+"warum": "In Fragen meist „any“."
+}
+],
+"merke": "Einzahl: there is. Mehrzahl: there are.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "___ a pool at the hotel.",
+"optionen": [
+"There is",
+"There are",
+"It are"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "There ___ two restaurants.",
+"optionen": [
+"are",
+"is",
+"be"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "Is there ___ milk?",
+"optionen": [
+"any",
+"some",
+"a"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "There aren't any free rooms."
+},
+{
+"typ": "luecke",
+"satz": "Would you like ___ tea?",
+"loesung": "some"
+}
+]
+},
+{
+"id": "zukunft",
+"niveau": "B1",
+"titel": "Zukunft: going to, will, Pläne",
+"frage": "Wie sage ich, was ich vorhabe oder was passieren wird?",
+"regel": [
+"**be going to** für Pläne und Absichten: *We're going to visit the old town tomorrow.*",
+"**Present Continuous** für feste Termine: *We're leaving at nine.*",
+"**will** für spontane Entscheidungen und Vorhersagen: *I'll have the fish. It will be sunny tomorrow.*",
+"Verneinung: **won't** (will not): *It won't rain.*"
+],
+"beispiele": [
+{
+"en": "We're going to book a boat trip.",
+"de": "Wir wollen einen Bootsausflug buchen."
+},
+{
+"en": "The ship leaves at six tonight.",
+"de": "Das Schiff fährt heute Abend um sechs."
+},
+{
+"en": "I'll take the blue one.",
+"de": "Ich nehme die blaue."
+},
+{
+"en": "It will be sunny on Friday.",
+"de": "Am Freitag wird es sonnig."
+}
+],
+"fehler": [
+{
+"falsch": "I will to visit Rome.",
+"richtig": "I'm going to visit Rome.",
+"warum": "Nach „will“ kein „to“; für Pläne besser „going to“."
+},
+{
+"falsch": "I help you.",
+"richtig": "I'll help you.",
+"warum": "Spontanes Angebot = will."
+}
+],
+"merke": "Plan = going to. Spontan = will.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "We ___ visit the castle tomorrow. (Plan)",
+"optionen": [
+"are going to",
+"will to",
+"go"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "The menu looks great. I ___ have the soup. (spontan)",
+"optionen": [
+"'ll",
+"am going",
+"will to"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "It ___ rain tomorrow.",
+"loesung": "won't/will not"
+},
+{
+"typ": "ordnen",
+"satz": "We are going to book a boat trip."
+},
+{
+"typ": "wahl",
+"satz": "Our flight ___ at 9.30. (fester Plan)",
+"optionen": [
+"leaves",
+"will to leave",
+"leaving"
+],
+"r": 0
+}
+]
+},
+{
+"id": "modal",
+"niveau": "A2",
+"titel": "can, could, must, should, have to",
+"frage": "Wie sage ich, was möglich, nötig oder ratsam ist?",
+"regel": [
+"**can / could** = können: *Can I pay by card? Could you help me?*",
+"**must** und **have to** = müssen: *You must show your passport. We have to check out by 11.*",
+"**mustn't** = nicht dürfen (verboten): *You mustn't smoke here.* **don't have to** = nicht müssen (nicht nötig): *You don't have to book.*",
+"**should** = sollte (Rat): *You should try the local fish.*",
+"Nach Modalverben steht die Grundform, ohne „to“ (außer bei have to)."
+],
+"beispiele": [
+{
+"en": "Can I pay by card?",
+"de": "Kann ich mit Karte zahlen?"
+},
+{
+"en": "You must show your passport.",
+"de": "Sie müssen Ihren Pass zeigen."
+},
+{
+"en": "You don't have to book.",
+"de": "Sie müssen nicht buchen."
+},
+{
+"en": "You should try the local fish.",
+"de": "Sie sollten den Fisch hier probieren."
+}
+],
+"fehler": [
+{
+"falsch": "You mustn't book, it is free.",
+"richtig": "You don't have to book, it is free.",
+"warum": "mustn't heißt „darf nicht“."
+},
+{
+"falsch": "She can to swim.",
+"richtig": "She can swim.",
+"warum": "Nach „can“ kein „to“."
+}
+],
+"merke": "don't have to = nicht nötig. mustn't = verboten.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "You ___ smoke on the ship. (verboten)",
+"optionen": [
+"mustn't",
+"don't have to",
+"can to"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "You ___ book. It is free. (nicht nötig)",
+"optionen": [
+"don't have to",
+"mustn't",
+"can't to"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "You ___ try the soup. It's delicious.",
+"optionen": [
+"should",
+"must to",
+"shoulds"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "You must show your passport."
+},
+{
+"typ": "luecke",
+"satz": "___ I pay by card?",
+"loesung": "can/could"
+}
+]
+},
+{
+"id": "vergleich",
+"niveau": "A2",
+"titel": "Vergleichen",
+"frage": "Wie sage ich, dass etwas größer, besser oder am schönsten ist?",
+"regel": [
+"Kurze Adjektive bekommen **-er** und **the -est**: *cheap – cheaper – the cheapest.*",
+"Lange Adjektive nehmen **more** und **the most**: *expensive – more expensive – the most expensive.*",
+"Unregelmäßig: *good – better – the best, bad – worse – the worst.*",
+"Vergleich mit **than**: *The hotel is cheaper than the apartment.* Gleich mit **as … as**: *It's as hot as yesterday.*"
+],
+"beispiele": [
+{
+"en": "This room is bigger than ours.",
+"de": "Dieses Zimmer ist größer als unseres."
+},
+{
+"en": "It's the most beautiful beach on the island.",
+"de": "Es ist der schönste Strand der Insel."
+},
+{
+"en": "The train is faster than the bus.",
+"de": "Der Zug ist schneller als der Bus."
+},
+{
+"en": "It's not as hot as yesterday.",
+"de": "Es ist nicht so heiß wie gestern."
+}
+],
+"fehler": [
+{
+"falsch": "more cheap",
+"richtig": "cheaper",
+"warum": "Kurze Adjektive: -er."
+},
+{
+"falsch": "the most good",
+"richtig": "the best",
+"warum": "good ist unregelmäßig."
+}
+],
+"merke": "Kurz: -er / -est. Lang: more / most.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "The ferry is ___ than the bus.",
+"optionen": [
+"more expensive",
+"expensiver",
+"most expensive"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "This is ___ restaurant in town.",
+"optionen": [
+"the best",
+"the most good",
+"better"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "The room is ___ than ours. (big)",
+"loesung": "bigger"
+},
+{
+"typ": "ordnen",
+"satz": "It is not as hot as yesterday."
+},
+{
+"typ": "wahl",
+"satz": "Today is ___ than yesterday.",
+"optionen": [
+"warmer",
+"warm",
+"more warm"
+],
+"r": 0
+}
+]
+},
+{
+"id": "fragen",
+"niveau": "A2",
+"titel": "Fragen stellen",
+"frage": "Wie baue ich eine Frage richtig?",
+"regel": [
+"Fragewörter: **what, where, when, who, why, how, which**.",
+"Mit „be“ und Modalverben drehst du um: *Is the shop open? Can I help you?*",
+"Mit anderen Verben brauchst du **do / does / did**: *Do you speak English? Does the bus stop here? Did you like it?*",
+"Nach do/does/did steht die Grundform: *Where does she live?*",
+"Die Reihenfolge: Fragewort → do/does/did → Person → Verb."
+],
+"beispiele": [
+{
+"en": "What time does the museum open?",
+"de": "Wann öffnet das Museum?"
+},
+{
+"en": "Where do you come from?",
+"de": "Woher kommen Sie?"
+},
+{
+"en": "How much does it cost?",
+"de": "Wie viel kostet es?"
+},
+{
+"en": "Did you sleep well?",
+"de": "Hast du gut geschlafen?"
+}
+],
+"fehler": [
+{
+"falsch": "Where you live?",
+"richtig": "Where do you live?",
+"warum": "Ohne „be“ brauchst du do/does/did."
+},
+{
+"falsch": "Does she likes fish?",
+"richtig": "Does she like fish?",
+"warum": "Nach does keine -s-Form."
+}
+],
+"merke": "Fragewort + do/does/did + Person + Verb.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "What time ___ the shop open?",
+"optionen": [
+"does",
+"do",
+"is"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "Where do you come from?"
+},
+{
+"typ": "wahl",
+"satz": "___ you like the hotel?",
+"optionen": [
+"Did",
+"Does",
+"Are"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "How ___ does it cost?",
+"loesung": "much"
+},
+{
+"typ": "wahl",
+"satz": "Where ___ she live?",
+"optionen": [
+"does",
+"do",
+"is"
+],
+"r": 0
+}
+]
+},
+{
+"id": "praepositionen",
+"niveau": "A2",
+"titel": "in, on, at: Zeit und Ort",
+"frage": "Wann sage ich „in“, „on“ oder „at“?",
+"regel": [
+"**at** für genaue Zeit und Punkte: *at nine o'clock, at the airport, at the station, at night.*",
+"**on** für Tage und Datum: *on Monday, on the 5th of May, on the second floor.*",
+"**in** für Monate, Jahre, Jahreszeiten, Städte und Länder: *in May, in 2025, in summer, in Rome, in Greece.*",
+"Dazu: *in the morning / afternoon / evening* (aber *at night*)."
+],
+"beispiele": [
+{
+"en": "The tour starts at ten o'clock.",
+"de": "Die Führung beginnt um zehn Uhr."
+},
+{
+"en": "We arrive on Saturday.",
+"de": "Wir kommen am Samstag an."
+},
+{
+"en": "We travel in May.",
+"de": "Wir reisen im Mai."
+},
+{
+"en": "My room is on the third floor.",
+"de": "Mein Zimmer ist im dritten Stock."
+}
+],
+"fehler": [
+{
+"falsch": "We arrive in Saturday.",
+"richtig": "We arrive on Saturday.",
+"warum": "Tage = on."
+},
+{
+"falsch": "I'll see you in nine o'clock.",
+"richtig": "I'll see you at nine o'clock.",
+"warum": "Uhrzeit = at."
+}
+],
+"merke": "at = Uhrzeit, on = Tag, in = Monat/Jahr/Ort.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "The ferry leaves ___ eight o'clock.",
+"optionen": [
+"at",
+"on",
+"in"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "We arrive ___ Monday.",
+"optionen": [
+"on",
+"at",
+"in"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "We are going to Spain ___ July.",
+"optionen": [
+"in",
+"on",
+"at"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "My room is ___ the second floor.",
+"loesung": "on"
+},
+{
+"typ": "wahl",
+"satz": "We stayed ___ a small hotel ___ Crete.",
+"optionen": [
+"at / in",
+"in / at",
+"on / in"
+],
+"r": 0
+}
+]
+},
+{
+"id": "bedingung",
+"niveau": "B1",
+"titel": "Wenn-Sätze: If …",
+"frage": "Wie sage ich „wenn …, dann …“?",
+"regel": [
+"**Wahrscheinlich:** if + Present Simple, will + Grundform: *If it rains, we will stay in.*",
+"**Unwahrscheinlich oder Wunsch:** if + Past Simple, would + Grundform: *If I had more time, I would visit the island.*",
+"In der Wenn-Hälfte steht **kein will**: *If you come, … (nicht: If you will come)*",
+"Höflich: **I would like / I'd prefer** für Wünsche."
+],
+"beispiele": [
+{
+"en": "If it rains, we will stay in the hotel.",
+"de": "Wenn es regnet, bleiben wir im Hotel."
+},
+{
+"en": "If I had more time, I would stay longer.",
+"de": "Wenn ich mehr Zeit hätte, würde ich länger bleiben."
+},
+{
+"en": "If you need help, just ask.",
+"de": "Wenn Sie Hilfe brauchen, fragen Sie einfach."
+},
+{
+"en": "What would you do if you lost your passport?",
+"de": "Was würdest du tun, wenn du deinen Pass verlierst?"
+}
+],
+"fehler": [
+{
+"falsch": "If it will rain, we stay in.",
+"richtig": "If it rains, we will stay in.",
+"warum": "In der Wenn-Hälfte kein will."
+},
+{
+"falsch": "If I would have time …",
+"richtig": "If I had time …",
+"warum": "Wunsch: Past Simple nach if."
+}
+],
+"merke": "Möglich: if + Gegenwart, will. Unwahrscheinlich: if + Past, would.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "If it ___ tomorrow, we will stay in.",
+"optionen": [
+"rains",
+"will rain",
+"rained"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "If I ___ more money, I would buy it.",
+"optionen": [
+"had",
+"have",
+"would have"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "If you need help, we ___ help you.",
+"loesung": "will/'ll"
+},
+{
+"typ": "ordnen",
+"satz": "If it rains, we will stay in."
+},
+{
+"typ": "wahl",
+"satz": "What would you do if you ___ your passport?",
+"optionen": [
+"lost",
+"lose",
+"would lose"
+],
+"r": 0
+}
+]
+},
+{
+"id": "passiv",
+"niveau": "B2",
+"titel": "Passiv: The flight has been cancelled",
+"frage": "Wie verstehe und sage ich Meldungen wie „wurde gestrichen“?",
+"regel": [
+"Passiv = **be + 3. Form**. Es steht, was mit etwas geschieht, nicht wer es tut.",
+"Gegenwart: *The room is cleaned every day.* Vergangenheit: *The flight was delayed.* Perfekt: *The flight has been cancelled.* Zukunft: *You will be informed.*",
+"Wer es tut, kommt (wenn nötig) mit **by**: *The tour is run by a local guide.*",
+"Typisch auf Reisen: *Passengers are asked to … / Your luggage has been found.*"
+],
+"beispiele": [
+{
+"en": "The flight has been cancelled.",
+"de": "Der Flug wurde gestrichen."
+},
+{
+"en": "Breakfast is served from seven.",
+"de": "Das Frühstück wird ab sieben serviert."
+},
+{
+"en": "Your bag was found at the gate.",
+"de": "Ihre Tasche wurde am Gate gefunden."
+},
+{
+"en": "You will be informed by email.",
+"de": "Sie werden per E-Mail informiert."
+}
+],
+"fehler": [
+{
+"falsch": "The flight is cancel.",
+"richtig": "The flight is cancelled.",
+"warum": "Passiv braucht die 3. Form: cancelled."
+},
+{
+"falsch": "The bags were lose.",
+"richtig": "The bags were lost.",
+"warum": "lose – lost – lost."
+}
+],
+"merke": "Passiv: be + 3. Form.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "The flight ___ cancelled.",
+"optionen": [
+"has been",
+"have been",
+"has"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "Breakfast ___ from seven.",
+"optionen": [
+"is served",
+"serves",
+"is serve"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "Your luggage has been ___ (find).",
+"loesung": "found"
+},
+{
+"typ": "ordnen",
+"satz": "You will be informed by email."
+},
+{
+"typ": "wahl",
+"satz": "The rooms ___ cleaned every day.",
+"optionen": [
+"are",
+"is",
+"does"
+],
+"r": 0
+}
+]
+},
+{
+"id": "indirekt",
+"niveau": "B2",
+"titel": "Höfliche indirekte Fragen",
+"frage": "Wie frage ich besonders höflich: „Könnten Sie mir sagen, wo …?“",
+"regel": [
+"Statt direkt zu fragen (*Where is the toilet?*) leitest du höflich ein: **Could you tell me …? / Do you know …? / I was wondering if …**",
+"Danach steht die **normale Satzstellung** (ohne do/does/did): *Could you tell me where the toilet is?*",
+"Gibt es kein Fragewort, nimm **if** oder **whether**: *Do you know if the shop is open?*",
+"So klingt dein Englisch sofort freundlicher und gebildeter."
+],
+"beispiele": [
+{
+"en": "Could you tell me where the toilet is?",
+"de": "Könnten Sie mir sagen, wo die Toilette ist?"
+},
+{
+"en": "Do you know what time the museum opens?",
+"de": "Wissen Sie, wann das Museum öffnet?"
+},
+{
+"en": "I was wondering if you could help me.",
+"de": "Ich habe mich gefragt, ob Sie mir helfen könnten."
+},
+{
+"en": "Could you tell me how much it costs?",
+"de": "Könnten Sie mir sagen, wie viel es kostet?"
+}
+],
+"fehler": [
+{
+"falsch": "Could you tell me where is the station?",
+"richtig": "Could you tell me where the station is?",
+"warum": "Nach der Einleitung normale Satzstellung."
+},
+{
+"falsch": "Do you know what time does it open?",
+"richtig": "Do you know what time it opens?",
+"warum": "Kein „does“ im Nebensatz."
+}
+],
+"merke": "Einleiten, dann ganz normal weitersprechen.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "Could you tell me where ___ ?",
+"optionen": [
+"the station is",
+"is the station",
+"does the station"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "Do you know what time it opens?"
+},
+{
+"typ": "wahl",
+"satz": "Do you know ___ the shop is open?",
+"optionen": [
+"if",
+"that",
+"what"
+],
+"r": 0
+},
+{
+"typ": "luecke",
+"satz": "Could you tell me how much it ___ ?",
+"loesung": "costs"
+},
+{
+"typ": "wahl",
+"satz": "I was wondering ___ you could help me.",
+"optionen": [
+"if",
+"what",
+"is"
+],
+"r": 0
+}
+]
+},
+{
+"id": "indirekterede",
+"niveau": "B2",
+"titel": "Erzählen, was jemand gesagt hat",
+"frage": "Wie berichte ich, was der Kellner oder Reiseleiter gesagt hat?",
+"regel": [
+"Mit **said** oder **told me** gibst du weiter, was jemand sagte. Meist rückt das Verb **eine Zeit zurück**: *„I am tired.“ → He said he was tired.*",
+"Aus **will** wird **would**, aus **can** wird **could**: *„I will help you.“ → She said she would help me.*",
+"Fragen werden zu Nebensätzen (ohne do/does): *„Where do you live?“ → He asked where I lived.*",
+"Mit **told** brauchst du eine Person: *He told me …* Mit **said** nicht: *He said …*"
+],
+"beispiele": [
+{
+"en": "He said the tour started at ten.",
+"de": "Er sagte, die Führung beginne um zehn."
+},
+{
+"en": "She told me she would call a taxi.",
+"de": "Sie sagte mir, sie würde ein Taxi rufen."
+},
+{
+"en": "The waiter asked if we wanted dessert.",
+"de": "Der Kellner fragte, ob wir einen Nachtisch wollten."
+},
+{
+"en": "They said the flight was delayed.",
+"de": "Sie sagten, der Flug sei verspätet."
+}
+],
+"fehler": [
+{
+"falsch": "He said me the price.",
+"richtig": "He told me the price.",
+"warum": "told braucht eine Person (me)."
+},
+{
+"falsch": "She asked where did I live.",
+"richtig": "She asked where I lived.",
+"warum": "Fragen werden zu normalen Sätzen."
+}
+],
+"merke": "Eine Zeit zurück: is → was, will → would.",
+"uebungen": [
+{
+"typ": "wahl",
+"satz": "„I am tired.“ → He said he ___ tired.",
+"optionen": [
+"was",
+"is",
+"be"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "„I will help.“ → She said she ___ help.",
+"optionen": [
+"would",
+"will",
+"can"
+],
+"r": 0
+},
+{
+"typ": "wahl",
+"satz": "He ___ me the price.",
+"optionen": [
+"told",
+"said",
+"spoke"
+],
+"r": 0
+},
+{
+"typ": "ordnen",
+"satz": "The waiter asked if we wanted dessert."
+},
+{
+"typ": "luecke",
+"satz": "„Where do you live?“ → She asked where I ___ .",
+"loesung": "lived"
+}
+]
+}
+]
+}
