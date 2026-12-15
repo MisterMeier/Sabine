@@ -1,11 +1,12 @@
 // Offline: zuerst aus dem Netz (damit Updates sofort da sind, Grenze 6 Sekunden), sonst aus dem Zwischenspeicher.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.2.0';
+const VERSION = 'sabine-0.3.0';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',
   'js/reise.js', 'js/karte.js', 'js/zeigekarten.js', 'js/woerter.js', 'js/mehr.js', 'js/start.js',
   'daten/ziele.json', 'daten/probekarten.json', 'daten/zeigekarten.json', 'daten/welt.json', 'daten/flughaefen.json', 'daten/vorab.json',
+  'bilder/pass-deckel.webp', 'bilder/start.webp', 'bilder/z01.webp', 'bilder/z02.webp', 'bilder/z03.webp', 'bilder/z04.webp', 'bilder/z05.webp', 'bilder/z06.webp', 'bilder/z07.webp', 'bilder/z08.webp', 'bilder/z09.webp', 'bilder/z10.webp', 'bilder/z11.webp', 'bilder/z12.webp',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
 ];
 

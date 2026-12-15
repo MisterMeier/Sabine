@@ -228,3 +228,42 @@ input[type=text], textarea {
 .dialog-box p { font-size: 1.05em; font-weight: 600; }
 
 [hidden] { display: none !important; }
+
+/* ---------- Meine Reise: Reihen mit Bildkarten ---------- */
+.einleitung { margin: 0 0 16px; max-width: 40em; }
+.reise-reihe { margin: 28px 0 36px; }
+.reihen-kopf { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+.reihen-kopf h2 { margin: 0; font-size: 1.45em; }
+.reihen-kopf .knopf { min-height: 60px; padding: 8px 20px; }
+.band { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x proximity; padding: 14px 6px 22px; margin: 0 -6px; scrollbar-width: thin; }
+.bk {
+  flex: 0 0 min(340px, 78vw); scroll-snap-align: start; padding: 0; border: 3px solid transparent; background: var(--flaeche);
+  border-radius: 20px; overflow: hidden; text-align: left; font: inherit; color: inherit; cursor: pointer;
+  box-shadow: 0 3px 12px rgba(20,58,80,.18); transition: transform .18s ease, box-shadow .18s ease;
+}
+@media (hover: hover) { .bk:hover { transform: scale(1.06); box-shadow: 0 10px 26px rgba(20,58,80,.32); } }
+.bk:focus-visible { outline: 4px solid #e0a100; outline-offset: 3px; }
+.bk.bk-offen { border-color: #e0a100; transform: scale(1.03); box-shadow: 0 10px 26px rgba(20,58,80,.32); }
+.bk-bild { display: block; position: relative; aspect-ratio: 16 / 10; background-size: cover; background-position: center; background-color: var(--haupt); }
+.bk-nr { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 4em; font-weight: 800; color: #fff; opacity: .85; }
+.bk.r0 .bk-bild { background-image: linear-gradient(135deg, #143a50, #2a7a8c); }
+.bk.r1 .bk-bild { background-image: linear-gradient(135deg, #143a50, #3a6f9a); }
+.bk.r2 .bk-bild { background-image: linear-gradient(135deg, #5a2a14, #a0522d); }
+.bk.r3 .bk-bild { background-image: linear-gradient(135deg, #4a1f2a, #8a3a4a); }
+.bk.r4 .bk-bild { background-image: linear-gradient(135deg, #143a50, #4a7f5a); }
+.bk-marke { position: absolute; left: 10px; bottom: 10px; background: #143a50; color: #fff; font-size: 1em; font-weight: 700; padding: 2px 14px; border-radius: 999px; }
+.bk-titel { display: block; background: var(--haupt-dunkel); color: #fff; font-size: 1.05em; font-weight: 700; padding: 14px 18px; min-height: 3.2em; line-height: 1.25; }
+.detail { display: grid; grid-template-columns: minmax(240px, 1fr) 1.2fr; gap: 28px; background: var(--flaeche); border: 2px solid var(--rand); border-radius: var(--radius); padding: 24px; margin-top: 4px; }
+.detail[hidden] { display: none; }
+.detail-bild { min-height: 220px; border-radius: 14px; background-size: cover; background-position: center; background-color: var(--haupt); }
+.detail-text h3 { margin: 0 0 8px; font-size: 1.4em; }
+.detail-text .problem { margin: 0 0 14px; font-size: 1.05em; }
+.detail-text .ueb { margin: 0 0 4px; font-weight: 700; color: var(--warm); }
+.detail-text ul { margin: 0 0 18px; padding-left: 1.2em; }
+@media (max-width: 700px) { .detail { grid-template-columns: 1fr; } .detail-bild { min-height: 160px; } }
+
+.reise-kachel { padding: 0; overflow: hidden; }
+.reise-kachel h3, .reise-kachel p { padding: 0 24px; }
+.reise-kachel h3 { margin: 18px 0 6px; }
+.reise-kachel p:last-child { padding-bottom: 22px; }
+.reise-bild { display: block; aspect-ratio: 16 / 7; background-size: cover; background-position: center; }

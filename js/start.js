@@ -61,11 +61,11 @@ async function startseite(el) {
           h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
             w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))),
       h('div', null,
-      h('a', { class: 'kachel klick', href: '#reise' },
+      h('a', { class: 'kachel klick reise-kachel', href: '#reise' },
+        h('span', { class: 'reise-bild', style: 'background-image:url(bilder/start.webp)', 'aria-hidden': 'true' }),
         h('h3', null, 'Meine Reise'),
-        ziel ? h('p', null, 'Nächstes Ziel: ', h('b', null, ziel.titel)) : null,
-        ziel ? h('p', { class: 'leise' }, ziel.situationen) : null,
-        h('p', { class: 'status', style: 'margin:0' }, ziel && ziel.fertig ? 'Los geht’s' : 'Kommt bald')),
+        h('p', { style: 'margin:0' }, 'Café, Flughafen, Hotel – und was du tust, wenn etwas schiefgeht.'),
+        h('p', { class: 'status', style: 'margin:8px 0 0' }, 'Situation aussuchen')),
       await App.karteKachel())
     )
   );
