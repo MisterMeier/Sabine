@@ -11,8 +11,8 @@ const ROUTEN = {
   'training/kurz': { titel: 'Training', nav: 'training', zeige: el => App.zeigeTraining(el, true) },
   karte: { titel: 'Meine Weltkarte', zeige: el => App.zeigeKarte(el) },
   'karte/neu': { titel: 'Eintragen', zurueck: 'karte', zeige: el => App.zeigeKarteNeu(el) },
-  zeigekarten: { titel: 'Zeigekarten', zeige: el => App.zeigeZeigekarten(el) },
-  woerter: { titel: 'Meine Wörter', zeige: el => App.zeigeWoerter(el) },
+  lesen: { titel: 'The Travel Times', zeige: el => App.zeigeLesen(el) },
+  woerter: { titel: 'Mein Vokabelheft', zeige: el => App.zeigeWoerter(el) },
   mehr: { titel: 'Mehr', zeige: el => App.zeigeMehr(el) }
 };
 Object.entries(App.UNTERSEITEN).forEach(([id, name]) => {
@@ -40,7 +40,8 @@ function woche() {
 async function startseite(el) {
   const w = woche(), anzahl = w.filter(t => t.ja).length;
   let ziel = null;
-  try { ziel = (await App.daten('ziele')).ziele[0]; } catch (e) {}
+  let fakt = null;
+  try { const l = (await App.daten('lesen')).artikel; fakt = l[Math.floor(Date.now() / 864e5) % l.length]; } catch (e) {}
 
   const erinnerung = App.sicherung.erinnerungFaellig() ? h('div', { class: 'meldung info' },
     h('p', null, 'Kleine Erinnerung: Magst du eine Sicherung machen? Dann geht dein Lernstand nie verloren.'),
@@ -61,6 +62,10 @@ async function startseite(el) {
           h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
             w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))),
       h('div', null,
+      fakt ? h('a', { class: 'kachel klick fakt', href: '#lesen/' + fakt.id },
+        h('span', { class: 'fakt-kopf' }, 'Fun fact of the day'),
+        h('p', { class: 'fakt-text', lang: 'en' }, fakt.fakt),
+        h('span', { class: 'status' }, 'Den ganzen Artikel lesen')) : null,
       h('a', { class: 'kachel klick reise-kachel', href: '#reise' },
         h('span', { class: 'reise-bild', style: 'background-image:url(bilder/start.webp)', 'aria-hidden': 'true' }),
         h('h3', null, 'Meine Reise'),
@@ -78,10 +83,9 @@ zurueck.onclick = () => { location.hash = zurueckZiel || 'start'; };
 
 async function zeigen() {
   App.leise();
-  document.getElementById('zk-voll')?.remove();
-  document.getElementById('dialog').hidden = true;
+    document.getElementById('dialog').hidden = true;
   const pfad = (location.hash || '#start').slice(1);
-  const r = ROUTEN[pfad] || ROUTEN.start;
+  const r = ROUTEN[pfad] || (pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
   titel.textContent = typeof r.titel === 'function' ? r.titel() : r.titel;
   document.title = titel.textContent + ' · Englisch auf Reisen';
   zurueckZiel = r.zurueck || null;

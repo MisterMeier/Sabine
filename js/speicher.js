@@ -3,7 +3,7 @@
 const App = window.App = {};
 
 App.KEY = 'sabine-v1';
-App.VERSION = '0.3.1';
+App.VERSION = '0.4.0';
 App.BEGLEITERIN = 'Emma';
 
 const pad2 = n => String(n).padStart(2, '0');
@@ -17,7 +17,8 @@ App.standard = () => ({
   toene: true,
   karten: {},          // id → {f: Fach 0–7, due: 'JJJJ-MM-TT', n: Anzahl Antworten}
   eigene: [],          // eigene Wörter {id, en, de, t}
-  eigeneZK: [],        // eigene Zeigekarten {id, en, de}
+  eigeneZK: [],        // (nicht mehr genutzt, bleibt wegen alter Sicherungen)
+  gelesen: {},         // Lesen: Artikel-ID → beste Punktzahl
   tage: [],            // Tage mit Training ['JJJJ-MM-TT']
   sekunden: {},        // Lernzeit je Tag in Sekunden
   stempel: {},         // Lektion-ID → Datum

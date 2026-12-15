@@ -1,0 +1,359 @@
+{
+ "hinweis": "Eigene Texte, frei geschrieben. r = Index der richtigen Antwort (die App mischt die Reihenfolge).",
+ "artikel": [
+  {
+   "id": "venedig",
+   "titel": "Venice: a city on water",
+   "niveau": "A2",
+   "fakt": "Venice is built on more than 100 small islands and has about 400 bridges.",
+   "absaetze": [
+    "Venice is a famous city in the north of Italy. It is built on more than 100 small islands. There are no cars in the old town, so people walk or take a boat. The city has about 400 bridges. The most famous water street is the Grand Canal. Many tourists visit Venice every year, so it is best to go early in the morning, when it is quiet."
+   ],
+   "woerter": [
+    {
+     "en": "island",
+     "de": "Insel"
+    },
+    {
+     "en": "bridge",
+     "de": "Brücke"
+    },
+    {
+     "en": "boat",
+     "de": "Boot"
+    },
+    {
+     "en": "quiet",
+     "de": "ruhig"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "What is special about Venice?",
+     "o": [
+      "It is built on many small islands.",
+      "It is on top of a mountain.",
+      "It is in the south of Italy.",
+      "It has no water."
+     ],
+     "r": 0
+    },
+    {
+     "f": "How do people move around the old town?",
+     "o": [
+      "On foot or by boat.",
+      "By car.",
+      "By train.",
+      "By bike."
+     ],
+     "r": 0
+    },
+    {
+     "f": "When is it best to visit?",
+     "o": [
+      "Early in the morning.",
+      "Late at night.",
+      "In the afternoon.",
+      "Only in winter."
+     ],
+     "r": 0
+    }
+   ]
+  },
+  {
+   "id": "tee",
+   "titel": "Afternoon tea",
+   "niveau": "A2",
+   "fakt": "Afternoon tea started in the 1840s, because a duchess was hungry before a very late dinner.",
+   "absaetze": [
+    "Afternoon tea is a British tradition. It started in the 1840s. Anna, the Duchess of Bedford, often felt hungry in the afternoon because dinner was very late. So she asked for tea and small snacks at about four o'clock. Soon her friends joined her, and the idea became popular. Today, many hotels offer afternoon tea with sandwiches, scones and cake."
+   ],
+   "woerter": [
+    {
+     "en": "tradition",
+     "de": "Tradition"
+    },
+    {
+     "en": "hungry",
+     "de": "hungrig"
+    },
+    {
+     "en": "snack",
+     "de": "kleiner Imbiss"
+    },
+    {
+     "en": "scone",
+     "de": "englisches Teegebäck"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "Why did the Duchess of Bedford ask for tea and snacks?",
+     "o": [
+      "Dinner was very late.",
+      "She did not like breakfast.",
+      "She was ill.",
+      "She wanted to meet the queen."
+     ],
+     "r": 0
+    },
+    {
+     "f": "What happened after that?",
+     "o": [
+      "Her friends joined her and the idea became popular.",
+      "Nobody liked the idea.",
+      "The tea was forbidden.",
+      "She moved to another country."
+     ],
+     "r": 0
+    },
+    {
+     "f": "What can you get at a hotel today?",
+     "o": [
+      "Tea with sandwiches, scones and cake.",
+      "Only coffee.",
+      "A free dinner.",
+      "Breakfast at four o'clock."
+     ],
+     "r": 0
+    }
+   ]
+  },
+  {
+   "id": "trinkgeld",
+   "titel": "Tipping in the UK",
+   "niveau": "B1",
+   "fakt": "In many British restaurants, a service charge is already on the bill, so check before you tip.",
+   "absaetze": [
+    "In the UK, you do not always have to leave a tip. In many restaurants, a service charge of about 10 to 12.5 percent is already on the bill. Look for the words 'service charge' or 'service included'. If the service was good and no charge has been added, many people leave a tip of around ten percent. In a pub, people usually do not tip at the bar. For a taxi driver, people often round up the price."
+   ],
+   "woerter": [
+    {
+     "en": "tip",
+     "de": "Trinkgeld"
+    },
+    {
+     "en": "service charge",
+     "de": "Servicegebühr"
+    },
+    {
+     "en": "bill",
+     "de": "Rechnung"
+    },
+    {
+     "en": "round up",
+     "de": "aufrunden"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "What should you look for on the bill?",
+     "o": [
+      "The words 'service charge' or 'service included'.",
+      "The name of the cook.",
+      "The date.",
+      "A free drink."
+     ],
+     "r": 0
+    },
+    {
+     "f": "What do many people do if no charge has been added and the service was good?",
+     "o": [
+      "They leave about ten percent.",
+      "They leave nothing.",
+      "They pay twice.",
+      "They ask for a discount."
+     ],
+     "r": 0
+    },
+    {
+     "f": "What do people usually do at the bar in a pub?",
+     "o": [
+      "They do not tip.",
+      "They tip twenty percent.",
+      "They tip with a drink.",
+      "They leave a coin on the table."
+     ],
+     "r": 0
+    }
+   ]
+  },
+  {
+   "id": "griechenland",
+   "titel": "The Greek islands",
+   "niveau": "A2",
+   "fakt": "Greece has about 6,000 islands, but only around 200 of them are inhabited.",
+   "absaetze": [
+    "Greece has about 6,000 islands and small rocks in the sea, but only around 200 of them have people living on them. Some islands are big, like Crete. Others are so small that only a few families live there. Many islands can only be reached by ferry, and in summer the ferries are very busy. It is a good idea to buy your ticket early."
+   ],
+   "woerter": [
+    {
+     "en": "ferry",
+     "de": "Fähre"
+    },
+    {
+     "en": "reach",
+     "de": "erreichen"
+    },
+    {
+     "en": "busy",
+     "de": "voll, stark besucht"
+    },
+    {
+     "en": "ticket",
+     "de": "Fahrkarte"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "How many Greek islands have people living on them?",
+     "o": [
+      "Around 200.",
+      "About 6,000.",
+      "Only 20.",
+      "All of them."
+     ],
+     "r": 0
+    },
+    {
+     "f": "How can you reach many of the islands?",
+     "o": [
+      "By ferry.",
+      "By train.",
+      "By bus.",
+      "By bicycle only."
+     ],
+     "r": 0
+    },
+    {
+     "f": "Why should you buy your ferry ticket early?",
+     "o": [
+      "In summer the ferries are very busy.",
+      "The tickets are free later.",
+      "The ferries only go once a year.",
+      "The islands are closed."
+     ],
+     "r": 0
+    }
+   ]
+  },
+  {
+   "id": "pyramide",
+   "titel": "The Great Pyramid",
+   "niveau": "B1",
+   "fakt": "The Great Pyramid is about 4,500 years old and was the tallest building in the world for thousands of years.",
+   "absaetze": [
+    "The Great Pyramid of Giza in Egypt is about 4,500 years old. It was built as a tomb for King Khufu. For thousands of years it was the tallest building in the world. Today it is about 138 metres tall, and it was a little taller when it was new. Visitors can go inside, but the space is narrow and hot, so it is not for everyone. Many people prefer to visit early in the morning, before the heat."
+   ],
+   "woerter": [
+    {
+     "en": "tomb",
+     "de": "Grab"
+    },
+    {
+     "en": "tall",
+     "de": "hoch"
+    },
+    {
+     "en": "narrow",
+     "de": "eng"
+    },
+    {
+     "en": "heat",
+     "de": "Hitze"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "Who was the pyramid built for?",
+     "o": [
+      "King Khufu.",
+      "A famous doctor.",
+      "Many farmers.",
+      "A foreign queen."
+     ],
+     "r": 0
+    },
+    {
+     "f": "Why is going inside not for everyone?",
+     "o": [
+      "The space is narrow and hot.",
+      "It costs too much.",
+      "It is only open at night.",
+      "It is very dark outside."
+     ],
+     "r": 0
+    },
+    {
+     "f": "When do many people prefer to visit?",
+     "o": [
+      "Early in the morning.",
+      "At midday.",
+      "In the evening.",
+      "In the rain."
+     ],
+     "r": 0
+    }
+   ]
+  },
+  {
+   "id": "kreuzfahrt",
+   "titel": "Life on a cruise ship",
+   "niveau": "B1",
+   "fakt": "The biggest cruise ships carry more than 5,000 passengers, like a floating town.",
+   "absaetze": [
+    "A modern cruise ship is like a floating town. The biggest ships carry more than 5,000 passengers and about 2,000 crew members. There are restaurants, theatres, shops and even parks on board. Most ships sail at night and arrive in a new port in the morning, so passengers can see a different place every day. Before the ship leaves, passengers must be back on board at the time shown on their cruise card. The ship usually does not wait for late passengers."
+   ],
+   "woerter": [
+    {
+     "en": "crew",
+     "de": "Besatzung"
+    },
+    {
+     "en": "passenger",
+     "de": "Passagier"
+    },
+    {
+     "en": "port",
+     "de": "Hafen"
+    },
+    {
+     "en": "on board",
+     "de": "an Bord"
+    }
+   ],
+   "fragen": [
+    {
+     "f": "Why is a cruise ship 'like a floating town'?",
+     "o": [
+      "It has restaurants, theatres, shops and even parks.",
+      "It is made of wood.",
+      "It never moves.",
+      "It is only for local people."
+     ],
+     "r": 0
+    },
+    {
+     "f": "When do most ships sail?",
+     "o": [
+      "At night.",
+      "At noon.",
+      "Only in winter.",
+      "Never in the dark."
+     ],
+     "r": 0
+    },
+    {
+     "f": "What happens if you are late for the ship?",
+     "o": [
+      "It usually does not wait.",
+      "It always waits.",
+      "It turns around.",
+      "You get a free ticket."
+     ],
+     "r": 0
+    }
+   ]
+  }
+ ]
+}

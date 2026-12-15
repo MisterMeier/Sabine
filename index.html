@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Englisch auf Reisen</title>
-<meta name="theme-color" content="#1d4e6b">
+<meta name="theme-color" content="#0b5c66">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -12,19 +12,20 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
 <div id="app">
   <nav id="nav" aria-label="Hauptmenü">
     <div class="nav-titel">Englisch<br>auf Reisen</div>
-    <a href="#start" data-nav="start"><span class="ic" aria-hidden="true">⌂</span><span>Start</span></a>
-    <a href="#reise" data-nav="reise"><span class="ic" aria-hidden="true">✈</span><span class="lang">Meine Reise</span><span class="kurz">Reise</span></a>
-    <a href="#training" data-nav="training"><span class="ic" aria-hidden="true">✓</span><span>Training</span></a>
-    <a href="#karte" data-nav="karte"><span class="ic" aria-hidden="true">◍</span><span class="lang">Weltkarte</span><span class="kurz">Karte</span></a>
-    <a href="#zeigekarten" data-nav="zeigekarten"><span class="ic" aria-hidden="true">▣</span><span class="lang">Zeigekarten</span><span class="kurz">Zeigen</span></a>
-    <a href="#woerter" data-nav="woerter"><span class="ic" aria-hidden="true">✎</span><span class="lang">Meine Wörter</span><span class="kurz">Wörter</span></a>
-    <a href="#mehr" data-nav="mehr"><span class="ic" aria-hidden="true">≡</span><span>Mehr</span></a>
+    <a href="#start" data-nav="start"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg></span><span>Start</span></a>
+    <a href="#reise" data-nav="reise"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5 3 11l1.2-1.8 8 .8 5-5.2c.9-.9 2.3-.9 3 0s.4 2-.5 2.9L14.5 12l.8 8-1.8 1.2-2.5-7.5z"/></svg></span><span class="lang">Meine Reise</span><span class="kurz">Reise</span></a>
+    <a href="#training" data-nav="training"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></svg></span><span>Training</span></a>
+    <a href="#lesen" data-nav="lesen"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7.5 9h5M7.5 12.5h5"/></svg></span><span class="lang">Lesen</span><span class="kurz">Lesen</span></a>
+    <a href="#karte" data-nav="karte"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span><span class="lang">Weltkarte</span><span class="kurz">Karte</span></a>
+    <a href="#woerter" data-nav="woerter"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h11a1.5 1.5 0 0 1 1.5 1.5v15H7.5A1.5 1.5 0 0 1 6 18.5z"/><path d="M6 18.5A1.5 1.5 0 0 0 7.5 20H18.5"/><path d="M9.5 8h5M9.5 11.5h5"/></svg></span><span class="lang">Vokabelheft</span><span class="kurz">Heft</span></a>
+    <a href="#mehr" data-nav="mehr"><span class="ic"><svg class="sym" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18.5" cy="12" r="1.2"/></svg></span><span>Mehr</span></a>
   </nav>
   <div id="haupt">
     <header id="kopf">
@@ -44,7 +45,7 @@
 <script src="js/training.js"></script>
 <script src="js/reise.js"></script>
 <script src="js/karte.js"></script>
-<script src="js/zeigekarten.js"></script>
+<script src="js/lesen.js"></script>
 <script src="js/woerter.js"></script>
 <script src="js/mehr.js"></script>
 <script src="js/start.js"></script>

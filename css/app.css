@@ -193,19 +193,6 @@ a { color: var(--haupt); }
 .karte .hinweis { color: var(--leise); font-size: .85em; }
 .fortschritt { color: var(--leise); font-size: .85em; margin-bottom: 8px; }
 
-/* ---------- Zeigekarten ---------- */
-.zk-gitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-.zk { width: 100%; font: inherit; text-align: left; background: var(--flaeche); border: 2px solid var(--rand); border-radius: var(--radius); padding: 20px; min-height: 120px; cursor: pointer; color: var(--text); }
-.zk b { display: block; font-size: 1.05em; margin-bottom: 6px; }
-.zk span { color: var(--leise); font-size: .85em; }
-#zk-voll {
-  position: fixed; inset: 0; z-index: 50; background: var(--flaeche);
-  display: flex; flex-direction: column; justify-content: center; align-items: center;
-  padding: max(24px, env(safe-area-inset-top)) 32px max(24px, env(safe-area-inset-bottom)); text-align: center; gap: 28px;
-}
-#zk-voll .en { font-size: max(48px, 2.6em); font-weight: 800; line-height: 1.15; max-width: 22ch; }
-#zk-voll .de { font-size: 1.1em; color: var(--leise); }
-
 /* ---------- Formulare ---------- */
 label { display: block; font-weight: 700; margin: 12px 0 6px; }
 input[type=text], textarea {
@@ -346,3 +333,59 @@ h1 { font-size: 1.7em; letter-spacing: -.01em; }
 #inhalt > :nth-child(4) { animation-delay: 120ms; } #inhalt > :nth-child(5) { animation-delay: 160ms; }
 #inhalt > :nth-child(n+6) { animation-delay: 200ms; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Lesen und Fun Fact ---------- */
+.niveau { display: inline-block; padding: 2px 14px; border-radius: 999px; background: var(--haupt-hell); color: var(--haupt-dunkel); font-weight: 800; margin-bottom: 8px; }
+.artikel .text-en { font-size: 1.15em; line-height: 1.7; max-width: 38em; }
+.woerterliste { margin: 0; padding-left: 1.2em; } .woerterliste li { margin: 4px 0; }
+.frage h3 { margin-bottom: 14px; }
+.antwort { justify-content: flex-start; text-align: left; width: 100%; }
+.antwort.richtig { background: var(--gut-hell); border-color: var(--gut); color: var(--gut); opacity: 1; }
+.antwort.fast { background: var(--fast-hell); border-color: var(--fast); color: var(--fast); opacity: 1; }
+.kachel.fakt { color: #fff; background: var(--grad-held); color: #fff; box-shadow: var(--sch-held); border-color: transparent; }
+.kachel.fakt .fakt-kopf { font-family: var(--anzeige); font-weight: 800; opacity: .95; }
+.kachel.fakt .fakt-text { font-family: var(--anzeige); font-size: 1.25em; line-height: 1.3; margin: 8px 0 12px; }
+.kachel.fakt .status { color: #fff; text-decoration: underline; }
+
+/* ---------- Farben: Meer, Sonne, Korallrot ---------- */
+:root {
+  --bg: #f4f9f9; --text: #14262b; --leise: #34484d; --rand: #b8cdd0;
+  --haupt: #0b5c66; --haupt-2: #0b5c66; --haupt-dunkel: #073f48; --haupt-hell: #dcf0ef;
+  --warm: #86280f; --warm-hell: #fff3ec; --akzent: #f08a4b;
+  --gut: #17603a; --gut-hell: #dcf1e4; --fast: #6b4700; --fast-hell: #fdeecf;
+  --sch-glas: inset 0 1px 0 rgba(255,255,255,.95), 0 1px 2px rgba(7,63,72,.06), 0 14px 34px rgba(7,63,72,.13);
+  --sch-hoch: inset 0 1px 0 rgba(255,255,255,.95), 0 2px 4px rgba(7,63,72,.08), 0 24px 48px rgba(7,63,72,.22);
+  --sch-held: 0 18px 40px rgba(11,92,102,.38);
+  --glas: rgba(255,255,255,.62);
+}
+html {
+  background:
+    radial-gradient(700px 520px at 4% 6%, rgba(11,140,150,.34), transparent 70%),
+    radial-gradient(640px 560px at 96% 4%, rgba(240,138,75,.34), transparent 70%),
+    radial-gradient(760px 600px at 70% 100%, rgba(255,214,120,.30), transparent 70%),
+    radial-gradient(600px 520px at 0% 100%, rgba(11,92,102,.18), transparent 70%),
+    linear-gradient(160deg, #f7fbfb, #eaf5f5);
+  background-attachment: fixed;
+}
+.bk.r0 .bk-bild { background-image: linear-gradient(135deg, #073f48, #0b8c96); }
+.bk.r1 .bk-bild { background-image: linear-gradient(135deg, #073f48, #2f7fa8); }
+.bk.r2 .bk-bild { background-image: linear-gradient(135deg, #7a2a12, #d4663a); }
+.bk.r3 .bk-bild { background-image: linear-gradient(135deg, #6a1f2e, #c4455a); }
+.bk.r4 .bk-bild { background-image: linear-gradient(135deg, #073f48, #3f8f63); }
+
+/* ---------- Schrift und Symbole nach Milchglas v2 (lokal eingebunden, keine Verbindung ins Netz) ---------- */
+:root {
+  --anzeige: "Baloo 2", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --text-schrift: "Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body { font-family: var(--text-schrift); font-weight: 500; }
+h1, h2, h3, .nav-titel, .niveau, .bk-titel, .fakt-kopf, .fakt-text { font-family: var(--anzeige); font-weight: 700; }
+h1 { font-size: 1.75em; }
+p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
+.sym { width: 1.35em; height: 1.35em; display: block; }
+#nav a .ic { display: flex; align-items: center; justify-content: center; width: 1.6em; }
+#nav a.aktiv .ic { color: var(--haupt); }
+/* kein Kasten mit nur einem Seitenstrich */
+.tipp { padding-left: 22px; }
+.tipp::before { display: none; }
+.tipp { background: var(--warm-hell); box-shadow: none; }
