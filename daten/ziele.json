@@ -1,0 +1,125 @@
+{
+ "hinweis": "Reiseroute, Vorschlag vom 21.11.2026. fertig=true erst, wenn das Reiseziel geliefert ist.",
+ "ziele": [
+  {
+   "id": "z01",
+   "nr": 1,
+   "titel": "Café an der Promenade",
+   "situationen": "bestellen, Sonderwünsche, bezahlen, Trinkgeld",
+   "muster": "höflich bitten: Could I …? I'd like …",
+   "frei": "2026-12-24",
+   "fertig": false,
+   "hinweis": "Ab Weihnachten"
+  },
+  {
+   "id": "z02",
+   "nr": 2,
+   "titel": "Hotel am Meer",
+   "situationen": "einchecken, nachfragen, Problem im Zimmer, auschecken",
+   "muster": "there is/are, Could you …? Would you mind …?",
+   "frei": "2026-12-24",
+   "fertig": false,
+   "hinweis": "Ab Weihnachten"
+  },
+  {
+   "id": "z03",
+   "nr": 3,
+   "titel": "Am Flughafen",
+   "situationen": "einchecken, Gepäck, Sicherheitskontrolle, Gate, Verspätung",
+   "muster": "Fragewörter, How long / How often",
+   "frei": "2027-01-15",
+   "fertig": false,
+   "hinweis": "Kommt im Januar"
+  },
+  {
+   "id": "z04",
+   "nr": 4,
+   "titel": "An Bord: Kreuzfahrt",
+   "situationen": "Kabine, Bordkarte, Ansagen verstehen, Treffpunkt",
+   "muster": "Ansagen verstehen, Uhrzeiten",
+   "frei": "2027-02-15",
+   "fertig": false,
+   "hinweis": "Kommt im Februar"
+  },
+  {
+   "id": "z05",
+   "nr": 5,
+   "titel": "Restaurant am Abend",
+   "situationen": "reservieren, Speisekarte, Allergien, sich beschweren",
+   "muster": "some/any, much/many, Mengen",
+   "frei": "2027-03-15",
+   "fertig": false,
+   "hinweis": "Kommt im März"
+  },
+  {
+   "id": "z06",
+   "nr": 6,
+   "titel": "Landgang und Ausflüge",
+   "situationen": "Führung, Eintritt, Treffpunkt am Bus, Fotos",
+   "muster": "Present perfect: Have you ever …?",
+   "frei": "2027-04-15",
+   "fertig": false,
+   "hinweis": "Kommt im April"
+  },
+  {
+   "id": "z07",
+   "nr": 7,
+   "titel": "Markt und Einkaufen",
+   "situationen": "Preis fragen, handeln, Größe, umtauschen",
+   "muster": "Vergleiche: cheaper, the best, as … as",
+   "frei": "2027-05-15",
+   "fertig": false,
+   "hinweis": "Kommt im Mai"
+  },
+  {
+   "id": "z08",
+   "nr": 8,
+   "titel": "Small Talk an Deck",
+   "situationen": "sich vorstellen, Familie, Reisen, Wetter",
+   "muster": "Present simple, Fragen zurückgeben",
+   "frei": "2027-06-15",
+   "fertig": false,
+   "hinweis": "Kommt im Juni"
+  },
+  {
+   "id": "z09",
+   "nr": 9,
+   "titel": "Arzt und Apotheke",
+   "situationen": "Beschwerden, Medikamente, Notfall",
+   "muster": "should / must / have to",
+   "frei": "2027-07-15",
+   "fertig": false,
+   "hinweis": "Kommt im Juli"
+  },
+  {
+   "id": "z10",
+   "nr": 10,
+   "titel": "Wenn etwas schiefgeht",
+   "situationen": "Koffer weg, Anschluss verpasst, Beschwerde, Hilfe holen",
+   "muster": "Past simple: Was ist passiert?",
+   "frei": "2027-08-15",
+   "fertig": false,
+   "hinweis": "Kommt im August"
+  },
+  {
+   "id": "z11",
+   "nr": 11,
+   "titel": "Planen und buchen",
+   "situationen": "Mail ans Hotel, Telefon, Transfer, Mietwagen",
+   "muster": "going to, will, Datum und Uhrzeit",
+   "frei": "2027-09-15",
+   "fertig": false,
+   "hinweis": "Kommt im September"
+  },
+  {
+   "id": "z12",
+   "nr": 12,
+   "titel": "Erzählen und Wünsche",
+   "situationen": "vom Urlaub erzählen, empfehlen, Wenn ich könnte …",
+   "muster": "Past simple und Present perfect, If-Sätze, would like",
+   "frei": "2027-10-15",
+   "fertig": false,
+   "hinweis": "Kommt im Oktober"
+  }
+ ]
+}

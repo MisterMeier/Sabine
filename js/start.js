@@ -1,0 +1,111 @@
+// Startseite und Wegweiser (wird als Letztes geladen).
+'use strict';
+{
+const h = App.h;
+
+const ROUTEN = {
+  start: { titel: () => gruss(), zeige: el => startseite(el) },
+  reise: { titel: 'Meine Reise', zeige: el => App.zeigeReise(el) },
+  'reise/pass': { titel: 'Mein Reisepass', zurueck: 'reise', zeige: el => App.zeigePass(el) },
+  training: { titel: 'Training', zeige: el => App.zeigeTraining(el, false) },
+  'training/kurz': { titel: 'Training', nav: 'training', zeige: el => App.zeigeTraining(el, true) },
+  karte: { titel: 'Meine Weltkarte', zeige: el => App.zeigeKarte(el) },
+  'karte/neu': { titel: 'Eintragen', zurueck: 'karte', zeige: el => App.zeigeKarteNeu(el) },
+  zeigekarten: { titel: 'Zeigekarten', zeige: el => App.zeigeZeigekarten(el) },
+  woerter: { titel: 'Meine Wörter', zeige: el => App.zeigeWoerter(el) },
+  mehr: { titel: 'Mehr', zeige: el => App.zeigeMehr(el) }
+};
+Object.entries(App.UNTERSEITEN).forEach(([id, name]) => {
+  ROUTEN['mehr/' + id] = { titel: name, zurueck: 'mehr', zeige: el => App.zeigeUnterseite(el, id) };
+});
+
+function gruss() {
+  const s = new Date().getHours();
+  return (s < 11 ? 'Guten Morgen' : s < 18 ? 'Guten Tag' : 'Guten Abend') + ', ' + App.S.name + '!';
+}
+
+// Wochenziel ohne Strafe: 4 Tage pro Woche sind eine gute Reisewoche
+function woche() {
+  const heute = new Date(), mo = new Date(heute);
+  mo.setDate(heute.getDate() - ((heute.getDay() + 6) % 7));
+  const tage = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(mo); d.setDate(mo.getDate() + i);
+    const iso = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    tage.push({ iso, name: ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'][i], ja: App.S.tage.includes(iso), heute: iso === App.todayISO() });
+  }
+  return tage;
+}
+
+async function startseite(el) {
+  const w = woche(), anzahl = w.filter(t => t.ja).length;
+  let ziel = null;
+  try { ziel = (await App.daten('ziele')).ziele[0]; } catch (e) {}
+
+  const erinnerung = App.sicherung.erinnerungFaellig() ? h('div', { class: 'meldung info' },
+    h('p', null, 'Kleine Erinnerung: Magst du eine Sicherung machen? Dann geht dein Lernstand nie verloren.'),
+    h('div', { class: 'reihe' },
+      h('a', { class: 'knopf haupt', href: '#mehr/sicherung' }, 'Jetzt sichern'),
+      App.knopf('Später', () => { App.S.erinnertAm = App.todayISO(); App.speichern(); startseite(el); }))) : null;
+
+  el.replaceChildren(
+    erinnerung,
+    !App.S.tage.length ? App.tipp(h('span', null, 'Schön, dass du da bist! Wenn du magst, lies zuerst ', h('a', { href: '#mehr/anfang' }, 'So fängst du an'), '.')) : null,
+    h('div', { class: 'start-gitter' },
+      h('div', { class: 'start-haupt' },
+        h('a', { class: 'knopf haupt gross', href: '#training' }, 'Heute: 12 Minuten Englisch'),
+        h('a', { class: 'knopf zweit breit', href: '#training/kurz' }, 'Wenig Zeit heute (5 Minuten)'),
+        h('div', { class: 'kachel', style: 'margin-top:24px' },
+          h('h3', null, 'Meine Woche'),
+          h('p', { style: 'margin:0' }, anzahl >= 4 ? `${anzahl} Tage – eine gute Reisewoche!` : `${anzahl} von 4 Tagen`),
+          h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
+            w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))),
+      h('div', null,
+      h('a', { class: 'kachel klick', href: '#reise' },
+        h('h3', null, 'Meine Reise'),
+        ziel ? h('p', null, 'Nächstes Ziel: ', h('b', null, ziel.titel)) : null,
+        ziel ? h('p', { class: 'leise' }, ziel.situationen) : null,
+        h('p', { class: 'status', style: 'margin:0' }, ziel && ziel.fertig ? 'Los geht’s' : 'Kommt bald')),
+      await App.karteKachel())
+    )
+  );
+}
+
+// ---------- Wegweiser ----------
+const inhalt = document.getElementById('inhalt'), titel = document.getElementById('titel'), zurueck = document.getElementById('zurueck');
+let zurueckZiel = null;
+zurueck.onclick = () => { location.hash = zurueckZiel || 'start'; };
+
+async function zeigen() {
+  App.leise();
+  document.getElementById('zk-voll')?.remove();
+  document.getElementById('dialog').hidden = true;
+  const pfad = (location.hash || '#start').slice(1);
+  const r = ROUTEN[pfad] || ROUTEN.start;
+  titel.textContent = typeof r.titel === 'function' ? r.titel() : r.titel;
+  document.title = titel.textContent + ' · Englisch auf Reisen';
+  zurueckZiel = r.zurueck || null;
+  zurueck.hidden = !r.zurueck;
+  const nav = r.nav || pfad.split('/')[0];
+  document.querySelectorAll('#nav a').forEach(a => {
+    const an = a.dataset.nav === nav || (!ROUTEN[pfad] && a.dataset.nav === 'start');
+    a.classList.toggle('aktiv', an);
+    if (an) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  try { await r.zeige(inhalt); }
+  catch (e) {
+    console.error(e);
+    inhalt.replaceChildren(h('div', { class: 'meldung info' }, 'Das hat gerade nicht geklappt. Bitte schließe die App und öffne sie noch einmal.'));
+  }
+  window.scrollTo(0, 0);
+}
+
+App.schriftSetzen();
+window.addEventListener('hashchange', zeigen);
+zeigen();
+
+// Offline-Betrieb
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('sw.js').catch(e => console.warn('Offline nicht bereit', e));
+}
+}

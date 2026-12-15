@@ -1,0 +1,89 @@
+{
+ "hinweis": "Zeigekarten, erste 14 von 20.",
+ "karten": [
+  {
+   "id": "zk01",
+   "gruppe": "Verstehen",
+   "en": "Could you speak more slowly, please?",
+   "de": "Könnten Sie bitte langsamer sprechen?"
+  },
+  {
+   "id": "zk02",
+   "gruppe": "Verstehen",
+   "en": "Sorry, I don't understand.",
+   "de": "Entschuldigung, ich verstehe das nicht."
+  },
+  {
+   "id": "zk03",
+   "gruppe": "Verstehen",
+   "en": "Could you write it down, please?",
+   "de": "Könnten Sie es bitte aufschreiben?"
+  },
+  {
+   "id": "zk04",
+   "gruppe": "Essen",
+   "en": "I'm allergic to nuts.",
+   "de": "Ich bin allergisch gegen Nüsse."
+  },
+  {
+   "id": "zk05",
+   "gruppe": "Essen",
+   "en": "Could I have the bill, please?",
+   "de": "Die Rechnung, bitte."
+  },
+  {
+   "id": "zk06",
+   "gruppe": "Essen",
+   "en": "A table for two, please.",
+   "de": "Einen Tisch für zwei, bitte."
+  },
+  {
+   "id": "zk07",
+   "gruppe": "Hotel",
+   "en": "We have a reservation.",
+   "de": "Wir haben eine Reservierung."
+  },
+  {
+   "id": "zk08",
+   "gruppe": "Hotel",
+   "en": "The air conditioning isn't working.",
+   "de": "Die Klimaanlage funktioniert nicht."
+  },
+  {
+   "id": "zk09",
+   "gruppe": "Unterwegs",
+   "en": "How do I get to the port?",
+   "de": "Wie komme ich zum Hafen?"
+  },
+  {
+   "id": "zk10",
+   "gruppe": "Unterwegs",
+   "en": "Please take me to this address.",
+   "de": "Bitte bringen Sie mich zu dieser Adresse."
+  },
+  {
+   "id": "zk11",
+   "gruppe": "Notfall",
+   "en": "Please call a doctor.",
+   "de": "Bitte rufen Sie einen Arzt."
+  },
+  {
+   "id": "zk12",
+   "gruppe": "Notfall",
+   "en": "I've lost my bag.",
+   "de": "Ich habe meine Tasche verloren."
+  },
+  {
+   "id": "zk13",
+   "gruppe": "Notfall",
+   "en": "Where is the nearest pharmacy?",
+   "de": "Wo ist die nächste Apotheke?"
+  },
+  {
+   "id": "zk14",
+   "gruppe": "Notfall",
+   "en": "Please help me.",
+   "de": "Bitte helfen Sie mir."
+  }
+ ]
+}

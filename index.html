@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Englisch auf Reisen</title>
+<meta name="theme-color" content="#1d4e6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Englisch">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <nav id="nav" aria-label="Hauptmenü">
+    <div class="nav-titel">Englisch<br>auf Reisen</div>
+    <a href="#start" data-nav="start"><span class="ic" aria-hidden="true">⌂</span><span>Start</span></a>
+    <a href="#reise" data-nav="reise"><span class="ic" aria-hidden="true">✈</span><span class="lang">Meine Reise</span><span class="kurz">Reise</span></a>
+    <a href="#training" data-nav="training"><span class="ic" aria-hidden="true">✓</span><span>Training</span></a>
+    <a href="#karte" data-nav="karte"><span class="ic" aria-hidden="true">◍</span><span class="lang">Weltkarte</span><span class="kurz">Karte</span></a>
+    <a href="#zeigekarten" data-nav="zeigekarten"><span class="ic" aria-hidden="true">▣</span><span class="lang">Zeigekarten</span><span class="kurz">Zeigen</span></a>
+    <a href="#woerter" data-nav="woerter"><span class="ic" aria-hidden="true">✎</span><span class="lang">Meine Wörter</span><span class="kurz">Wörter</span></a>
+    <a href="#mehr" data-nav="mehr"><span class="ic" aria-hidden="true">≡</span><span>Mehr</span></a>
+  </nav>
+  <div id="haupt">
+    <header id="kopf">
+      <button id="zurueck" class="knopf zweit" hidden>‹ Zurück</button>
+      <h1 id="titel">Start</h1>
+    </header>
+    <main id="inhalt" tabindex="-1"></main>
+  </div>
+</div>
+<div id="dialog" hidden role="dialog" aria-modal="true"><div class="dialog-box"><p id="dialog-text"></p><div class="reihe" id="dialog-knoepfe"></div></div></div>
+<noscript><p style="font-size:24px;padding:24px">Bitte JavaScript einschalten.</p></noscript>
+<script src="js/speicher.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/karteikasten.js"></script>
+<script src="js/sprechen.js"></script>
+<script src="js/sicherung.js"></script>
+<script src="js/training.js"></script>
+<script src="js/reise.js"></script>
+<script src="js/karte.js"></script>
+<script src="js/zeigekarten.js"></script>
+<script src="js/woerter.js"></script>
+<script src="js/mehr.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>

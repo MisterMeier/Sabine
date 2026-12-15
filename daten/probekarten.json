@@ -1,0 +1,65 @@
+{
+ "hinweis": "Reise-Starter: kleine Probe-Karten, bis Reiseziel 1 da ist.",
+ "karten": [
+  {
+   "id": "p01",
+   "en": "Excuse me.",
+   "de": "Entschuldigung."
+  },
+  {
+   "id": "p02",
+   "en": "Could I have the bill, please?",
+   "de": "Die Rechnung, bitte."
+  },
+  {
+   "id": "p03",
+   "en": "How much is it?",
+   "de": "Wie viel kostet das?"
+  },
+  {
+   "id": "p04",
+   "en": "Could you say that again, please?",
+   "de": "Können Sie das bitte noch einmal sagen?"
+  },
+  {
+   "id": "p05",
+   "en": "I'd like a table for two, please.",
+   "de": "Ich hätte gern einen Tisch für zwei."
+  },
+  {
+   "id": "p06",
+   "en": "Is breakfast included?",
+   "de": "Ist das Frühstück inklusive?"
+  },
+  {
+   "id": "p07",
+   "en": "Where is the lift?",
+   "de": "Wo ist der Aufzug?"
+  },
+  {
+   "id": "p08",
+   "en": "a window seat",
+   "de": "ein Fensterplatz"
+  },
+  {
+   "id": "p09",
+   "en": "the boarding pass",
+   "de": "die Bordkarte"
+  },
+  {
+   "id": "p10",
+   "en": "sunscreen",
+   "de": "die Sonnencreme"
+  },
+  {
+   "id": "p11",
+   "en": "a shore excursion",
+   "de": "ein Landausflug"
+  },
+  {
+   "id": "p12",
+   "en": "That's very kind of you.",
+   "de": "Das ist sehr nett von Ihnen."
+  }
+ ]
+}
