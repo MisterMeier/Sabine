@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUS = os.path.join(WURZEL, 'tools', 'bilder-test'); os.makedirs(AUS, exist_ok=True)
-ROUTEN = ['start', 'karte', 'karte/neu', 'reise', 'reise/pass', 'training', 'lesen', 'woerter', 'mehr', 'mehr/einstellungen', 'mehr/sicherung', 'mehr/sprechtest', 'mehr/anfang', 'mehr/datenschutz']
+ROUTEN = ['start', 'karte', 'karte/neu', 'reise', 'reise/pass', 'training', 'lesen', 'woerter', 'woerter/cafe', 'mehr', 'mehr/einstellungen', 'mehr/sicherung', 'mehr/sprechtest', 'mehr/anfang', 'mehr/datenschutz']
 GROESSEN = {'ipad-quer': (1180, 820), 'ipad-hoch': (820, 1180), 'handy': (390, 844)}
 
 PRUEF_JS = r"""() => {

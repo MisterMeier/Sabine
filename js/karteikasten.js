@@ -22,13 +22,18 @@ App.kk = {
   }
 };
 
-// Alle Karten, die Sabine lernen kann: Probe-Karten (bis Reiseziel 1 kommt) + eigene Wörter.
-// Später kommen hier die Wörter der freigeschalteten Lektionen dazu.
+// Alle Karten, die du lernen kannst: Wörter der gestarteten Themen + eigene Wörter.
+// Ist noch kein Thema gestartet, beginnen „Höflich sein“ und „Café“ von allein.
+App.themenGestartet = async () => {
+  const { themen } = await App.daten('wortschatz');
+  if (!Object.keys(App.S.themen).length) { ['hoeflich', 'cafe'].forEach(i => App.S.themen[i] = true); App.speichern(); }
+  return themen.filter(t => App.S.themen[t.id]);
+};
 App.alleKarten = async () => {
-  let probe = [];
-  try { probe = (await App.daten('probekarten')).karten; } catch (e) {}
+  let karten = [];
+  try { karten = (await App.themenGestartet()).flatMap(t => t.woerter); } catch (e) {}
   const eigene = App.S.eigene.map(w => ({ id: 'e-' + w.id, en: w.en, de: w.de, eigen: true }));
-  return [...probe, ...eigene];
+  return [...karten, ...eigene];
 };
 
 // ---- Tolerante Antwortprüfung (Artikel, „to“, Satzzeichen egal; mehrere Bedeutungen) ----

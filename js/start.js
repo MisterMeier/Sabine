@@ -85,7 +85,7 @@ async function zeigen() {
   App.leise();
     document.getElementById('dialog').hidden = true;
   const pfad = (location.hash || '#start').slice(1);
-  const r = ROUTEN[pfad] || (pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
+  const r = ROUTEN[pfad] || (pfad.startsWith('woerter/') ? { titel: 'Vokabelheft', zurueck: 'woerter', zeige: el => App.zeigeThema(el, pfad.slice(8)) } : pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
   titel.textContent = typeof r.titel === 'function' ? r.titel() : r.titel;
   document.title = titel.textContent + ' · Englisch auf Reisen';
   zurueckZiel = r.zurueck || null;

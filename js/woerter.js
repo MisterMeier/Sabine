@@ -3,13 +3,41 @@
 {
 const h = App.h;
 
-App.zeigeWoerter = el => {
+const gelernt = (t) => t.woerter.filter(x => { const c = App.kk.zustand(x.id); return c && c.f >= 2; }).length;
+
+App.zeigeThema = async (el, id) => {
+  const { themen } = await App.daten('wortschatz');
+  const t = themen.find(x => x.id === id);
+  if (!t) { location.hash = 'woerter'; return; }
+  const laeuft = !!App.S.themen[t.id];
+  el.replaceChildren(
+    h('p', { class: 'leise' }, t.untertitel + ' · ' + t.woerter.length + ' Einträge'),
+    h('div', { class: 'reihe', style: 'margin-bottom:16px' }, laeuft
+      ? h('span', { class: 'status' }, `Im Training · ${gelernt(t)} von ${t.woerter.length} sicher`)
+      : App.knopf('Dieses Thema ins Training aufnehmen', () => { App.S.themen[t.id] = true; App.speichern(); App.zeigeThema(el, id); }, 'haupt')),
+    h('ul', { class: 'liste' }, t.woerter.map(x => h('li', null,
+      h('div', { class: 'txt' }, h('b', { lang: 'en' }, x.en), h('span', { class: 'niveau klein' }, x.n), h('br'), h('span', null, x.de),
+        h('div', { class: 'leise klein', lang: 'en' }, x.b)),
+      App.knopf('▶ Anhören', () => App.sprich(x.en), 'zweit')))));
+};
+
+App.zeigeWoerter = async el => {
+  const { themen } = await App.daten('wortschatz');
   const en = h('input', { type: 'text', id: 'w-en', lang: 'en', autocapitalize: 'none', placeholder: 'z. B. sunscreen' });
   const de = h('input', { type: 'text', id: 'w-de', placeholder: 'z. B. Sonnencreme' });
   const liste = App.S.eigene.slice().reverse();
 
   el.replaceChildren(
-    App.tipp('Schreib hier Wörter auf, die dir im Urlaub begegnen. Sie kommen von allein in dein Training.'),
+    App.tipp('Hier ist dein Wortschatz. Wähle Themen für dein Training. Eigene Wörter schreibst du weiter unten auf.'),
+    h('h2', null, 'Wortschatz nach Themen'),
+    h('div', { class: 'gitter themen' }, themen.map(t => {
+      const an = !!App.S.themen[t.id];
+      return h('a', { class: 'kachel klick', href: '#woerter/' + t.id },
+        h('h3', null, t.titel),
+        h('p', { class: 'leise klein' }, t.untertitel),
+        h('span', { class: 'status' }, an ? `Im Training · ${gelernt(t)} von ${t.woerter.length} sicher` : `${t.woerter.length} Einträge · noch nicht gestartet`));
+    })),
+    h('h2', { style: 'margin-top:32px' }, 'Eigene Wörter'),
     h('div', { class: 'kachel' },
       h('h2', null, 'Neues Wort'),
       h('label', { for: 'w-en' }, 'Auf Englisch'), en,

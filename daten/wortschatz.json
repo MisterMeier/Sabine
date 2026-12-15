@@ -1,0 +1,3550 @@
+{
+"hinweis": "Wortschatz nach Themen. Niveau aus CEFR-J (Tono Laboratory, TUFS), soweit das Wort dort steht; Sätze und Übersetzungen eigens geschrieben.",
+"themen": [
+{
+"id": "hoeflich",
+"titel": "Höflich sein",
+"untertitel": "Die wichtigsten Sätze für jede Situation",
+"woerter": [
+{
+"id": "hoeflich-01",
+"en": "Excuse me.",
+"de": "Entschuldigung.",
+"b": "Excuse me, is this seat free?",
+"bd": "Entschuldigung, ist dieser Platz frei?",
+"n": "A2"
+},
+{
+"id": "hoeflich-02",
+"en": "Sorry.",
+"de": "Verzeihung.",
+"b": "Sorry, I didn't see you.",
+"bd": "Verzeihung, ich habe Sie nicht gesehen.",
+"n": "A2"
+},
+{
+"id": "hoeflich-03",
+"en": "Please.",
+"de": "Bitte.",
+"b": "A coffee, please.",
+"bd": "Einen Kaffee, bitte.",
+"n": "A2"
+},
+{
+"id": "hoeflich-04",
+"en": "Thank you very much.",
+"de": "Vielen Dank.",
+"b": "Thank you very much for your help.",
+"bd": "Vielen Dank für Ihre Hilfe.",
+"n": "A2"
+},
+{
+"id": "hoeflich-05",
+"en": "You're welcome.",
+"de": "Gern geschehen.",
+"b": "You're welcome, enjoy your stay.",
+"bd": "Gern geschehen, genießen Sie Ihren Aufenthalt.",
+"n": "A2"
+},
+{
+"id": "hoeflich-06",
+"en": "Could I have …, please?",
+"de": "Könnte ich … haben, bitte?",
+"b": "Could I have the menu, please?",
+"bd": "Könnte ich die Speisekarte haben, bitte?",
+"n": "A2"
+},
+{
+"id": "hoeflich-07",
+"en": "I'd like …",
+"de": "Ich hätte gern …",
+"b": "I'd like a table for two.",
+"bd": "Ich hätte gern einen Tisch für zwei.",
+"n": "A2"
+},
+{
+"id": "hoeflich-08",
+"en": "Could you help me, please?",
+"de": "Könnten Sie mir bitte helfen?",
+"b": "Could you help me with my suitcase, please?",
+"bd": "Könnten Sie mir bitte mit meinem Koffer helfen?",
+"n": "A2"
+},
+{
+"id": "hoeflich-09",
+"en": "Would you mind …?",
+"de": "Würde es Ihnen etwas ausmachen, …?",
+"b": "Would you mind closing the window?",
+"bd": "Würde es Ihnen etwas ausmachen, das Fenster zu schließen?",
+"n": "A2"
+},
+{
+"id": "hoeflich-10",
+"en": "Do you speak German?",
+"de": "Sprechen Sie Deutsch?",
+"b": "Do you speak German at the reception?",
+"bd": "Sprechen Sie an der Rezeption Deutsch?",
+"n": "A2"
+},
+{
+"id": "hoeflich-11",
+"en": "I don't understand.",
+"de": "Ich verstehe das nicht.",
+"b": "Sorry, I don't understand.",
+"bd": "Entschuldigung, das verstehe ich nicht.",
+"n": "A2"
+},
+{
+"id": "hoeflich-12",
+"en": "Could you say that again?",
+"de": "Könnten Sie das noch einmal sagen?",
+"b": "Could you say that again, more slowly?",
+"bd": "Könnten Sie das noch einmal sagen, langsamer?",
+"n": "A2"
+},
+{
+"id": "hoeflich-13",
+"en": "Could you speak more slowly?",
+"de": "Könnten Sie langsamer sprechen?",
+"b": "Could you speak more slowly, please?",
+"bd": "Könnten Sie bitte langsamer sprechen?",
+"n": "A2"
+},
+{
+"id": "hoeflich-14",
+"en": "My English is not very good.",
+"de": "Mein Englisch ist nicht sehr gut.",
+"b": "My English is not very good, but I'm learning.",
+"bd": "Mein Englisch ist nicht sehr gut, aber ich lerne.",
+"n": "A2"
+},
+{
+"id": "hoeflich-15",
+"en": "What does … mean?",
+"de": "Was bedeutet …?",
+"b": "What does \"delayed\" mean?",
+"bd": "Was bedeutet „delayed“?",
+"n": "A2"
+},
+{
+"id": "hoeflich-16",
+"en": "How do you say … in English?",
+"de": "Wie sagt man … auf Englisch?",
+"b": "How do you say \"Fähre\" in English?",
+"bd": "Wie sagt man „Fähre“ auf Englisch?",
+"n": "A2"
+},
+{
+"id": "hoeflich-17",
+"en": "Could you write it down?",
+"de": "Könnten Sie es aufschreiben?",
+"b": "Could you write it down for me?",
+"bd": "Könnten Sie es mir aufschreiben?",
+"n": "A2"
+},
+{
+"id": "hoeflich-18",
+"en": "That's very kind of you.",
+"de": "Das ist sehr freundlich von Ihnen.",
+"b": "That's very kind of you, thank you.",
+"bd": "Das ist sehr freundlich von Ihnen, danke.",
+"n": "A2"
+},
+{
+"id": "hoeflich-19",
+"en": "No problem.",
+"de": "Kein Problem.",
+"b": "No problem, take your time.",
+"bd": "Kein Problem, lassen Sie sich Zeit.",
+"n": "A2"
+},
+{
+"id": "hoeflich-20",
+"en": "Of course.",
+"de": "Natürlich.",
+"b": "Of course, one moment please.",
+"bd": "Natürlich, einen Moment bitte.",
+"n": "A2"
+},
+{
+"id": "hoeflich-21",
+"en": "Just a moment, please.",
+"de": "Einen Moment, bitte.",
+"b": "Just a moment, please. I'll check.",
+"bd": "Einen Moment, bitte. Ich schaue nach.",
+"n": "A2"
+},
+{
+"id": "hoeflich-22",
+"en": "After you.",
+"de": "Nach Ihnen.",
+"b": "After you, please.",
+"bd": "Nach Ihnen, bitte.",
+"n": "A2"
+},
+{
+"id": "hoeflich-23",
+"en": "Pardon?",
+"de": "Wie bitte?",
+"b": "Pardon? I didn't catch that.",
+"bd": "Wie bitte? Das habe ich nicht verstanden.",
+"n": "A2"
+},
+{
+"id": "hoeflich-24",
+"en": "Cheers!",
+"de": "Prost! / Danke!",
+"b": "Cheers! To a lovely holiday!",
+"bd": "Prost! Auf einen schönen Urlaub!",
+"n": "A2"
+},
+{
+"id": "hoeflich-25",
+"en": "Have a nice day!",
+"de": "Einen schönen Tag noch!",
+"b": "Thank you, have a nice day!",
+"bd": "Danke, einen schönen Tag noch!",
+"n": "A2"
+},
+{
+"id": "hoeflich-26",
+"en": "Nice to meet you.",
+"de": "Schön, Sie kennenzulernen.",
+"b": "Nice to meet you, I'm Sabine.",
+"bd": "Schön, Sie kennenzulernen, ich bin Sabine.",
+"n": "A2"
+},
+{
+"id": "hoeflich-27",
+"en": "How are you?",
+"de": "Wie geht es Ihnen?",
+"b": "Hello, how are you today?",
+"bd": "Hallo, wie geht es Ihnen heute?",
+"n": "A2"
+},
+{
+"id": "hoeflich-28",
+"en": "I'm fine, thank you.",
+"de": "Mir geht es gut, danke.",
+"b": "I'm fine, thank you, and you?",
+"bd": "Mir geht es gut, danke, und Ihnen?",
+"n": "A2"
+},
+{
+"id": "hoeflich-29",
+"en": "I'm afraid …",
+"de": "Leider …",
+"b": "I'm afraid we are fully booked.",
+"bd": "Leider sind wir ausgebucht.",
+"n": "A2"
+},
+{
+"id": "hoeflich-30",
+"en": "Is that all right?",
+"de": "Ist das in Ordnung?",
+"b": "Is that all right with you?",
+"bd": "Ist das in Ordnung für Sie?",
+"n": "A2"
+}
+]
+},
+{
+"id": "cafe",
+"titel": "Café und Getränke",
+"untertitel": "Bestellen, bezahlen, Wünsche äußern",
+"woerter": [
+{
+"id": "cafe-01",
+"en": "a cup of coffee",
+"de": "eine Tasse Kaffee",
+"b": "I'd like a cup of coffee, please.",
+"bd": "Ich hätte gern eine Tasse Kaffee, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-02",
+"en": "tea with milk",
+"de": "Tee mit Milch",
+"b": "Tea with milk and no sugar, please.",
+"bd": "Tee mit Milch und ohne Zucker, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-03",
+"en": "a glass of water",
+"de": "ein Glas Wasser",
+"b": "Could I have a glass of water?",
+"bd": "Könnte ich ein Glas Wasser haben?",
+"n": "A2"
+},
+{
+"id": "cafe-04",
+"en": "sparkling water",
+"de": "Wasser mit Kohlensäure",
+"b": "Sparkling water, please.",
+"bd": "Wasser mit Kohlensäure, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-05",
+"en": "still water",
+"de": "Wasser ohne Kohlensäure",
+"b": "A bottle of still water, please.",
+"bd": "Eine Flasche Wasser ohne Kohlensäure, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-06",
+"en": "orange juice",
+"de": "Orangensaft",
+"b": "A fresh orange juice, please.",
+"bd": "Einen frischen Orangensaft, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-07",
+"en": "cake",
+"de": "Kuchen",
+"b": "The cake looks delicious.",
+"bd": "Der Kuchen sieht lecker aus.",
+"n": "A1"
+},
+{
+"id": "cafe-08",
+"en": "croissant",
+"de": "Croissant",
+"b": "One croissant and a cappuccino, please.",
+"bd": "Ein Croissant und einen Cappuccino, bitte.",
+"n": "B1"
+},
+{
+"id": "cafe-09",
+"en": "sandwich",
+"de": "Sandwich",
+"b": "I'll have a cheese sandwich.",
+"bd": "Ich nehme ein Käsesandwich.",
+"n": "A1"
+},
+{
+"id": "cafe-10",
+"en": "sugar",
+"de": "Zucker",
+"b": "Could I have some sugar?",
+"bd": "Könnte ich etwas Zucker haben?",
+"n": "A1"
+},
+{
+"id": "cafe-11",
+"en": "milk",
+"de": "Milch",
+"b": "Could I have some more milk?",
+"bd": "Könnte ich noch etwas Milch haben?",
+"n": "A1"
+},
+{
+"id": "cafe-12",
+"en": "to order",
+"de": "bestellen",
+"b": "We would like to order, please.",
+"bd": "Wir möchten bestellen, bitte.",
+"n": "A1"
+},
+{
+"id": "cafe-13",
+"en": "to pay",
+"de": "bezahlen",
+"b": "Can I pay by card?",
+"bd": "Kann ich mit Karte zahlen?",
+"n": "A1"
+},
+{
+"id": "cafe-14",
+"en": "bill",
+"de": "Rechnung",
+"b": "Could we have the bill, please?",
+"bd": "Könnten wir bitte die Rechnung haben?",
+"n": "A2"
+},
+{
+"id": "cafe-15",
+"en": "change",
+"de": "Wechselgeld",
+"b": "Keep the change.",
+"bd": "Der Rest ist für Sie.",
+"n": "A1"
+},
+{
+"id": "cafe-16",
+"en": "tip",
+"de": "Trinkgeld",
+"b": "Is the tip included?",
+"bd": "Ist das Trinkgeld enthalten?",
+"n": "A2"
+},
+{
+"id": "cafe-17",
+"en": "to take away",
+"de": "zum Mitnehmen",
+"b": "Two coffees to take away, please.",
+"bd": "Zwei Kaffee zum Mitnehmen, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-18",
+"en": "to have here",
+"de": "hier essen/trinken",
+"b": "Is that to have here or to take away?",
+"bd": "Ist das zum Hier-Essen oder zum Mitnehmen?",
+"n": "A2"
+},
+{
+"id": "cafe-19",
+"en": "table",
+"de": "Tisch",
+"b": "Is this table free?",
+"bd": "Ist dieser Tisch frei?",
+"n": "A1"
+},
+{
+"id": "cafe-20",
+"en": "outside",
+"de": "draußen",
+"b": "Can we sit outside?",
+"bd": "Können wir draußen sitzen?",
+"n": "B2"
+},
+{
+"id": "cafe-21",
+"en": "menu",
+"de": "Speisekarte",
+"b": "Could we see the menu, please?",
+"bd": "Könnten wir bitte die Speisekarte sehen?",
+"n": "A2"
+},
+{
+"id": "cafe-22",
+"en": "special",
+"de": "Tagesangebot",
+"b": "What is today's special?",
+"bd": "Was ist das heutige Tagesangebot?",
+"n": "A1"
+},
+{
+"id": "cafe-23",
+"en": "decaffeinated",
+"de": "koffeinfrei",
+"b": "Do you have decaffeinated coffee?",
+"bd": "Haben Sie koffeinfreien Kaffee?",
+"n": "B1"
+},
+{
+"id": "cafe-24",
+"en": "oat milk",
+"de": "Hafermilch",
+"b": "Can I have oat milk instead?",
+"bd": "Kann ich stattdessen Hafermilch haben?",
+"n": "A2"
+},
+{
+"id": "cafe-25",
+"en": "a slice of …",
+"de": "ein Stück …",
+"b": "A slice of lemon cake, please.",
+"bd": "Ein Stück Zitronenkuchen, bitte.",
+"n": "A2"
+},
+{
+"id": "cafe-26",
+"en": "ice",
+"de": "Eis (Würfel)",
+"b": "Without ice, please.",
+"bd": "Ohne Eis, bitte.",
+"n": "A1"
+},
+{
+"id": "cafe-27",
+"en": "napkin",
+"de": "Serviette",
+"b": "Could I have a napkin?",
+"bd": "Könnte ich eine Serviette haben?",
+"n": "A2"
+},
+{
+"id": "cafe-28",
+"en": "spoon",
+"de": "Löffel",
+"b": "Could I have another spoon?",
+"bd": "Könnte ich noch einen Löffel haben?",
+"n": "A2"
+},
+{
+"id": "cafe-29",
+"en": "hot",
+"de": "heiß",
+"b": "Be careful, it's very hot.",
+"bd": "Vorsicht, es ist sehr heiß.",
+"n": "A1"
+},
+{
+"id": "cafe-30",
+"en": "strong",
+"de": "stark",
+"b": "I'd like a strong coffee.",
+"bd": "Ich hätte gern einen starken Kaffee.",
+"n": "A1"
+},
+{
+"id": "cafe-31",
+"en": "refill",
+"de": "Nachschlag (Getränk)",
+"b": "Is there a free refill?",
+"bd": "Gibt es kostenlosen Nachschenk?",
+"n": "B1"
+}
+]
+},
+{
+"id": "restaurant",
+"titel": "Restaurant und Essen",
+"untertitel": "Reservieren, bestellen, Wünsche und Allergien",
+"woerter": [
+{
+"id": "restaurant-01",
+"en": "reservation",
+"de": "Reservierung",
+"b": "I have a reservation for eight o'clock.",
+"bd": "Ich habe eine Reservierung für acht Uhr.",
+"n": "B1"
+},
+{
+"id": "restaurant-02",
+"en": "a table for two",
+"de": "ein Tisch für zwei",
+"b": "A table for two, please.",
+"bd": "Einen Tisch für zwei, bitte.",
+"n": "A2"
+},
+{
+"id": "restaurant-03",
+"en": "starter",
+"de": "Vorspeise",
+"b": "I'll have the soup as a starter.",
+"bd": "Ich nehme die Suppe als Vorspeise.",
+"n": "B1"
+},
+{
+"id": "restaurant-04",
+"en": "main course",
+"de": "Hauptgericht",
+"b": "For the main course I'd like the fish.",
+"bd": "Als Hauptgericht hätte ich gern den Fisch.",
+"n": "A2"
+},
+{
+"id": "restaurant-05",
+"en": "dessert",
+"de": "Nachspeise",
+"b": "What desserts do you have?",
+"bd": "Welche Nachspeisen haben Sie?",
+"n": "A2"
+},
+{
+"id": "restaurant-06",
+"en": "vegetarian",
+"de": "vegetarisch",
+"b": "Do you have a vegetarian option?",
+"bd": "Haben Sie eine vegetarische Option?",
+"n": "B1"
+},
+{
+"id": "restaurant-07",
+"en": "allergy",
+"de": "Allergie",
+"b": "I have an allergy to nuts.",
+"bd": "Ich habe eine Nussallergie.",
+"n": "B1"
+},
+{
+"id": "restaurant-08",
+"en": "gluten-free",
+"de": "glutenfrei",
+"b": "Is this dish gluten-free?",
+"bd": "Ist dieses Gericht glutenfrei?",
+"n": "B1"
+},
+{
+"id": "restaurant-09",
+"en": "ingredients",
+"de": "Zutaten",
+"b": "What are the ingredients?",
+"bd": "Was sind die Zutaten?",
+"n": "B1"
+},
+{
+"id": "restaurant-10",
+"en": "spicy",
+"de": "scharf",
+"b": "Is it very spicy?",
+"bd": "Ist es sehr scharf?",
+"n": "B1"
+},
+{
+"id": "restaurant-11",
+"en": "well done",
+"de": "gut durchgebraten",
+"b": "I'd like my steak well done.",
+"bd": "Ich hätte mein Steak gern gut durchgebraten.",
+"n": "A2"
+},
+{
+"id": "restaurant-12",
+"en": "medium",
+"de": "halb durch",
+"b": "Medium, please.",
+"bd": "Halb durch, bitte.",
+"n": "B1"
+},
+{
+"id": "restaurant-13",
+"en": "fish",
+"de": "Fisch",
+"b": "Is the fish fresh today?",
+"bd": "Ist der Fisch heute frisch?",
+"n": "A1"
+},
+{
+"id": "restaurant-14",
+"en": "chicken",
+"de": "Hähnchen",
+"b": "I'll have the grilled chicken.",
+"bd": "Ich nehme das gegrillte Hähnchen.",
+"n": "A1"
+},
+{
+"id": "restaurant-15",
+"en": "beef",
+"de": "Rindfleisch",
+"b": "Is this beef or lamb?",
+"bd": "Ist das Rind oder Lamm?",
+"n": "A1"
+},
+{
+"id": "restaurant-16",
+"en": "vegetables",
+"de": "Gemüse",
+"b": "Does it come with vegetables?",
+"bd": "Kommt es mit Gemüse?",
+"n": "B1"
+},
+{
+"id": "restaurant-17",
+"en": "rice",
+"de": "Reis",
+"b": "Could I have rice instead of chips?",
+"bd": "Könnte ich Reis statt Pommes haben?",
+"n": "A1"
+},
+{
+"id": "restaurant-18",
+"en": "chips",
+"de": "Pommes frites",
+"b": "Fish and chips, please.",
+"bd": "Fish and Chips, bitte.",
+"n": "B1"
+},
+{
+"id": "restaurant-19",
+"en": "salad",
+"de": "Salat",
+"b": "A green salad for me, please.",
+"bd": "Einen grünen Salat für mich, bitte.",
+"n": "A1"
+},
+{
+"id": "restaurant-20",
+"en": "soup",
+"de": "Suppe",
+"b": "The soup of the day is tomato.",
+"bd": "Die Tagessuppe ist Tomate.",
+"n": "A1"
+},
+{
+"id": "restaurant-21",
+"en": "red wine",
+"de": "Rotwein",
+"b": "A glass of red wine, please.",
+"bd": "Ein Glas Rotwein, bitte.",
+"n": "A2"
+},
+{
+"id": "restaurant-22",
+"en": "white wine",
+"de": "Weißwein",
+"b": "We'll have a bottle of white wine.",
+"bd": "Wir nehmen eine Flasche Weißwein.",
+"n": "A2"
+},
+{
+"id": "restaurant-23",
+"en": "a bottle of …",
+"de": "eine Flasche …",
+"b": "A bottle of water for the table, please.",
+"bd": "Eine Flasche Wasser für den Tisch, bitte.",
+"n": "A2"
+},
+{
+"id": "restaurant-24",
+"en": "to recommend",
+"de": "empfehlen",
+"b": "What would you recommend?",
+"bd": "Was würden Sie empfehlen?",
+"n": "B1"
+},
+{
+"id": "restaurant-25",
+"en": "to share",
+"de": "teilen",
+"b": "Can we share this dish?",
+"bd": "Können wir dieses Gericht teilen?",
+"n": "A2"
+},
+{
+"id": "restaurant-26",
+"en": "enough",
+"de": "genug",
+"b": "That's enough, thank you.",
+"bd": "Das reicht, danke.",
+"n": "A2"
+},
+{
+"id": "restaurant-27",
+"en": "delicious",
+"de": "lecker",
+"b": "The food was delicious.",
+"bd": "Das Essen war lecker.",
+"n": "A1"
+},
+{
+"id": "restaurant-28",
+"en": "cold",
+"de": "kalt",
+"b": "I'm sorry, but my soup is cold.",
+"bd": "Es tut mir leid, aber meine Suppe ist kalt.",
+"n": "A1"
+},
+{
+"id": "restaurant-29",
+"en": "service charge",
+"de": "Servicegebühr",
+"b": "Is the service charge included?",
+"bd": "Ist die Servicegebühr enthalten?",
+"n": "A2"
+},
+{
+"id": "restaurant-30",
+"en": "separate bills",
+"de": "getrennte Rechnungen",
+"b": "Could we have separate bills?",
+"bd": "Könnten wir getrennte Rechnungen haben?",
+"n": "A2"
+}
+]
+},
+{
+"id": "hotel",
+"titel": "Hotel und Zimmer",
+"untertitel": "Einchecken, Wünsche, Probleme im Zimmer",
+"woerter": [
+{
+"id": "hotel-01",
+"en": "reception",
+"de": "Rezeption",
+"b": "Please ask at reception.",
+"bd": "Bitte fragen Sie an der Rezeption.",
+"n": "B1"
+},
+{
+"id": "hotel-02",
+"en": "to check in",
+"de": "einchecken",
+"b": "I'd like to check in, please.",
+"bd": "Ich möchte einchecken, bitte.",
+"n": "A2"
+},
+{
+"id": "hotel-03",
+"en": "to check out",
+"de": "auschecken",
+"b": "What time do we have to check out?",
+"bd": "Um wie viel Uhr müssen wir auschecken?",
+"n": "A2"
+},
+{
+"id": "hotel-04",
+"en": "single room",
+"de": "Einzelzimmer",
+"b": "I booked a single room for three nights.",
+"bd": "Ich habe ein Einzelzimmer für drei Nächte gebucht.",
+"n": "A2"
+},
+{
+"id": "hotel-05",
+"en": "double room",
+"de": "Doppelzimmer",
+"b": "A double room with a sea view, please.",
+"bd": "Ein Doppelzimmer mit Meerblick, bitte.",
+"n": "A2"
+},
+{
+"id": "hotel-06",
+"en": "sea view",
+"de": "Meerblick",
+"b": "Is there a room with a sea view?",
+"bd": "Gibt es ein Zimmer mit Meerblick?",
+"n": "A2"
+},
+{
+"id": "hotel-07",
+"en": "balcony",
+"de": "Balkon",
+"b": "Does the room have a balcony?",
+"bd": "Hat das Zimmer einen Balkon?",
+"n": "A2"
+},
+{
+"id": "hotel-08",
+"en": "key card",
+"de": "Zimmerkarte",
+"b": "Here is your key card.",
+"bd": "Hier ist Ihre Zimmerkarte.",
+"n": "A2"
+},
+{
+"id": "hotel-09",
+"en": "floor",
+"de": "Stockwerk",
+"b": "Your room is on the third floor.",
+"bd": "Ihr Zimmer ist im dritten Stock.",
+"n": "A1"
+},
+{
+"id": "hotel-10",
+"en": "lift",
+"de": "Aufzug",
+"b": "The lift is on the left.",
+"bd": "Der Aufzug ist links.",
+"n": "B1"
+},
+{
+"id": "hotel-11",
+"en": "luggage",
+"de": "Gepäck",
+"b": "Could you keep our luggage until later?",
+"bd": "Könnten Sie unser Gepäck bis später aufbewahren?",
+"n": "B1"
+},
+{
+"id": "hotel-12",
+"en": "breakfast",
+"de": "Frühstück",
+"b": "What time is breakfast?",
+"bd": "Wann gibt es Frühstück?",
+"n": "A1"
+},
+{
+"id": "hotel-13",
+"en": "included",
+"de": "inklusive",
+"b": "Is breakfast included?",
+"bd": "Ist das Frühstück inklusive?",
+"n": "B1"
+},
+{
+"id": "hotel-14",
+"en": "wi-fi",
+"de": "WLAN",
+"b": "What is the wi-fi password?",
+"bd": "Wie lautet das WLAN-Passwort?",
+"n": "B1"
+},
+{
+"id": "hotel-15",
+"en": "password",
+"de": "Passwort",
+"b": "Could you write the password down?",
+"bd": "Könnten Sie das Passwort aufschreiben?",
+"n": "B1"
+},
+{
+"id": "hotel-16",
+"en": "towel",
+"de": "Handtuch",
+"b": "Could we have two more towels?",
+"bd": "Könnten wir zwei weitere Handtücher haben?",
+"n": "A1"
+},
+{
+"id": "hotel-17",
+"en": "pillow",
+"de": "Kissen",
+"b": "Could I have an extra pillow?",
+"bd": "Könnte ich noch ein Kissen haben?",
+"n": "B1"
+},
+{
+"id": "hotel-18",
+"en": "air conditioning",
+"de": "Klimaanlage",
+"b": "The air conditioning doesn't work.",
+"bd": "Die Klimaanlage funktioniert nicht.",
+"n": "B1"
+},
+{
+"id": "hotel-19",
+"en": "hot water",
+"de": "heißes Wasser",
+"b": "There is no hot water in the shower.",
+"bd": "In der Dusche gibt es kein heißes Wasser.",
+"n": "A2"
+},
+{
+"id": "hotel-20",
+"en": "noisy",
+"de": "laut",
+"b": "The room next door is very noisy.",
+"bd": "Das Zimmer nebenan ist sehr laut.",
+"n": "A2"
+},
+{
+"id": "hotel-21",
+"en": "to change rooms",
+"de": "das Zimmer wechseln",
+"b": "Could we change rooms, please?",
+"bd": "Könnten wir bitte das Zimmer wechseln?",
+"n": "A2"
+},
+{
+"id": "hotel-22",
+"en": "wake-up call",
+"de": "Weckruf",
+"b": "I'd like a wake-up call at seven.",
+"bd": "Ich hätte gern einen Weckruf um sieben.",
+"n": "A2"
+},
+{
+"id": "hotel-23",
+"en": "safe",
+"de": "Safe",
+"b": "Is there a safe in the room?",
+"bd": "Gibt es einen Safe im Zimmer?",
+"n": "A2"
+},
+{
+"id": "hotel-24",
+"en": "bill",
+"de": "Hotelrechnung",
+"b": "Could I have the bill for room 305?",
+"bd": "Könnte ich die Rechnung für Zimmer 305 haben?",
+"n": "A2"
+},
+{
+"id": "hotel-25",
+"en": "taxi",
+"de": "Taxi",
+"b": "Could you call a taxi for me?",
+"bd": "Könnten Sie mir ein Taxi rufen?",
+"n": "A1"
+},
+{
+"id": "hotel-26",
+"en": "late check-out",
+"de": "später Check-out",
+"b": "Is a late check-out possible?",
+"bd": "Ist ein später Check-out möglich?",
+"n": "A2"
+},
+{
+"id": "hotel-27",
+"en": "to book",
+"de": "buchen",
+"b": "I'd like to book a table for tonight.",
+"bd": "Ich möchte einen Tisch für heute Abend buchen.",
+"n": "A1"
+},
+{
+"id": "hotel-28",
+"en": "a map of the town",
+"de": "ein Stadtplan",
+"b": "Do you have a map of the town?",
+"bd": "Haben Sie einen Stadtplan?",
+"n": "A2"
+},
+{
+"id": "hotel-29",
+"en": "quiet",
+"de": "ruhig",
+"b": "I'd prefer a quiet room.",
+"bd": "Ich hätte lieber ein ruhiges Zimmer.",
+"n": "A1"
+}
+]
+},
+{
+"id": "flughafen",
+"titel": "Flughafen und Fliegen",
+"untertitel": "Check-in, Sicherheit, Gate, Verspätungen",
+"woerter": [
+{
+"id": "flughafen-01",
+"en": "passport",
+"de": "Reisepass",
+"b": "Could I see your passport, please?",
+"bd": "Könnte ich Ihren Reisepass sehen, bitte?",
+"n": "B1"
+},
+{
+"id": "flughafen-02",
+"en": "boarding pass",
+"de": "Bordkarte",
+"b": "Here is your boarding pass.",
+"bd": "Hier ist Ihre Bordkarte.",
+"n": "A2"
+},
+{
+"id": "flughafen-03",
+"en": "check-in desk",
+"de": "Check-in-Schalter",
+"b": "Where is the check-in desk?",
+"bd": "Wo ist der Check-in-Schalter?",
+"n": "B1"
+},
+{
+"id": "flughafen-04",
+"en": "flight",
+"de": "Flug",
+"b": "Our flight leaves at ten past nine.",
+"bd": "Unser Flug geht um neun Uhr zehn.",
+"n": "A2"
+},
+{
+"id": "flughafen-05",
+"en": "gate",
+"de": "Flugsteig",
+"b": "Your flight leaves from gate 14.",
+"bd": "Ihr Flug geht von Gate 14.",
+"n": "A2"
+},
+{
+"id": "flughafen-06",
+"en": "departure",
+"de": "Abflug",
+"b": "The departure time is 9.40.",
+"bd": "Die Abflugzeit ist 9.40 Uhr.",
+"n": "B1"
+},
+{
+"id": "flughafen-07",
+"en": "arrival",
+"de": "Ankunft",
+"b": "What is the arrival time?",
+"bd": "Wie ist die Ankunftszeit?",
+"n": "B1"
+},
+{
+"id": "flughafen-08",
+"en": "delayed",
+"de": "verspätet",
+"b": "The flight is delayed by one hour.",
+"bd": "Der Flug hat eine Stunde Verspätung.",
+"n": "B1"
+},
+{
+"id": "flughafen-09",
+"en": "cancelled",
+"de": "gestrichen",
+"b": "Our flight has been cancelled.",
+"bd": "Unser Flug wurde gestrichen.",
+"n": "B1"
+},
+{
+"id": "flughafen-10",
+"en": "luggage",
+"de": "Gepäck (Flug)",
+"b": "How many pieces of luggage do you have?",
+"bd": "Wie viele Gepäckstücke haben Sie?",
+"n": "B1"
+},
+{
+"id": "flughafen-11",
+"en": "suitcase",
+"de": "Koffer",
+"b": "My suitcase is very heavy.",
+"bd": "Mein Koffer ist sehr schwer.",
+"n": "A2"
+},
+{
+"id": "flughafen-12",
+"en": "hand luggage",
+"de": "Handgepäck",
+"b": "This is my hand luggage.",
+"bd": "Das ist mein Handgepäck.",
+"n": "A2"
+},
+{
+"id": "flughafen-13",
+"en": "to weigh",
+"de": "wiegen",
+"b": "Please put your suitcase on the scale.",
+"bd": "Bitte stellen Sie Ihren Koffer auf die Waage.",
+"n": "A2"
+},
+{
+"id": "flughafen-14",
+"en": "overweight",
+"de": "Übergewicht (Gepäck)",
+"b": "Your bag is two kilos overweight.",
+"bd": "Ihre Tasche hat zwei Kilo Übergewicht.",
+"n": "A2"
+},
+{
+"id": "flughafen-15",
+"en": "security check",
+"de": "Sicherheitskontrolle",
+"b": "Please go through the security check.",
+"bd": "Bitte gehen Sie durch die Sicherheitskontrolle.",
+"n": "A2"
+},
+{
+"id": "flughafen-16",
+"en": "liquids",
+"de": "Flüssigkeiten",
+"b": "Liquids must be in a small bag.",
+"bd": "Flüssigkeiten müssen in einem kleinen Beutel sein.",
+"n": "B1"
+},
+{
+"id": "flughafen-17",
+"en": "to take off",
+"de": "ausziehen / abheben",
+"b": "Please take off your jacket.",
+"bd": "Bitte ziehen Sie Ihre Jacke aus.",
+"n": "A2"
+},
+{
+"id": "flughafen-18",
+"en": "customs",
+"de": "Zoll",
+"b": "Do you have anything to declare at customs?",
+"bd": "Haben Sie etwas beim Zoll anzumelden?",
+"n": "B1"
+},
+{
+"id": "flughafen-19",
+"en": "window seat",
+"de": "Fensterplatz",
+"b": "Could I have a window seat?",
+"bd": "Könnte ich einen Fensterplatz haben?",
+"n": "A2"
+},
+{
+"id": "flughafen-20",
+"en": "aisle seat",
+"de": "Gangplatz",
+"b": "I'd prefer an aisle seat.",
+"bd": "Ich hätte lieber einen Gangplatz.",
+"n": "A2"
+},
+{
+"id": "flughafen-21",
+"en": "to board",
+"de": "einsteigen",
+"b": "Boarding starts at 8.30.",
+"bd": "Das Boarding beginnt um 8.30 Uhr.",
+"n": "A1"
+},
+{
+"id": "flughafen-22",
+"en": "to land",
+"de": "landen",
+"b": "We will land in about twenty minutes.",
+"bd": "Wir landen in etwa zwanzig Minuten.",
+"n": "B1"
+},
+{
+"id": "flughafen-23",
+"en": "connection",
+"de": "Anschlussflug",
+"b": "I have a connection to Rome.",
+"bd": "Ich habe einen Anschlussflug nach Rom.",
+"n": "B1"
+},
+{
+"id": "flughafen-24",
+"en": "baggage claim",
+"de": "Gepäckausgabe",
+"b": "Where is the baggage claim?",
+"bd": "Wo ist die Gepäckausgabe?",
+"n": "A2"
+},
+{
+"id": "flughafen-25",
+"en": "lost luggage",
+"de": "verlorenes Gepäck",
+"b": "I'd like to report lost luggage.",
+"bd": "Ich möchte verlorenes Gepäck melden.",
+"n": "A2"
+},
+{
+"id": "flughafen-26",
+"en": "to miss",
+"de": "verpassen",
+"b": "We are going to miss our connection.",
+"bd": "Wir werden unseren Anschluss verpassen.",
+"n": "A1"
+},
+{
+"id": "flughafen-27",
+"en": "lounge",
+"de": "Lounge",
+"b": "The lounge is on the first floor.",
+"bd": "Die Lounge ist im ersten Stock.",
+"n": "B1"
+},
+{
+"id": "flughafen-28",
+"en": "announcement",
+"de": "Durchsage",
+"b": "Please listen to the announcement.",
+"bd": "Bitte hören Sie auf die Durchsage.",
+"n": "B1"
+},
+{
+"id": "flughafen-29",
+"en": "terminal",
+"de": "Terminal",
+"b": "Which terminal does our flight leave from?",
+"bd": "Von welchem Terminal geht unser Flug?",
+"n": "B1"
+},
+{
+"id": "flughafen-30",
+"en": "visa",
+"de": "Visum",
+"b": "Do I need a visa for Egypt?",
+"bd": "Brauche ich ein Visum für Ägypten?",
+"n": "B1"
+}
+]
+},
+{
+"id": "schiff",
+"titel": "Schiff und Kreuzfahrt",
+"untertitel": "Kabine, Landgang, Durchsagen",
+"woerter": [
+{
+"id": "schiff-01",
+"en": "cabin",
+"de": "Kabine",
+"b": "Our cabin is on deck seven.",
+"bd": "Unsere Kabine ist auf Deck sieben.",
+"n": "B1"
+},
+{
+"id": "schiff-02",
+"en": "deck",
+"de": "Deck",
+"b": "Let's have a walk on deck.",
+"bd": "Lass uns an Deck spazieren gehen.",
+"n": "B2"
+},
+{
+"id": "schiff-03",
+"en": "port",
+"de": "Hafen",
+"b": "The ship arrives in port at eight.",
+"bd": "Das Schiff erreicht um acht Uhr den Hafen.",
+"n": "B1"
+},
+{
+"id": "schiff-04",
+"en": "gangway",
+"de": "Gangway",
+"b": "Please use the gangway on deck four.",
+"bd": "Bitte benutzen Sie die Gangway auf Deck vier.",
+"n": "B1"
+},
+{
+"id": "schiff-05",
+"en": "cruise card",
+"de": "Bordkarte (Schiff)",
+"b": "Don't forget your cruise card.",
+"bd": "Vergessen Sie Ihre Bordkarte nicht.",
+"n": "A2"
+},
+{
+"id": "schiff-06",
+"en": "to embark",
+"de": "an Bord gehen",
+"b": "Passengers can embark from noon.",
+"bd": "Passagiere können ab Mittag an Bord gehen.",
+"n": "A2"
+},
+{
+"id": "schiff-07",
+"en": "to disembark",
+"de": "von Bord gehen",
+"b": "We disembark at nine o'clock.",
+"bd": "Wir gehen um neun Uhr von Bord.",
+"n": "A2"
+},
+{
+"id": "schiff-08",
+"en": "shore excursion",
+"de": "Landausflug",
+"b": "We booked a shore excursion to the old town.",
+"bd": "Wir haben einen Landausflug in die Altstadt gebucht.",
+"n": "A2"
+},
+{
+"id": "schiff-09",
+"en": "all aboard",
+"de": "alle an Bord",
+"b": "All aboard by five thirty, please.",
+"bd": "Bitte alle bis 17.30 Uhr an Bord.",
+"n": "A2"
+},
+{
+"id": "schiff-10",
+"en": "captain",
+"de": "Kapitän",
+"b": "The captain will speak to us at noon.",
+"bd": "Der Kapitän spricht um zwölf Uhr zu uns.",
+"n": "A2"
+},
+{
+"id": "schiff-11",
+"en": "crew",
+"de": "Besatzung",
+"b": "The crew is very friendly.",
+"bd": "Die Besatzung ist sehr freundlich.",
+"n": "B2"
+},
+{
+"id": "schiff-12",
+"en": "lifeboat",
+"de": "Rettungsboot",
+"b": "Where is our lifeboat station?",
+"bd": "Wo ist unsere Rettungsboot-Station?",
+"n": "B1"
+},
+{
+"id": "schiff-13",
+"en": "life jacket",
+"de": "Schwimmweste",
+"b": "The life jackets are under the bed.",
+"bd": "Die Schwimmwesten sind unter dem Bett.",
+"n": "A2"
+},
+{
+"id": "schiff-14",
+"en": "muster drill",
+"de": "Sicherheitsübung",
+"b": "The muster drill is at four o'clock.",
+"bd": "Die Sicherheitsübung ist um vier Uhr.",
+"n": "A2"
+},
+{
+"id": "schiff-15",
+"en": "buffet",
+"de": "Buffet",
+"b": "Breakfast is served at the buffet.",
+"bd": "Das Frühstück gibt es am Buffet.",
+"n": "B1"
+},
+{
+"id": "schiff-16",
+"en": "dining room",
+"de": "Speisesaal",
+"b": "Dinner is in the main dining room.",
+"bd": "Das Abendessen ist im Hauptspeisesaal.",
+"n": "A1"
+},
+{
+"id": "schiff-17",
+"en": "pool",
+"de": "Pool",
+"b": "Is the pool open in the evening?",
+"bd": "Ist der Pool abends geöffnet?",
+"n": "A1"
+},
+{
+"id": "schiff-18",
+"en": "sun lounger",
+"de": "Sonnenliege",
+"b": "Are there any free sun loungers?",
+"bd": "Gibt es noch freie Sonnenliegen?",
+"n": "A2"
+},
+{
+"id": "schiff-19",
+"en": "rough sea",
+"de": "raue See",
+"b": "The sea is rough today.",
+"bd": "Die See ist heute rau.",
+"n": "A2"
+},
+{
+"id": "schiff-20",
+"en": "seasick",
+"de": "seekrank",
+"b": "I feel a little seasick.",
+"bd": "Mir ist ein bisschen seekrank.",
+"n": "B1"
+},
+{
+"id": "schiff-21",
+"en": "to sail",
+"de": "segeln, fahren (Schiff)",
+"b": "We sail at six in the evening.",
+"bd": "Wir legen um sechs Uhr abends ab.",
+"n": "B2"
+},
+{
+"id": "schiff-22",
+"en": "to dock",
+"de": "anlegen",
+"b": "The ship will dock at seven.",
+"bd": "Das Schiff legt um sieben an.",
+"n": "B2"
+},
+{
+"id": "schiff-23",
+"en": "to tender",
+"de": "mit Tenderboot übersetzen",
+"b": "We have to tender ashore today.",
+"bd": "Wir müssen heute mit dem Tenderboot an Land.",
+"n": "B2"
+},
+{
+"id": "schiff-24",
+"en": "excursion desk",
+"de": "Ausflugsschalter",
+"b": "Please ask at the excursion desk.",
+"bd": "Bitte fragen Sie am Ausflugsschalter.",
+"n": "A2"
+},
+{
+"id": "schiff-25",
+"en": "meeting point",
+"de": "Treffpunkt",
+"b": "The meeting point is at the bus.",
+"bd": "Der Treffpunkt ist am Bus.",
+"n": "A2"
+},
+{
+"id": "schiff-26",
+"en": "itinerary",
+"de": "Reiseroute",
+"b": "Here is the itinerary for the cruise.",
+"bd": "Hier ist die Reiseroute für die Kreuzfahrt.",
+"n": "B1"
+},
+{
+"id": "schiff-27",
+"en": "announcement",
+"de": "Durchsage (Schiff)",
+"b": "Did you hear the announcement?",
+"bd": "Hast du die Durchsage gehört?",
+"n": "B1"
+},
+{
+"id": "schiff-28",
+"en": "to be back on board",
+"de": "wieder an Bord sein",
+"b": "You must be back on board by five.",
+"bd": "Sie müssen bis fünf wieder an Bord sein.",
+"n": "A2"
+},
+{
+"id": "schiff-29",
+"en": "balcony cabin",
+"de": "Balkonkabine",
+"b": "We have a balcony cabin.",
+"bd": "Wir haben eine Balkonkabine.",
+"n": "A2"
+},
+{
+"id": "schiff-30",
+"en": "steward",
+"de": "Kabinensteward",
+"b": "Our steward cleans the cabin twice a day.",
+"bd": "Unser Steward reinigt die Kabine zweimal am Tag.",
+"n": "B1"
+}
+]
+},
+{
+"id": "unterwegs",
+"titel": "Unterwegs",
+"untertitel": "Weg, Taxi, Bus und Bahn",
+"woerter": [
+{
+"id": "unterwegs-01",
+"en": "Where is …?",
+"de": "Wo ist …?",
+"b": "Where is the nearest bus stop?",
+"bd": "Wo ist die nächste Bushaltestelle?",
+"n": "A2"
+},
+{
+"id": "unterwegs-02",
+"en": "How do I get to …?",
+"de": "Wie komme ich nach …?",
+"b": "How do I get to the station?",
+"bd": "Wie komme ich zum Bahnhof?",
+"n": "A2"
+},
+{
+"id": "unterwegs-03",
+"en": "turn left",
+"de": "links abbiegen",
+"b": "Turn left at the traffic lights.",
+"bd": "Biegen Sie an der Ampel links ab.",
+"n": "A2"
+},
+{
+"id": "unterwegs-04",
+"en": "turn right",
+"de": "rechts abbiegen",
+"b": "Turn right after the bank.",
+"bd": "Biegen Sie nach der Bank rechts ab.",
+"n": "A2"
+},
+{
+"id": "unterwegs-05",
+"en": "straight on",
+"de": "geradeaus",
+"b": "Go straight on for two minutes.",
+"bd": "Gehen Sie zwei Minuten geradeaus.",
+"n": "A2"
+},
+{
+"id": "unterwegs-06",
+"en": "traffic lights",
+"de": "Ampel",
+"b": "Turn left at the traffic lights.",
+"bd": "Biegen Sie an der Ampel links ab.",
+"n": "A2"
+},
+{
+"id": "unterwegs-07",
+"en": "corner",
+"de": "Ecke",
+"b": "It's on the corner.",
+"bd": "Es ist an der Ecke.",
+"n": "A1"
+},
+{
+"id": "unterwegs-08",
+"en": "opposite",
+"de": "gegenüber",
+"b": "The post office is opposite the church.",
+"bd": "Die Post ist gegenüber der Kirche.",
+"n": "A2"
+},
+{
+"id": "unterwegs-09",
+"en": "next to",
+"de": "neben",
+"b": "The café is next to the hotel.",
+"bd": "Das Café ist neben dem Hotel.",
+"n": "A2"
+},
+{
+"id": "unterwegs-10",
+"en": "near",
+"de": "in der Nähe",
+"b": "Is there a pharmacy near here?",
+"bd": "Gibt es hier in der Nähe eine Apotheke?",
+"n": "B1"
+},
+{
+"id": "unterwegs-11",
+"en": "far",
+"de": "weit",
+"b": "Is it far from here?",
+"bd": "Ist es weit von hier?",
+"n": "B2"
+},
+{
+"id": "unterwegs-12",
+"en": "on foot",
+"de": "zu Fuß",
+"b": "It's ten minutes on foot.",
+"bd": "Es sind zehn Minuten zu Fuß.",
+"n": "A2"
+},
+{
+"id": "unterwegs-13",
+"en": "bus stop",
+"de": "Bushaltestelle",
+"b": "Where is the bus stop?",
+"bd": "Wo ist die Bushaltestelle?",
+"n": "A2"
+},
+{
+"id": "unterwegs-14",
+"en": "ticket",
+"de": "Fahrkarte",
+"b": "One ticket to the city centre, please.",
+"bd": "Eine Fahrkarte ins Stadtzentrum, bitte.",
+"n": "A1"
+},
+{
+"id": "unterwegs-15",
+"en": "return ticket",
+"de": "Hin- und Rückfahrkarte",
+"b": "A return ticket, please.",
+"bd": "Eine Hin- und Rückfahrkarte, bitte.",
+"n": "A2"
+},
+{
+"id": "unterwegs-16",
+"en": "platform",
+"de": "Bahnsteig",
+"b": "Which platform does the train leave from?",
+"bd": "Von welchem Gleis fährt der Zug ab?",
+"n": "B1"
+},
+{
+"id": "unterwegs-17",
+"en": "train station",
+"de": "Bahnhof",
+"b": "How far is the train station?",
+"bd": "Wie weit ist der Bahnhof?",
+"n": "A2"
+},
+{
+"id": "unterwegs-18",
+"en": "timetable",
+"de": "Fahrplan",
+"b": "Could I see the timetable?",
+"bd": "Könnte ich den Fahrplan sehen?",
+"n": "A2"
+},
+{
+"id": "unterwegs-19",
+"en": "to change trains",
+"de": "umsteigen",
+"b": "You have to change trains in Leeds.",
+"bd": "Sie müssen in Leeds umsteigen.",
+"n": "A2"
+},
+{
+"id": "unterwegs-20",
+"en": "taxi rank",
+"de": "Taxistand",
+"b": "Is there a taxi rank near here?",
+"bd": "Gibt es hier in der Nähe einen Taxistand?",
+"n": "A2"
+},
+{
+"id": "unterwegs-21",
+"en": "to take someone to",
+"de": "jemanden bringen zu",
+"b": "Could you take me to the harbour, please?",
+"bd": "Könnten Sie mich bitte zum Hafen bringen?",
+"n": "A2"
+},
+{
+"id": "unterwegs-22",
+"en": "meter",
+"de": "Taxameter",
+"b": "Could you switch on the meter, please?",
+"bd": "Könnten Sie bitte das Taxameter einschalten?",
+"n": "A2"
+},
+{
+"id": "unterwegs-23",
+"en": "How much is the fare?",
+"de": "Was kostet die Fahrt?",
+"b": "How much is the fare to the airport?",
+"bd": "Was kostet die Fahrt zum Flughafen?",
+"n": "A2"
+},
+{
+"id": "unterwegs-24",
+"en": "Stop here, please.",
+"de": "Halten Sie hier, bitte.",
+"b": "Stop here, please. That's fine.",
+"bd": "Halten Sie hier, bitte. Das passt.",
+"n": "A2"
+},
+{
+"id": "unterwegs-25",
+"en": "to get lost",
+"de": "sich verlaufen",
+"b": "I think we are lost.",
+"bd": "Ich glaube, wir haben uns verlaufen.",
+"n": "A2"
+},
+{
+"id": "unterwegs-26",
+"en": "map",
+"de": "Karte",
+"b": "Can you show me on the map?",
+"bd": "Können Sie es mir auf der Karte zeigen?",
+"n": "A1"
+},
+{
+"id": "unterwegs-27",
+"en": "street",
+"de": "Straße",
+"b": "What is the name of this street?",
+"bd": "Wie heißt diese Straße?",
+"n": "A1"
+},
+{
+"id": "unterwegs-28",
+"en": "bridge",
+"de": "Brücke",
+"b": "Cross the bridge and turn left.",
+"bd": "Überqueren Sie die Brücke und biegen Sie links ab.",
+"n": "A1"
+},
+{
+"id": "unterwegs-29",
+"en": "square",
+"de": "Platz",
+"b": "The market is on the main square.",
+"bd": "Der Markt ist auf dem Hauptplatz.",
+"n": "A2"
+}
+]
+},
+{
+"id": "einkaufen",
+"titel": "Einkaufen und Geld",
+"untertitel": "Markt, Läden, bezahlen",
+"woerter": [
+{
+"id": "einkaufen-01",
+"en": "How much is it?",
+"de": "Wie viel kostet das?",
+"b": "How much is this scarf?",
+"bd": "Wie viel kostet dieser Schal?",
+"n": "A2"
+},
+{
+"id": "einkaufen-02",
+"en": "It's too expensive.",
+"de": "Das ist zu teuer.",
+"b": "It's too expensive for me.",
+"bd": "Das ist mir zu teuer.",
+"n": "A2"
+},
+{
+"id": "einkaufen-03",
+"en": "cheap",
+"de": "billig",
+"b": "Do you have anything cheaper?",
+"bd": "Haben Sie etwas Billigeres?",
+"n": "A2"
+},
+{
+"id": "einkaufen-04",
+"en": "to cost",
+"de": "kosten",
+"b": "How much does it cost?",
+"bd": "Wie viel kostet es?",
+"n": "A2"
+},
+{
+"id": "einkaufen-05",
+"en": "discount",
+"de": "Rabatt",
+"b": "Is there a discount for two?",
+"bd": "Gibt es einen Rabatt für zwei?",
+"n": "B1"
+},
+{
+"id": "einkaufen-06",
+"en": "to try on",
+"de": "anprobieren",
+"b": "Can I try this on?",
+"bd": "Kann ich das anprobieren?",
+"n": "A2"
+},
+{
+"id": "einkaufen-07",
+"en": "size",
+"de": "Größe",
+"b": "Do you have this in a larger size?",
+"bd": "Haben Sie das in einer größeren Größe?",
+"n": "A1"
+},
+{
+"id": "einkaufen-08",
+"en": "fitting room",
+"de": "Umkleidekabine",
+"b": "Where are the fitting rooms?",
+"bd": "Wo sind die Umkleidekabinen?",
+"n": "A2"
+},
+{
+"id": "einkaufen-09",
+"en": "too big",
+"de": "zu groß",
+"b": "It's a bit too big.",
+"bd": "Es ist ein bisschen zu groß.",
+"n": "A2"
+},
+{
+"id": "einkaufen-10",
+"en": "too small",
+"de": "zu klein",
+"b": "These shoes are too small.",
+"bd": "Diese Schuhe sind zu klein.",
+"n": "A2"
+},
+{
+"id": "einkaufen-11",
+"en": "to look for",
+"de": "suchen",
+"b": "I'm looking for a present for my son.",
+"bd": "Ich suche ein Geschenk für meinen Sohn.",
+"n": "A2"
+},
+{
+"id": "einkaufen-12",
+"en": "souvenir",
+"de": "Souvenir",
+"b": "I'd like to buy a souvenir.",
+"bd": "Ich möchte ein Souvenir kaufen.",
+"n": "B1"
+},
+{
+"id": "einkaufen-13",
+"en": "to wrap",
+"de": "einpacken",
+"b": "Could you wrap it as a present?",
+"bd": "Könnten Sie es als Geschenk einpacken?",
+"n": "B1"
+},
+{
+"id": "einkaufen-14",
+"en": "bag",
+"de": "Tüte / Tasche",
+"b": "Do you have a bag, please?",
+"bd": "Haben Sie eine Tüte, bitte?",
+"n": "A1"
+},
+{
+"id": "einkaufen-15",
+"en": "receipt",
+"de": "Quittung",
+"b": "Could I have a receipt, please?",
+"bd": "Könnte ich eine Quittung haben, bitte?",
+"n": "A2"
+},
+{
+"id": "einkaufen-16",
+"en": "cash",
+"de": "Bargeld",
+"b": "Do you take cash?",
+"bd": "Nehmen Sie Bargeld?",
+"n": "A2"
+},
+{
+"id": "einkaufen-17",
+"en": "credit card",
+"de": "Kreditkarte",
+"b": "Can I pay by credit card?",
+"bd": "Kann ich mit Kreditkarte zahlen?",
+"n": "A1"
+},
+{
+"id": "einkaufen-18",
+"en": "cash machine",
+"de": "Geldautomat",
+"b": "Where is the nearest cash machine?",
+"bd": "Wo ist der nächste Geldautomat?",
+"n": "A2"
+},
+{
+"id": "einkaufen-19",
+"en": "to withdraw",
+"de": "abheben",
+"b": "I'd like to withdraw some money.",
+"bd": "Ich möchte etwas Geld abheben.",
+"n": "B2"
+},
+{
+"id": "einkaufen-20",
+"en": "exchange rate",
+"de": "Wechselkurs",
+"b": "What is the exchange rate today?",
+"bd": "Wie ist der Wechselkurs heute?",
+"n": "B1"
+},
+{
+"id": "einkaufen-21",
+"en": "to change money",
+"de": "Geld wechseln",
+"b": "Where can I change money?",
+"bd": "Wo kann ich Geld wechseln?",
+"n": "A2"
+},
+{
+"id": "einkaufen-22",
+"en": "open",
+"de": "geöffnet",
+"b": "What time do you open?",
+"bd": "Wann öffnen Sie?",
+"n": "A1"
+},
+{
+"id": "einkaufen-23",
+"en": "closed",
+"de": "geschlossen",
+"b": "The shop is closed on Sundays.",
+"bd": "Das Geschäft ist sonntags geschlossen.",
+"n": "A1"
+},
+{
+"id": "einkaufen-24",
+"en": "fresh",
+"de": "frisch",
+"b": "Are these strawberries fresh?",
+"bd": "Sind diese Erdbeeren frisch?",
+"n": "A2"
+},
+{
+"id": "einkaufen-25",
+"en": "a kilo of",
+"de": "ein Kilo",
+"b": "A kilo of tomatoes, please.",
+"bd": "Ein Kilo Tomaten, bitte.",
+"n": "A2"
+},
+{
+"id": "einkaufen-26",
+"en": "local",
+"de": "einheimisch",
+"b": "Is this made locally?",
+"bd": "Wird das hier vor Ort hergestellt?",
+"n": "A2"
+},
+{
+"id": "einkaufen-27",
+"en": "to bargain",
+"de": "feilschen",
+"b": "Is it all right to bargain here?",
+"bd": "Darf man hier handeln?",
+"n": "A2"
+},
+{
+"id": "einkaufen-28",
+"en": "last price",
+"de": "letzter Preis",
+"b": "What is your last price?",
+"bd": "Was ist Ihr letzter Preis?",
+"n": "A2"
+}
+]
+},
+{
+"id": "gesundheit",
+"titel": "Gesundheit und Apotheke",
+"untertitel": "Beschwerden beschreiben, Hilfe holen",
+"woerter": [
+{
+"id": "gesundheit-01",
+"en": "pharmacy",
+"de": "Apotheke",
+"b": "Is there a pharmacy near here?",
+"bd": "Gibt es hier in der Nähe eine Apotheke?",
+"n": "B1"
+},
+{
+"id": "gesundheit-02",
+"en": "doctor",
+"de": "Arzt/Ärztin",
+"b": "I need to see a doctor.",
+"bd": "Ich muss zu einem Arzt.",
+"n": "A1"
+},
+{
+"id": "gesundheit-03",
+"en": "hospital",
+"de": "Krankenhaus",
+"b": "Where is the nearest hospital?",
+"bd": "Wo ist das nächste Krankenhaus?",
+"n": "A1"
+},
+{
+"id": "gesundheit-04",
+"en": "emergency",
+"de": "Notfall",
+"b": "It's an emergency!",
+"bd": "Es ist ein Notfall!",
+"n": "A2"
+},
+{
+"id": "gesundheit-05",
+"en": "ambulance",
+"de": "Krankenwagen",
+"b": "Please call an ambulance.",
+"bd": "Bitte rufen Sie einen Krankenwagen.",
+"n": "B1"
+},
+{
+"id": "gesundheit-06",
+"en": "I don't feel well.",
+"de": "Mir geht es nicht gut.",
+"b": "I don't feel well since this morning.",
+"bd": "Mir geht es seit heute Morgen nicht gut.",
+"n": "A2"
+},
+{
+"id": "gesundheit-07",
+"en": "headache",
+"de": "Kopfschmerzen",
+"b": "I've got a headache.",
+"bd": "Ich habe Kopfschmerzen.",
+"n": "A1"
+},
+{
+"id": "gesundheit-08",
+"en": "stomach ache",
+"de": "Bauchschmerzen",
+"b": "She has a bad stomach ache.",
+"bd": "Sie hat starke Bauchschmerzen.",
+"n": "A2"
+},
+{
+"id": "gesundheit-09",
+"en": "sore throat",
+"de": "Halsschmerzen",
+"b": "I have a sore throat.",
+"bd": "Ich habe Halsschmerzen.",
+"n": "A2"
+},
+{
+"id": "gesundheit-10",
+"en": "fever",
+"de": "Fieber",
+"b": "I think I have a fever.",
+"bd": "Ich glaube, ich habe Fieber.",
+"n": "A1"
+},
+{
+"id": "gesundheit-11",
+"en": "cough",
+"de": "Husten",
+"b": "I've had a cough for three days.",
+"bd": "Ich habe seit drei Tagen Husten.",
+"n": "B2"
+},
+{
+"id": "gesundheit-12",
+"en": "sunburn",
+"de": "Sonnenbrand",
+"b": "I've got a bad sunburn.",
+"bd": "Ich habe einen schlimmen Sonnenbrand.",
+"n": "B1"
+},
+{
+"id": "gesundheit-13",
+"en": "insect bite",
+"de": "Insektenstich",
+"b": "Do you have something for insect bites?",
+"bd": "Haben Sie etwas gegen Insektenstiche?",
+"n": "A2"
+},
+{
+"id": "gesundheit-14",
+"en": "sun cream",
+"de": "Sonnencreme",
+"b": "I need some sun cream.",
+"bd": "Ich brauche Sonnencreme.",
+"n": "A2"
+},
+{
+"id": "gesundheit-15",
+"en": "plaster",
+"de": "Pflaster",
+"b": "Do you have any plasters?",
+"bd": "Haben Sie Pflaster?",
+"n": "B1"
+},
+{
+"id": "gesundheit-16",
+"en": "painkiller",
+"de": "Schmerzmittel",
+"b": "Could I have a painkiller, please?",
+"bd": "Könnte ich ein Schmerzmittel haben, bitte?",
+"n": "B1"
+},
+{
+"id": "gesundheit-17",
+"en": "tablet",
+"de": "Tablette",
+"b": "Take one tablet three times a day.",
+"bd": "Nehmen Sie dreimal täglich eine Tablette.",
+"n": "B1"
+},
+{
+"id": "gesundheit-18",
+"en": "prescription",
+"de": "Rezept",
+"b": "Do I need a prescription for this?",
+"bd": "Brauche ich dafür ein Rezept?",
+"n": "B1"
+},
+{
+"id": "gesundheit-19",
+"en": "medicine",
+"de": "Medikament",
+"b": "I take this medicine every day.",
+"bd": "Ich nehme dieses Medikament jeden Tag.",
+"n": "A1"
+},
+{
+"id": "gesundheit-20",
+"en": "allergic to",
+"de": "allergisch gegen",
+"b": "I'm allergic to penicillin.",
+"bd": "Ich bin allergisch gegen Penicillin.",
+"n": "A2"
+},
+{
+"id": "gesundheit-21",
+"en": "dizzy",
+"de": "schwindelig",
+"b": "I feel a bit dizzy.",
+"bd": "Mir ist ein bisschen schwindelig.",
+"n": "A2"
+},
+{
+"id": "gesundheit-22",
+"en": "It hurts here.",
+"de": "Es tut hier weh.",
+"b": "It hurts here, in my back.",
+"bd": "Es tut hier weh, im Rücken.",
+"n": "A2"
+},
+{
+"id": "gesundheit-23",
+"en": "insurance",
+"de": "Versicherung",
+"b": "I have travel insurance.",
+"bd": "Ich habe eine Reiseversicherung.",
+"n": "B1"
+},
+{
+"id": "gesundheit-24",
+"en": "to rest",
+"de": "sich ausruhen",
+"b": "You should rest for two days.",
+"bd": "Sie sollten sich zwei Tage ausruhen.",
+"n": "B1"
+},
+{
+"id": "gesundheit-25",
+"en": "to drink plenty of water",
+"de": "viel Wasser trinken",
+"b": "Drink plenty of water.",
+"bd": "Trinken Sie viel Wasser.",
+"n": "A2"
+},
+{
+"id": "gesundheit-26",
+"en": "symptoms",
+"de": "Beschwerden",
+"b": "What are your symptoms?",
+"bd": "Was sind Ihre Beschwerden?",
+"n": "B1"
+}
+]
+},
+{
+"id": "probleme",
+"titel": "Wenn etwas schiefgeht",
+"untertitel": "Verlust, Verspätung, Beschwerde",
+"woerter": [
+{
+"id": "probleme-01",
+"en": "I've lost my …",
+"de": "Ich habe meinen … verloren.",
+"b": "I've lost my passport.",
+"bd": "Ich habe meinen Reisepass verloren.",
+"n": "A2"
+},
+{
+"id": "probleme-02",
+"en": "My … has been stolen.",
+"de": "Mein … wurde gestohlen.",
+"b": "My handbag has been stolen.",
+"bd": "Meine Handtasche wurde gestohlen.",
+"n": "A2"
+},
+{
+"id": "probleme-03",
+"en": "to report",
+"de": "melden",
+"b": "I'd like to report a theft.",
+"bd": "Ich möchte einen Diebstahl melden.",
+"n": "A2"
+},
+{
+"id": "probleme-04",
+"en": "police station",
+"de": "Polizeiwache",
+"b": "Where is the police station?",
+"bd": "Wo ist die Polizeiwache?",
+"n": "A2"
+},
+{
+"id": "probleme-05",
+"en": "lost property",
+"de": "Fundbüro",
+"b": "Is there a lost property office?",
+"bd": "Gibt es ein Fundbüro?",
+"n": "A2"
+},
+{
+"id": "probleme-06",
+"en": "to fill in a form",
+"de": "ein Formular ausfüllen",
+"b": "Please fill in this form.",
+"bd": "Bitte füllen Sie dieses Formular aus.",
+"n": "A2"
+},
+{
+"id": "probleme-07",
+"en": "embassy",
+"de": "Botschaft",
+"b": "We need to contact the embassy.",
+"bd": "Wir müssen die Botschaft kontaktieren.",
+"n": "B2"
+},
+{
+"id": "probleme-08",
+"en": "It doesn't work.",
+"de": "Es funktioniert nicht.",
+"b": "The shower doesn't work.",
+"bd": "Die Dusche funktioniert nicht.",
+"n": "A2"
+},
+{
+"id": "probleme-09",
+"en": "broken",
+"de": "kaputt",
+"b": "The lock on my door is broken.",
+"bd": "Das Schloss an meiner Tür ist kaputt.",
+"n": "A1"
+},
+{
+"id": "probleme-10",
+"en": "to complain",
+"de": "sich beschweren",
+"b": "I'd like to make a complaint.",
+"bd": "Ich möchte mich beschweren.",
+"n": "A2"
+},
+{
+"id": "probleme-11",
+"en": "to fix",
+"de": "reparieren",
+"b": "Could someone fix it today?",
+"bd": "Könnte es heute jemand reparieren?",
+"n": "A2"
+},
+{
+"id": "probleme-12",
+"en": "a refund",
+"de": "eine Rückerstattung",
+"b": "I'd like a refund, please.",
+"bd": "Ich hätte gern eine Rückerstattung.",
+"n": "A2"
+},
+{
+"id": "probleme-13",
+"en": "a replacement",
+"de": "ein Ersatz",
+"b": "Could I have a replacement?",
+"bd": "Könnte ich einen Ersatz haben?",
+"n": "A2"
+},
+{
+"id": "probleme-14",
+"en": "wrong",
+"de": "falsch",
+"b": "I think this is the wrong order.",
+"bd": "Ich glaube, das ist die falsche Bestellung.",
+"n": "A1"
+},
+{
+"id": "probleme-15",
+"en": "missing",
+"de": "fehlend",
+"b": "One of my bags is missing.",
+"bd": "Eine meiner Taschen fehlt.",
+"n": "A2"
+},
+{
+"id": "probleme-16",
+"en": "to wait",
+"de": "warten",
+"b": "How long do we have to wait?",
+"bd": "Wie lange müssen wir warten?",
+"n": "B2"
+},
+{
+"id": "probleme-17",
+"en": "to rebook",
+"de": "umbuchen",
+"b": "Could you rebook us on another flight?",
+"bd": "Könnten Sie uns auf einen anderen Flug umbuchen?",
+"n": "A2"
+},
+{
+"id": "probleme-18",
+"en": "compensation",
+"de": "Entschädigung",
+"b": "Are we entitled to compensation?",
+"bd": "Haben wir Anspruch auf Entschädigung?",
+"n": "B2"
+},
+{
+"id": "probleme-19",
+"en": "to be stuck",
+"de": "festsitzen",
+"b": "We are stuck at the airport.",
+"bd": "Wir sitzen am Flughafen fest.",
+"n": "A2"
+},
+{
+"id": "probleme-20",
+"en": "I'm in a hurry.",
+"de": "Ich habe es eilig.",
+"b": "I'm in a hurry, my ship leaves soon.",
+"bd": "Ich habe es eilig, mein Schiff fährt bald ab.",
+"n": "A2"
+},
+{
+"id": "probleme-21",
+"en": "Can you call … for me?",
+"de": "Können Sie … für mich anrufen?",
+"b": "Can you call the manager for me?",
+"bd": "Können Sie den Manager für mich anrufen?",
+"n": "A2"
+},
+{
+"id": "probleme-22",
+"en": "manager",
+"de": "Leiter(in), Manager(in)",
+"b": "May I speak to the manager?",
+"bd": "Kann ich mit dem Manager sprechen?",
+"n": "A2"
+},
+{
+"id": "probleme-23",
+"en": "to apologise",
+"de": "sich entschuldigen",
+"b": "We apologise for the delay.",
+"bd": "Wir entschuldigen uns für die Verspätung.",
+"n": "A2"
+},
+{
+"id": "probleme-24",
+"en": "to sort out",
+"de": "klären, regeln",
+"b": "We will sort it out for you.",
+"bd": "Wir klären das für Sie.",
+"n": "A2"
+},
+{
+"id": "probleme-25",
+"en": "Help!",
+"de": "Hilfe!",
+"b": "Help! My bag has gone!",
+"bd": "Hilfe! Meine Tasche ist weg!",
+"n": "A2"
+}
+]
+},
+{
+"id": "wetter",
+"titel": "Wetter und Natur",
+"untertitel": "Gespräche über Wetter und Landschaft",
+"woerter": [
+{
+"id": "wetter-01",
+"en": "sunny",
+"de": "sonnig",
+"b": "It's a lovely sunny day.",
+"bd": "Es ist ein schöner sonniger Tag.",
+"n": "A1"
+},
+{
+"id": "wetter-02",
+"en": "cloudy",
+"de": "bewölkt",
+"b": "It's cloudy this morning.",
+"bd": "Es ist heute Morgen bewölkt.",
+"n": "A1"
+},
+{
+"id": "wetter-03",
+"en": "windy",
+"de": "windig",
+"b": "It's very windy on deck.",
+"bd": "Es ist sehr windig an Deck.",
+"n": "A2"
+},
+{
+"id": "wetter-04",
+"en": "rainy",
+"de": "regnerisch",
+"b": "The weather will be rainy tomorrow.",
+"bd": "Das Wetter wird morgen regnerisch.",
+"n": "A1"
+},
+{
+"id": "wetter-05",
+"en": "hot",
+"de": "heiß",
+"b": "It's very hot today.",
+"bd": "Heute ist es sehr heiß.",
+"n": "A1"
+},
+{
+"id": "wetter-06",
+"en": "warm",
+"de": "warm",
+"b": "The sea is warm.",
+"bd": "Das Meer ist warm.",
+"n": "A1"
+},
+{
+"id": "wetter-07",
+"en": "cold",
+"de": "kalt (Wetter)",
+"b": "It's cold in the evening.",
+"bd": "Abends ist es kalt.",
+"n": "A1"
+},
+{
+"id": "wetter-08",
+"en": "temperature",
+"de": "Temperatur",
+"b": "What is the temperature today?",
+"bd": "Wie ist die Temperatur heute?",
+"n": "A2"
+},
+{
+"id": "wetter-09",
+"en": "forecast",
+"de": "Wettervorhersage",
+"b": "What's the forecast for tomorrow?",
+"bd": "Wie ist die Vorhersage für morgen?",
+"n": "B1"
+},
+{
+"id": "wetter-10",
+"en": "umbrella",
+"de": "Regenschirm",
+"b": "Don't forget your umbrella.",
+"bd": "Vergiss deinen Regenschirm nicht.",
+"n": "A1"
+},
+{
+"id": "wetter-11",
+"en": "sunglasses",
+"de": "Sonnenbrille",
+"b": "I need my sunglasses.",
+"bd": "Ich brauche meine Sonnenbrille.",
+"n": "A2"
+},
+{
+"id": "wetter-12",
+"en": "hat",
+"de": "Hut",
+"b": "Wear a hat in the sun.",
+"bd": "Trage in der Sonne einen Hut.",
+"n": "A1"
+},
+{
+"id": "wetter-13",
+"en": "beach",
+"de": "Strand",
+"b": "Is the beach far from here?",
+"bd": "Ist der Strand weit von hier?",
+"n": "A1"
+},
+{
+"id": "wetter-14",
+"en": "sea",
+"de": "Meer",
+"b": "The sea is very calm today.",
+"bd": "Das Meer ist heute sehr ruhig.",
+"n": "A1"
+},
+{
+"id": "wetter-15",
+"en": "wave",
+"de": "Welle",
+"b": "The waves are quite big.",
+"bd": "Die Wellen sind ziemlich groß.",
+"n": "A2"
+},
+{
+"id": "wetter-16",
+"en": "mountain",
+"de": "Berg",
+"b": "We can see the mountains from our room.",
+"bd": "Wir sehen die Berge von unserem Zimmer aus.",
+"n": "A1"
+},
+{
+"id": "wetter-17",
+"en": "lake",
+"de": "See",
+"b": "The lake is beautiful in the morning.",
+"bd": "Der See ist morgens wunderschön.",
+"n": "A2"
+},
+{
+"id": "wetter-18",
+"en": "island",
+"de": "Insel",
+"b": "We visited three islands.",
+"bd": "Wir haben drei Inseln besucht.",
+"n": "A1"
+},
+{
+"id": "wetter-19",
+"en": "sunset",
+"de": "Sonnenuntergang",
+"b": "The sunset was wonderful.",
+"bd": "Der Sonnenuntergang war wunderbar.",
+"n": "B1"
+},
+{
+"id": "wetter-20",
+"en": "storm",
+"de": "Sturm",
+"b": "There was a storm last night.",
+"bd": "Letzte Nacht gab es einen Sturm.",
+"n": "A2"
+},
+{
+"id": "wetter-21",
+"en": "humid",
+"de": "schwül",
+"b": "It's hot and humid.",
+"bd": "Es ist heiß und schwül.",
+"n": "B1"
+},
+{
+"id": "wetter-22",
+"en": "shade",
+"de": "Schatten",
+"b": "Let's sit in the shade.",
+"bd": "Lass uns im Schatten sitzen.",
+"n": "A2"
+}
+]
+},
+{
+"id": "smalltalk",
+"titel": "Über sich erzählen",
+"untertitel": "Small Talk, Familie, Hobbys",
+"woerter": [
+{
+"id": "smalltalk-01",
+"en": "Where are you from?",
+"de": "Woher kommen Sie?",
+"b": "Where are you from?",
+"bd": "Woher kommen Sie?",
+"n": "A2"
+},
+{
+"id": "smalltalk-02",
+"en": "I'm from Germany.",
+"de": "Ich komme aus Deutschland.",
+"b": "I'm from Germany, near Munich.",
+"bd": "Ich komme aus Deutschland, in der Nähe von München.",
+"n": "A2"
+},
+{
+"id": "smalltalk-03",
+"en": "How long are you staying?",
+"de": "Wie lange bleiben Sie?",
+"b": "How long are you staying here?",
+"bd": "Wie lange bleiben Sie hier?",
+"n": "A2"
+},
+{
+"id": "smalltalk-04",
+"en": "Is this your first time here?",
+"de": "Sind Sie zum ersten Mal hier?",
+"b": "Is this your first time in Greece?",
+"bd": "Sind Sie zum ersten Mal in Griechenland?",
+"n": "A2"
+},
+{
+"id": "smalltalk-05",
+"en": "I've been here before.",
+"de": "Ich war schon einmal hier.",
+"b": "I've been here twice before.",
+"bd": "Ich war schon zweimal hier.",
+"n": "A2"
+},
+{
+"id": "smalltalk-06",
+"en": "I'm retired.",
+"de": "Ich bin Rentnerin.",
+"b": "I'm retired, so I travel a lot.",
+"bd": "Ich bin Rentnerin, also reise ich viel.",
+"n": "A2"
+},
+{
+"id": "smalltalk-07",
+"en": "I love travelling.",
+"de": "Ich reise sehr gern.",
+"b": "I love travelling by ship.",
+"bd": "Ich reise sehr gern mit dem Schiff.",
+"n": "A2"
+},
+{
+"id": "smalltalk-08",
+"en": "my husband",
+"de": "mein Mann",
+"b": "My husband loves the sea.",
+"bd": "Mein Mann liebt das Meer.",
+"n": "A2"
+},
+{
+"id": "smalltalk-09",
+"en": "my son",
+"de": "mein Sohn",
+"b": "My son is a teacher.",
+"bd": "Mein Sohn ist Lehrer.",
+"n": "A2"
+},
+{
+"id": "smalltalk-10",
+"en": "my daughter",
+"de": "meine Tochter",
+"b": "My daughter lives in Berlin.",
+"bd": "Meine Tochter lebt in Berlin.",
+"n": "A2"
+},
+{
+"id": "smalltalk-11",
+"en": "my friend",
+"de": "meine Freundin / mein Freund",
+"b": "I'm travelling with a friend.",
+"bd": "Ich reise mit einer Freundin.",
+"n": "A2"
+},
+{
+"id": "smalltalk-12",
+"en": "to enjoy",
+"de": "genießen, gern mögen",
+"b": "I enjoy walking by the sea.",
+"bd": "Ich gehe gern am Meer spazieren.",
+"n": "A1"
+},
+{
+"id": "smalltalk-13",
+"en": "hobby",
+"de": "Hobby",
+"b": "My hobby is gardening.",
+"bd": "Mein Hobby ist Gartenarbeit.",
+"n": "A1"
+},
+{
+"id": "smalltalk-14",
+"en": "to like",
+"de": "mögen",
+"b": "I like swimming and cooking.",
+"bd": "Ich mag Schwimmen und Kochen.",
+"n": "B1"
+},
+{
+"id": "smalltalk-15",
+"en": "to prefer",
+"de": "bevorzugen",
+"b": "I prefer the mountains to the beach.",
+"bd": "Ich mag die Berge lieber als den Strand.",
+"n": "A2"
+},
+{
+"id": "smalltalk-16",
+"en": "favourite",
+"de": "Lieblings-",
+"b": "My favourite place is Crete.",
+"bd": "Mein Lieblingsort ist Kreta.",
+"n": "A1"
+},
+{
+"id": "smalltalk-17",
+"en": "beautiful",
+"de": "wunderschön",
+"b": "What a beautiful view!",
+"bd": "Was für eine schöne Aussicht!",
+"n": "A1"
+},
+{
+"id": "smalltalk-18",
+"en": "interesting",
+"de": "interessant",
+"b": "That sounds very interesting.",
+"bd": "Das klingt sehr interessant.",
+"n": "A1"
+},
+{
+"id": "smalltalk-19",
+"en": "lovely",
+"de": "schön, reizend",
+"b": "It was lovely to meet you.",
+"bd": "Es war schön, Sie kennenzulernen.",
+"n": "A1"
+},
+{
+"id": "smalltalk-20",
+"en": "Have you ever been to …?",
+"de": "Waren Sie schon einmal in …?",
+"b": "Have you ever been to Egypt?",
+"bd": "Waren Sie schon einmal in Ägypten?",
+"n": "A2"
+},
+{
+"id": "smalltalk-21",
+"en": "What do you do?",
+"de": "Was machen Sie beruflich?",
+"b": "What do you do for a living?",
+"bd": "Was machen Sie beruflich?",
+"n": "A2"
+},
+{
+"id": "smalltalk-22",
+"en": "I'm looking forward to …",
+"de": "Ich freue mich auf …",
+"b": "I'm looking forward to tomorrow's trip.",
+"bd": "Ich freue mich auf den morgigen Ausflug.",
+"n": "A2"
+},
+{
+"id": "smalltalk-23",
+"en": "Enjoy your holiday!",
+"de": "Genießen Sie Ihren Urlaub!",
+"b": "Enjoy the rest of your holiday!",
+"bd": "Genießen Sie den Rest Ihres Urlaubs!",
+"n": "A2"
+}
+]
+},
+{
+"id": "sightseeing",
+"titel": "Sehenswürdigkeiten und Ausflüge",
+"untertitel": "Führung, Eintritt, Fotos",
+"woerter": [
+{
+"id": "sightseeing-01",
+"en": "tourist information",
+"de": "Touristeninformation",
+"b": "Where is the tourist information?",
+"bd": "Wo ist die Touristeninformation?",
+"n": "A2"
+},
+{
+"id": "sightseeing-02",
+"en": "guided tour",
+"de": "Führung",
+"b": "Is there a guided tour in English?",
+"bd": "Gibt es eine Führung auf Englisch?",
+"n": "A2"
+},
+{
+"id": "sightseeing-03",
+"en": "admission",
+"de": "Eintritt",
+"b": "How much is the admission?",
+"bd": "Wie hoch ist der Eintritt?",
+"n": "B1"
+},
+{
+"id": "sightseeing-04",
+"en": "opening hours",
+"de": "Öffnungszeiten",
+"b": "What are the opening hours?",
+"bd": "Was sind die Öffnungszeiten?",
+"n": "A2"
+},
+{
+"id": "sightseeing-05",
+"en": "museum",
+"de": "Museum",
+"b": "The museum is closed on Mondays.",
+"bd": "Das Museum ist montags geschlossen.",
+"n": "A2"
+},
+{
+"id": "sightseeing-06",
+"en": "castle",
+"de": "Schloss, Burg",
+"b": "We visited a beautiful castle.",
+"bd": "Wir haben ein schönes Schloss besucht.",
+"n": "A2"
+},
+{
+"id": "sightseeing-07",
+"en": "church",
+"de": "Kirche",
+"b": "The church is over 800 years old.",
+"bd": "Die Kirche ist über 800 Jahre alt.",
+"n": "A1"
+},
+{
+"id": "sightseeing-08",
+"en": "temple",
+"de": "Tempel",
+"b": "The temple is open from nine.",
+"bd": "Der Tempel ist ab neun Uhr geöffnet.",
+"n": "A1"
+},
+{
+"id": "sightseeing-09",
+"en": "old town",
+"de": "Altstadt",
+"b": "We walked through the old town.",
+"bd": "Wir sind durch die Altstadt gelaufen.",
+"n": "A2"
+},
+{
+"id": "sightseeing-10",
+"en": "harbour",
+"de": "Hafen (Stadt)",
+"b": "Let's have lunch at the harbour.",
+"bd": "Lass uns am Hafen zu Mittag essen.",
+"n": "B1"
+},
+{
+"id": "sightseeing-11",
+"en": "view",
+"de": "Aussicht",
+"b": "There is a great view from the top.",
+"bd": "Von oben hat man eine tolle Aussicht.",
+"n": "A2"
+},
+{
+"id": "sightseeing-12",
+"en": "to take a photo",
+"de": "ein Foto machen",
+"b": "Could you take a photo of us, please?",
+"bd": "Könnten Sie bitte ein Foto von uns machen?",
+"n": "A2"
+},
+{
+"id": "sightseeing-13",
+"en": "Is photography allowed?",
+"de": "Darf man fotografieren?",
+"b": "Is photography allowed inside?",
+"bd": "Darf man drinnen fotografieren?",
+"n": "A2"
+},
+{
+"id": "sightseeing-14",
+"en": "audio guide",
+"de": "Audioguide",
+"b": "Can I have an audio guide in German?",
+"bd": "Kann ich einen Audioguide auf Deutsch haben?",
+"n": "A2"
+},
+{
+"id": "sightseeing-15",
+"en": "queue",
+"de": "Schlange",
+"b": "The queue is very long.",
+"bd": "Die Schlange ist sehr lang.",
+"n": "B1"
+},
+{
+"id": "sightseeing-16",
+"en": "to book in advance",
+"de": "im Voraus buchen",
+"b": "It's better to book in advance.",
+"bd": "Es ist besser, im Voraus zu buchen.",
+"n": "A2"
+},
+{
+"id": "sightseeing-17",
+"en": "meeting time",
+"de": "Treffzeit",
+"b": "What is the meeting time?",
+"bd": "Wie ist die Treffzeit?",
+"n": "A2"
+},
+{
+"id": "sightseeing-18",
+"en": "tour guide",
+"de": "Reiseleiter(in)",
+"b": "Our tour guide speaks very clearly.",
+"bd": "Unser Reiseleiter spricht sehr deutlich.",
+"n": "A2"
+},
+{
+"id": "sightseeing-19",
+"en": "history",
+"de": "Geschichte",
+"b": "The history of the city is fascinating.",
+"bd": "Die Geschichte der Stadt ist faszinierend.",
+"n": "A1"
+},
+{
+"id": "sightseeing-20",
+"en": "ruins",
+"de": "Ruinen",
+"b": "We saw the ancient ruins.",
+"bd": "Wir haben die antiken Ruinen gesehen.",
+"n": "B1"
+},
+{
+"id": "sightseeing-21",
+"en": "worth seeing",
+"de": "sehenswert",
+"b": "The old harbour is well worth seeing.",
+"bd": "Der alte Hafen ist sehr sehenswert.",
+"n": "A2"
+},
+{
+"id": "sightseeing-22",
+"en": "It's about … minutes from here.",
+"de": "Es sind etwa … Minuten von hier.",
+"b": "It's about ten minutes from here.",
+"bd": "Es sind etwa zehn Minuten von hier.",
+"n": "A2"
+}
+]
+},
+{
+"id": "zeit",
+"titel": "Zeit, Zahlen und Tage",
+"untertitel": "Uhrzeit, Termine, Mengen",
+"woerter": [
+{
+"id": "zeit-01",
+"en": "What time is it?",
+"de": "Wie spät ist es?",
+"b": "Excuse me, what time is it?",
+"bd": "Entschuldigung, wie spät ist es?",
+"n": "A2"
+},
+{
+"id": "zeit-02",
+"en": "It's half past nine.",
+"de": "Es ist halb zehn.",
+"b": "It's half past nine already.",
+"bd": "Es ist schon halb zehn.",
+"n": "A2"
+},
+{
+"id": "zeit-03",
+"en": "a quarter past",
+"de": "Viertel nach",
+"b": "It's a quarter past ten.",
+"bd": "Es ist Viertel nach zehn.",
+"n": "A2"
+},
+{
+"id": "zeit-04",
+"en": "a quarter to",
+"de": "Viertel vor",
+"b": "The bus leaves at a quarter to six.",
+"bd": "Der Bus fährt um Viertel vor sechs ab.",
+"n": "A2"
+},
+{
+"id": "zeit-05",
+"en": "in the morning",
+"de": "am Morgen / vormittags",
+"b": "We leave in the morning.",
+"bd": "Wir fahren am Morgen ab.",
+"n": "A2"
+},
+{
+"id": "zeit-06",
+"en": "in the afternoon",
+"de": "am Nachmittag",
+"b": "The tour is in the afternoon.",
+"bd": "Die Führung ist am Nachmittag.",
+"n": "A2"
+},
+{
+"id": "zeit-07",
+"en": "in the evening",
+"de": "am Abend",
+"b": "Dinner is in the evening.",
+"bd": "Das Abendessen ist am Abend.",
+"n": "A2"
+},
+{
+"id": "zeit-08",
+"en": "tonight",
+"de": "heute Abend",
+"b": "Is there a show tonight?",
+"bd": "Gibt es heute Abend eine Show?",
+"n": "A1"
+},
+{
+"id": "zeit-09",
+"en": "tomorrow",
+"de": "morgen",
+"b": "Are we leaving tomorrow?",
+"bd": "Fahren wir morgen ab?",
+"n": "A1"
+},
+{
+"id": "zeit-10",
+"en": "yesterday",
+"de": "gestern",
+"b": "We arrived yesterday.",
+"bd": "Wir sind gestern angekommen.",
+"n": "A1"
+},
+{
+"id": "zeit-11",
+"en": "next week",
+"de": "nächste Woche",
+"b": "We are going home next week.",
+"bd": "Wir fliegen nächste Woche nach Hause.",
+"n": "A2"
+},
+{
+"id": "zeit-12",
+"en": "every day",
+"de": "jeden Tag",
+"b": "The ferry runs every day.",
+"bd": "Die Fähre fährt jeden Tag.",
+"n": "A2"
+},
+{
+"id": "zeit-13",
+"en": "once a week",
+"de": "einmal pro Woche",
+"b": "The market is once a week.",
+"bd": "Der Markt ist einmal pro Woche.",
+"n": "A2"
+},
+{
+"id": "zeit-14",
+"en": "Monday",
+"de": "Montag",
+"b": "The shop is closed on Monday.",
+"bd": "Das Geschäft ist am Montag geschlossen.",
+"n": "A1"
+},
+{
+"id": "zeit-15",
+"en": "Saturday",
+"de": "Samstag",
+"b": "We arrive on Saturday.",
+"bd": "Wir kommen am Samstag an.",
+"n": "A1"
+},
+{
+"id": "zeit-16",
+"en": "Sunday",
+"de": "Sonntag",
+"b": "Nothing is open on Sunday.",
+"bd": "Am Sonntag ist nichts geöffnet.",
+"n": "A1"
+},
+{
+"id": "zeit-17",
+"en": "January",
+"de": "Januar",
+"b": "We travel in January.",
+"bd": "Wir reisen im Januar.",
+"n": "A1"
+},
+{
+"id": "zeit-18",
+"en": "the first of May",
+"de": "der erste Mai",
+"b": "We arrive on the first of May.",
+"bd": "Wir kommen am ersten Mai an.",
+"n": "A2"
+},
+{
+"id": "zeit-19",
+"en": "for two weeks",
+"de": "zwei Wochen lang",
+"b": "We are staying for two weeks.",
+"bd": "Wir bleiben zwei Wochen.",
+"n": "A2"
+},
+{
+"id": "zeit-20",
+"en": "a long time",
+"de": "lange",
+"b": "It takes a long time.",
+"bd": "Es dauert lange.",
+"n": "A2"
+},
+{
+"id": "zeit-21",
+"en": "How long does it take?",
+"de": "Wie lange dauert es?",
+"b": "How long does the trip take?",
+"bd": "Wie lange dauert die Fahrt?",
+"n": "A2"
+},
+{
+"id": "zeit-22",
+"en": "It takes about an hour.",
+"de": "Es dauert etwa eine Stunde.",
+"b": "It takes about an hour by bus.",
+"bd": "Mit dem Bus dauert es etwa eine Stunde.",
+"n": "A2"
+},
+{
+"id": "zeit-23",
+"en": "early",
+"de": "früh",
+"b": "We have to get up early.",
+"bd": "Wir müssen früh aufstehen.",
+"n": "A2"
+},
+{
+"id": "zeit-24",
+"en": "late",
+"de": "spät",
+"b": "We are late.",
+"bd": "Wir sind spät dran.",
+"n": "A1"
+},
+{
+"id": "zeit-25",
+"en": "on time",
+"de": "pünktlich",
+"b": "The train was on time.",
+"bd": "Der Zug war pünktlich.",
+"n": "A2"
+},
+{
+"id": "zeit-26",
+"en": "fifteen",
+"de": "fünfzehn",
+"b": "It's fifteen euros.",
+"bd": "Es kostet fünfzehn Euro.",
+"n": "A1"
+},
+{
+"id": "zeit-27",
+"en": "fifty",
+"de": "fünfzig",
+"b": "We are fifty kilometres from the coast.",
+"bd": "Wir sind fünfzig Kilometer von der Küste entfernt.",
+"n": "A1"
+},
+{
+"id": "zeit-28",
+"en": "a hundred",
+"de": "hundert",
+"b": "It's a hundred metres from here.",
+"bd": "Es ist hundert Meter von hier.",
+"n": "A2"
+},
+{
+"id": "zeit-29",
+"en": "a thousand",
+"de": "tausend",
+"b": "It costs a thousand euros.",
+"bd": "Es kostet tausend Euro.",
+"n": "A2"
+},
+{
+"id": "zeit-30",
+"en": "twice",
+"de": "zweimal",
+"b": "I've been there twice.",
+"bd": "Ich war zweimal dort.",
+"n": "A2"
+},
+{
+"id": "zeit-31",
+"en": "a few",
+"de": "ein paar",
+"b": "We stayed a few days.",
+"bd": "Wir sind ein paar Tage geblieben.",
+"n": "A2"
+}
+]
+},
+{
+"id": "verben",
+"titel": "Wichtige unregelmäßige Verben",
+"untertitel": "Gegenwart, Vergangenheit, Partizip",
+"woerter": [
+{
+"id": "verben-01",
+"en": "to be (was/were, been)",
+"de": "sein",
+"b": "We were in Spain last year.",
+"bd": "Wir waren letztes Jahr in Spanien.",
+"n": "A1"
+},
+{
+"id": "verben-02",
+"en": "to have (had, had)",
+"de": "haben",
+"b": "We had a lovely room.",
+"bd": "Wir hatten ein schönes Zimmer.",
+"n": "A1"
+},
+{
+"id": "verben-03",
+"en": "to do (did, done)",
+"de": "tun, machen",
+"b": "What did you do yesterday?",
+"bd": "Was hast du gestern gemacht?",
+"n": "A1"
+},
+{
+"id": "verben-04",
+"en": "to go (went, gone)",
+"de": "gehen, fahren",
+"b": "We went to the beach.",
+"bd": "Wir sind an den Strand gegangen.",
+"n": "B1"
+},
+{
+"id": "verben-05",
+"en": "to come (came, come)",
+"de": "kommen",
+"b": "They came by taxi.",
+"bd": "Sie kamen mit dem Taxi.",
+"n": "A1"
+},
+{
+"id": "verben-06",
+"en": "to see (saw, seen)",
+"de": "sehen",
+"b": "We saw dolphins!",
+"bd": "Wir haben Delfine gesehen!",
+"n": "A1"
+},
+{
+"id": "verben-07",
+"en": "to eat (ate, eaten)",
+"de": "essen",
+"b": "We ate fish at the harbour.",
+"bd": "Wir haben am Hafen Fisch gegessen.",
+"n": "A1"
+},
+{
+"id": "verben-08",
+"en": "to drink (drank, drunk)",
+"de": "trinken",
+"b": "I drank a lot of water.",
+"bd": "Ich habe viel Wasser getrunken.",
+"n": "A1"
+},
+{
+"id": "verben-09",
+"en": "to buy (bought, bought)",
+"de": "kaufen",
+"b": "I bought a hat.",
+"bd": "Ich habe einen Hut gekauft.",
+"n": "A1"
+},
+{
+"id": "verben-10",
+"en": "to take (took, taken)",
+"de": "nehmen",
+"b": "We took a taxi to the airport.",
+"bd": "Wir haben ein Taxi zum Flughafen genommen.",
+"n": "B1"
+},
+{
+"id": "verben-11",
+"en": "to give (gave, given)",
+"de": "geben",
+"b": "He gave me the key.",
+"bd": "Er gab mir den Schlüssel.",
+"n": "A1"
+},
+{
+"id": "verben-12",
+"en": "to get (got, got)",
+"de": "bekommen, werden",
+"b": "I got a message from the hotel.",
+"bd": "Ich habe eine Nachricht vom Hotel bekommen.",
+"n": "A1"
+},
+{
+"id": "verben-13",
+"en": "to make (made, made)",
+"de": "machen, herstellen",
+"b": "They made a reservation for us.",
+"bd": "Sie haben eine Reservierung für uns gemacht.",
+"n": "B2"
+},
+{
+"id": "verben-14",
+"en": "to say (said, said)",
+"de": "sagen",
+"b": "What did he say?",
+"bd": "Was hat er gesagt?",
+"n": "B2"
+},
+{
+"id": "verben-15",
+"en": "to tell (told, told)",
+"de": "erzählen, sagen",
+"b": "She told us about the island.",
+"bd": "Sie hat uns von der Insel erzählt.",
+"n": "A1"
+},
+{
+"id": "verben-16",
+"en": "to know (knew, known)",
+"de": "wissen, kennen",
+"b": "I didn't know the way.",
+"bd": "Ich kannte den Weg nicht.",
+"n": "A1"
+},
+{
+"id": "verben-17",
+"en": "to think (thought, thought)",
+"de": "denken",
+"b": "I thought it was closed.",
+"bd": "Ich dachte, es sei geschlossen.",
+"n": "A1"
+},
+{
+"id": "verben-18",
+"en": "to find (found, found)",
+"de": "finden",
+"b": "We found a lovely café.",
+"bd": "Wir haben ein schönes Café gefunden.",
+"n": "A1"
+},
+{
+"id": "verben-19",
+"en": "to lose (lost, lost)",
+"de": "verlieren",
+"b": "I lost my sunglasses.",
+"bd": "Ich habe meine Sonnenbrille verloren.",
+"n": "A2"
+},
+{
+"id": "verben-20",
+"en": "to leave (left, left)",
+"de": "verlassen, abfahren",
+"b": "The ship left at six.",
+"bd": "Das Schiff fuhr um sechs ab.",
+"n": "B1"
+},
+{
+"id": "verben-21",
+"en": "to meet (met, met)",
+"de": "treffen",
+"b": "We met a nice couple.",
+"bd": "Wir haben ein nettes Paar getroffen.",
+"n": "A1"
+},
+{
+"id": "verben-22",
+"en": "to pay (paid, paid)",
+"de": "bezahlen",
+"b": "I paid by card.",
+"bd": "Ich habe mit Karte bezahlt.",
+"n": "A1"
+},
+{
+"id": "verben-23",
+"en": "to sleep (slept, slept)",
+"de": "schlafen",
+"b": "We slept very well.",
+"bd": "Wir haben sehr gut geschlafen.",
+"n": "B1"
+},
+{
+"id": "verben-24",
+"en": "to write (wrote, written)",
+"de": "schreiben",
+"b": "I wrote some postcards.",
+"bd": "Ich habe ein paar Postkarten geschrieben.",
+"n": "A1"
+},
+{
+"id": "verben-25",
+"en": "to read (read, read)",
+"de": "lesen",
+"b": "I read two books on holiday.",
+"bd": "Ich habe im Urlaub zwei Bücher gelesen.",
+"n": "A1"
+},
+{
+"id": "verben-26",
+"en": "to speak (spoke, spoken)",
+"de": "sprechen",
+"b": "I spoke English with the waiter.",
+"bd": "Ich habe mit dem Kellner Englisch gesprochen.",
+"n": "A1"
+},
+{
+"id": "verben-27",
+"en": "to understand (understood, understood)",
+"de": "verstehen",
+"b": "I understood everything.",
+"bd": "Ich habe alles verstanden.",
+"n": "A2"
+},
+{
+"id": "verben-28",
+"en": "to begin (began, begun)",
+"de": "beginnen",
+"b": "The show began at eight.",
+"bd": "Die Show begann um acht.",
+"n": "A1"
+},
+{
+"id": "verben-29",
+"en": "to bring (brought, brought)",
+"de": "bringen",
+"b": "The waiter brought the bill.",
+"bd": "Der Kellner brachte die Rechnung.",
+"n": "A1"
+},
+{
+"id": "verben-30",
+"en": "to swim (swam, swum)",
+"de": "schwimmen",
+"b": "We swam in the sea.",
+"bd": "Wir sind im Meer geschwommen.",
+"n": "A1"
+},
+{
+"id": "verben-31",
+"en": "to fly (flew, flown)",
+"de": "fliegen",
+"b": "We flew to Cairo.",
+"bd": "Wir sind nach Kairo geflogen.",
+"n": "A1"
+},
+{
+"id": "verben-32",
+"en": "to drive (drove, driven)",
+"de": "fahren (Auto)",
+"b": "We drove along the coast.",
+"bd": "Wir sind an der Küste entlanggefahren.",
+"n": "A1"
+},
+{
+"id": "verben-33",
+"en": "to ride (rode, ridden)",
+"de": "reiten, fahren (Rad)",
+"b": "We rode bikes around the island.",
+"bd": "Wir sind mit dem Rad um die Insel gefahren.",
+"n": "A1"
+},
+{
+"id": "verben-34",
+"en": "to sit (sat, sat)",
+"de": "sitzen",
+"b": "We sat on the terrace.",
+"bd": "Wir saßen auf der Terrasse.",
+"n": "A1"
+},
+{
+"id": "verben-35",
+"en": "to stand (stood, stood)",
+"de": "stehen",
+"b": "We stood in the queue for an hour.",
+"bd": "Wir standen eine Stunde in der Schlange.",
+"n": "A1"
+},
+{
+"id": "verben-36",
+"en": "to wear (wore, worn)",
+"de": "tragen (Kleidung)",
+"b": "She wore a big hat.",
+"bd": "Sie trug einen großen Hut.",
+"n": "A1"
+},
+{
+"id": "verben-37",
+"en": "to choose (chose, chosen)",
+"de": "wählen",
+"b": "We chose the fish.",
+"bd": "Wir haben den Fisch gewählt.",
+"n": "A1"
+},
+{
+"id": "verben-38",
+"en": "to forget (forgot, forgotten)",
+"de": "vergessen",
+"b": "I forgot my phone.",
+"bd": "Ich habe mein Handy vergessen.",
+"n": "A1"
+},
+{
+"id": "verben-39",
+"en": "to wake up (woke, woken)",
+"de": "aufwachen",
+"b": "I woke up at six.",
+"bd": "Ich bin um sechs aufgewacht.",
+"n": "A2"
+},
+{
+"id": "verben-40",
+"en": "to feel (felt, felt)",
+"de": "fühlen",
+"b": "I felt a bit tired.",
+"bd": "Ich fühlte mich ein bisschen müde.",
+"n": "A2"
+},
+{
+"id": "verben-41",
+"en": "to keep (kept, kept)",
+"de": "behalten, aufbewahren",
+"b": "Please keep the receipt.",
+"bd": "Bitte behalten Sie die Quittung.",
+"n": "A1"
+},
+{
+"id": "verben-42",
+"en": "to hear (heard, heard)",
+"de": "hören",
+"b": "I heard the announcement.",
+"bd": "Ich habe die Durchsage gehört.",
+"n": "A1"
+},
+{
+"id": "verben-43",
+"en": "to send (sent, sent)",
+"de": "schicken",
+"b": "I sent a card to my son.",
+"bd": "Ich habe meinem Sohn eine Karte geschickt.",
+"n": "A2"
+},
+{
+"id": "verben-44",
+"en": "to spend (spent, spent)",
+"de": "verbringen, ausgeben",
+"b": "We spent a week in Crete.",
+"bd": "Wir haben eine Woche auf Kreta verbracht.",
+"n": "A1"
+}
+]
+}
+]
+}

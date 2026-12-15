@@ -107,6 +107,8 @@ function kartenStation(body, el, s) {
   karte(body, el, s, liste[T.pos], liste);
 }
 
+const beispiel = k => k.b ? h('div', { class: 'beispiel' }, h('span', { lang: 'en' }, k.b), k.bd ? h('span', { class: 'leise' }, k.bd) : null) : null;
+
 function karte(body, el, s, k, liste) {
   const start = Date.now(), c = App.kk.zustand(k.id);
   const richtung = c && c.f >= 2 && Math.random() < 0.6 ? 'de-en' : 'en-de';
@@ -137,12 +139,12 @@ function karte(body, el, s, k, liste) {
   if (richtung === 'en-de') {
     box.append(h('div', { class: 'wort', lang: 'en' }, k.en), anhoeren(), h('div', { class: 'hinweis' }, 'Was heißt das auf Deutsch?'));
     unten.append(h('div', { class: 'reihe mitte' }, App.knopf('Lösung zeigen', () => {
-      box.append(h('div', { class: 'loesung' }, k.de)); bewerten();
+      box.append(h('div', { class: 'loesung' }, k.de), beispiel(k)); bewerten();
     }, 'haupt')));
   } else {
     box.append(h('div', { class: 'wort' }, k.de), h('div', { class: 'hinweis' }, 'Sag es auf Englisch.'));
     const zeigen = (meldung) => {
-      box.append(h('div', { class: 'loesung', lang: 'en' }, k.en), anhoeren());
+      box.append(h('div', { class: 'loesung', lang: 'en' }, k.en), beispiel(k), anhoeren());
       if (meldung) unten.before(meldung);
       bewerten();
     };

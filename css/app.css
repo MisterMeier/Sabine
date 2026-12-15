@@ -389,3 +389,6 @@ p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
 .tipp { padding-left: 22px; }
 .tipp::before { display: none; }
 .tipp { background: var(--warm-hell); box-shadow: none; }
+
+.beispiel { margin-top: 16px; display: flex; flex-direction: column; gap: 4px; font-size: .95em; }
+.liste li .niveau { margin-left: 10px; vertical-align: middle; }
