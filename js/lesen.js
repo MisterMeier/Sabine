@@ -3,6 +3,21 @@
 {
 const h = App.h;
 
+// Videotipps (nur eigene Pakete): Link öffnet YouTube, Fragen bleiben in der App. Nichts wird eingebettet.
+const videos = () => App.pakete.alle().filter(p => p.typ === 'video').flatMap(p => p.inhalt.videos);
+const videoKachel = v => {
+  const fragen = h('div', { class: 'stapel' });
+  const zeigen = () => fragen.replaceChildren(...v.fragen.map((f, i) => {
+    const rueck = h('p', { class: 'leise' });
+    return h('div', { class: 'kachel frage' }, h('h3', { lang: 'en' }, `${i + 1}. ${f.f}`),
+      App.mischen(f.o.map((t, k) => ({ t, ok: k === f.r }))).map(a => App.knopf(a.t, () => { rueck.textContent = a.ok ? 'Sehr gut.' : 'Fast – sieh das Video noch einmal an.'; }, 'zweit')), rueck);
+  }));
+  return h('div', { class: 'kachel' }, h('span', { class: 'niveau' }, v.niveau), h('h3', null, v.titel),
+    h('p', { class: 'leise klein' }, [v.kanal, v.warum].filter(Boolean).join(' · ')),
+    h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: v.url, target: '_blank', rel: 'noopener noreferrer' }, 'Video auf YouTube öffnen'),
+      v.fragen.length ? App.knopf('Fragen dazu', zeigen) : null), fragen);
+};
+
 App.zeigeLesen = async el => {
   const { artikel } = await App.daten('lesen');
   el.replaceChildren(
@@ -14,7 +29,8 @@ App.zeigeLesen = async el => {
         h('h3', { lang: 'en' }, a.titel),
         h('p', { class: 'leise klein', lang: 'en' }, a.fakt),
         h('span', { class: 'status' }, punkte != null ? `Gelesen · ${punkte} von 3 Fragen richtig` : 'Jetzt lesen'));
-    })));
+    })),
+    videos().length ? [h('h2', { style: 'margin-top:32px' }, 'Videotipps'), videos().map(videoKachel)] : null);
 };
 
 App.zeigeArtikel = async (el, id) => {

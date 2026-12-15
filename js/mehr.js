@@ -9,6 +9,7 @@ App.UNTERSEITEN = {
   einstellungen: 'Einstellungen',
   sicherung: 'Sicherung',
   sprechtest: 'Sprechen testen',
+  claude: 'Mit Claude weiterbauen',
   anfang: 'So fängst du an',
   datenschutz: 'Datenschutz'
 };
@@ -20,7 +21,7 @@ App.zeigeMehr = el => {
 };
 
 App.zeigeUnterseite = (el, id) => {
-  const f = { einstellungen, sicherung, sprechtest, anfang, datenschutz }[id];
+  const f = { einstellungen, sicherung, sprechtest, anfang, datenschutz, claude: App.zeigeWeiterbauen }[id];
   if (f) f(el); else App.zeigeMehr(el);
 };
 
