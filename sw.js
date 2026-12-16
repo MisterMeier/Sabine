@@ -1,6 +1,6 @@
 // Offline: zuerst aus dem Netz (damit Updates sofort da sind, Grenze 6 Sekunden), sonst aus dem Zwischenspeicher.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.11.1';
+const VERSION = 'sabine-0.11.2';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',
