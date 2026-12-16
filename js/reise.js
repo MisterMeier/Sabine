@@ -1,4 +1,4 @@
-// Meine Reise: die 12 Reiseziele und der Reisepass mit Stempeln.
+// Sabines Reise: die 19 Reiseziele und der Reisepass mit Stempeln.
 'use strict';
 {
 const h = App.h;

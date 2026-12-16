@@ -1,0 +1,870 @@
+{
+"situationen": [
+{
+"id": "bar01",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Du sitzt abends an der Bar auf dem Schiff. Neben dir sitzt ein freundlicher Mann. Er lächelt dich an.",
+"partner": "Hello! Is this your first time on this ship?",
+"muss": [
+[
+"first",
+"time",
+"before",
+"been"
+],
+[
+"yes",
+"no",
+"ship",
+"cruise"
+]
+],
+"muster": [
+"Yes, it's my first time. And you?",
+"No, I've been on this ship before. It's lovely."
+],
+"tipp": "Antworte kurz und frag zurück: „And you?“ hält das Gespräch am Laufen.",
+"kultur": "Briten und Amerikaner beginnen gern mit einer leichten Frage. Es geht nicht um die Antwort, sondern darum, nett zu sein."
+},
+{
+"id": "bar02",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Der Mann an der Bar fragt, woher du kommst.",
+"partner": "So, where are you from?",
+"muss": [
+[
+"from",
+"come",
+"live"
+],
+[
+"germany",
+"german",
+"bavaria",
+"munich",
+"bayern"
+]
+],
+"muster": [
+"I'm from Germany, from Bavaria.",
+"I come from Germany. And you?"
+],
+"tipp": "Du sagst „I'm from …“ (Ich komme aus …). Mit „And you?“ fragst du zurück.",
+"kultur": "In England fragen Fremde oft „Where are you from?“. Das ist reines Interesse, nicht neugierig gemeint."
+},
+{
+"id": "bar03",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Eine Frau neben dir erzählt, sie komme aus Schottland. Du möchtest freundlich reagieren.",
+"partner": "I'm from Scotland, near Edinburgh.",
+"muss": [
+[
+"nice",
+"lovely",
+"beautiful",
+"great",
+"wonderful",
+"been",
+"visit",
+"love"
+],
+[
+"scotland",
+"edinburgh",
+"there"
+]
+],
+"muster": [
+"Oh, that's lovely! I've never been to Scotland.",
+"Edinburgh is beautiful, I'd love to visit."
+],
+"tipp": "„That's lovely“ oder „How nice!“ passt fast immer. Dann eine kleine Frage zeigt Interesse."
+},
+{
+"id": "bar04",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Ihr unterhaltet euch. Die Frau fragt, ob du Familie hast.",
+"partner": "Do you have any children?",
+"muss": [
+[
+"have",
+"got",
+"son",
+"daughter",
+"children",
+"kids",
+"child",
+"no"
+],
+[]
+],
+"muster": [
+"Yes, I have two children, a son and a daughter.",
+"No, I don't have any children, but I have a niece."
+],
+"tipp": "„Do you have …?“ beantwortest du mit „Yes, I do“ oder „No, I don't“. Dann gern ein Satz mehr.",
+"kultur": "Solche Fragen sind in Großbritannien normal, aber nie Pflicht. Du darfst jederzeit freundlich ausweichen."
+},
+{
+"id": "bar05",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Der Mann fragt, wie lange du schon reist.",
+"partner": "How long are you travelling for?",
+"muss": [
+[
+"week",
+"weeks",
+"days",
+"day",
+"month",
+"two",
+"three",
+"ten",
+"one",
+"long"
+],
+[]
+],
+"muster": [
+"Just for two weeks.",
+"We're travelling for ten days."
+],
+"tipp": "Zeitangaben: „for two weeks“, „for ten days“."
+},
+{
+"id": "bar06",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Die Frau fragt, was du früher beruflich gemacht hast oder machst.",
+"partner": "And what do you do?",
+"muss": [
+[
+"teacher",
+"nurse",
+"work",
+"retired",
+"job",
+"worked",
+"am",
+"was",
+"office",
+"manager",
+"doctor",
+"shop",
+"secretary"
+],
+[]
+],
+"muster": [
+"I'm retired now. I used to work in an office.",
+"I'm a teacher."
+],
+"tipp": "Mit „I work as …“ oder „I'm a …“ sagst du deinen Beruf. Im Ruhestand: „I'm retired.“",
+"kultur": "Die Frage „What do you do?“ meint den Beruf. Sag es ruhig kurz, danach wird meist über etwas Leichteres gesprochen."
+},
+{
+"id": "bar07",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Dein Sohn ist mit auf der Reise. Der Mann fragt, wer neben dir sitzt.",
+"partner": "Is that your husband?",
+"muss": [
+[
+"son",
+"daughter",
+"friend",
+"husband",
+"sister",
+"brother",
+"my",
+"no",
+"he",
+"she"
+],
+[]
+],
+"muster": [
+"No, this is my son, Fabian.",
+"No, she's my friend. We're travelling together."
+],
+"tipp": "„This is my …“ stellt jemanden vor. Du kannst auch den Namen nennen."
+},
+{
+"id": "bar08",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Du möchtest dem Mann an der Bar ein Getränk bestellen.",
+"partner": "What would you like to drink?",
+"muss": [
+[
+"would",
+"like",
+"have",
+"could",
+"please"
+],
+[
+"wine",
+"beer",
+"gin",
+"tonic",
+"water",
+"coffee",
+"tea",
+"juice",
+"coke",
+"prosecco",
+"drink"
+]
+],
+"muster": [
+"I'd like a glass of white wine, please.",
+"Could I have a gin and tonic, please?"
+],
+"tipp": "„I'd like …“ oder „Could I have …?“ sind höflich. Immer „please“.",
+"kultur": "In britischen Bars bestellst du direkt an der Theke und bezahlst gleich. Trinkgeld ist dort kein Muss."
+},
+{
+"id": "bar09",
+"thema": "An der Bar",
+"niveau": "A2",
+"kontext": "Der Barkeeper fragt dich nach deinem Getränk, du hast die Karte noch nicht gesehen.",
+"partner": "What can I get you?",
+"muss": [
+[
+"could",
+"can",
+"would",
+"like",
+"have",
+"please",
+"menu",
+"what"
+],
+[]
+],
+"muster": [
+"Could I see the menu, please?",
+"What would you recommend?"
+],
+"tipp": "Wenn du dir unsicher bist: „What would you recommend?“ (Was empfehlen Sie?) ist eine tolle Frage."
+},
+{
+"id": "bar10",
+"thema": "An der Bar",
+"niveau": "B1",
+"kontext": "Jemand fragt, wo ihr schon überall gewesen seid.",
+"partner": "Have you visited many places on this trip?",
+"muss": [
+[
+"been",
+"visited",
+"went",
+"saw",
+"we",
+"yes",
+"no",
+"first"
+],
+[
+"italy",
+"greece",
+"spain",
+"egypt",
+"croatia",
+"island",
+"port",
+"city",
+"place"
+]
+],
+"muster": [
+"Yes, we've been to Italy and Greece. Next we're going to Croatia.",
+"Not yet. Tomorrow we arrive in Athens."
+],
+"tipp": "Mit „We've been to …“ (Wir waren in …) erzählst du von bisherigen Orten, mit „We're going to …“ von dem, was kommt."
+},
+{
+"id": "bar11",
+"thema": "An der Bar",
+"niveau": "B1",
+"kontext": "Die Frau erzählt, ihr Mann habe Seekrankheit gehabt. Du möchtest Mitgefühl zeigen.",
+"partner": "My husband was seasick all night.",
+"muss": [
+[
+"sorry",
+"oh",
+"poor",
+"hope",
+"better",
+"feel",
+"dear",
+"no"
+],
+[]
+],
+"muster": [
+"Oh no, I'm sorry to hear that. I hope he feels better soon.",
+"Poor thing! Is he better now?"
+],
+"tipp": "„I'm sorry to hear that“ ist die höfliche Standardantwort bei schlechten Nachrichten."
+},
+{
+"id": "bar12",
+"thema": "An der Bar",
+"niveau": "B1",
+"kontext": "Das Gespräch geht zu Ende. Du möchtest dich freundlich verabschieden und sagen, dass es schön war.",
+"partner": "Well, it's getting late.",
+"muss": [
+[
+"nice",
+"lovely",
+"pleasure",
+"good",
+"enjoy",
+"night",
+"meet",
+"talk",
+"talking",
+"chat"
+],
+[]
+],
+"muster": [
+"It was lovely talking to you. Goodnight!",
+"It's been a pleasure meeting you. Enjoy the rest of your trip."
+],
+"tipp": "„It was lovely talking to you“ ist ein warmer Abschied. „Enjoy the rest of your trip“ passt gut auf Reisen."
+},
+{
+"id": "cafe01",
+"thema": "Café",
+"niveau": "A2",
+"kontext": "Du bist im Café und möchtest einen Kaffee mit Milch bestellen.",
+"partner": "Hi there! What can I get you?",
+"muss": [
+[
+"could",
+"can",
+"would",
+"like",
+"have",
+"want"
+],
+[
+"coffee",
+"latte",
+"cappuccino",
+"tea",
+"flat"
+]
+],
+"muster": [
+"Could I have a coffee with milk, please?",
+"I'd like a cappuccino, please."
+],
+"tipp": "„Could I have …, please?“ ist höflich und klingt natürlich."
+},
+{
+"id": "cafe02",
+"thema": "Café",
+"niveau": "A2",
+"kontext": "Die Bedienung fragt, ob du dein Getränk hier trinkst oder mitnimmst.",
+"partner": "Is that to have here or to take away?",
+"muss": [
+[
+"here",
+"away",
+"take",
+"out",
+"sit",
+"stay",
+"in"
+],
+[]
+],
+"muster": [
+"To have here, please.",
+"To take away, please."
+],
+"tipp": "In England sagt man „take away“, in den USA „to go“."
+},
+{
+"id": "cafe03",
+"thema": "Café",
+"niveau": "A2",
+"kontext": "Du möchtest die Rechnung bezahlen und fragst, ob du mit Karte zahlen kannst.",
+"partner": "That's four pounds fifty, please.",
+"muss": [
+[
+"card",
+"pay",
+"cash",
+"contactless",
+"can",
+"could"
+],
+[]
+],
+"muster": [
+"Can I pay by card, please?",
+"Do you take cards?"
+],
+"tipp": "„Pay by card“ = mit Karte zahlen. „Contactless“ = kontaktlos."
+},
+{
+"id": "hotel01",
+"thema": "Hotel",
+"niveau": "A2",
+"kontext": "Du kommst im Hotel an und möchtest einchecken.",
+"partner": "Good afternoon. How can I help you?",
+"muss": [
+[
+"reservation",
+"booked",
+"booking",
+"check",
+"name",
+"room"
+],
+[]
+],
+"muster": [
+"Hello, I have a reservation under the name Meier.",
+"Good afternoon. I'd like to check in, please."
+],
+"tipp": "„I have a reservation“ = Ich habe reserviert. Danach nennst du deinen Namen."
+},
+{
+"id": "hotel02",
+"thema": "Hotel",
+"niveau": "A2",
+"kontext": "Dein Zimmer ist zu warm, die Klimaanlage funktioniert nicht.",
+"partner": "Is everything all right with your room?",
+"muss": [
+[
+"air",
+"conditioning",
+"aircon",
+"hot",
+"warm",
+"work",
+"working",
+"broken",
+"problem"
+],
+[]
+],
+"muster": [
+"Actually, the air conditioning isn't working. Could you have a look, please?",
+"The room is very hot. Could someone help me?"
+],
+"tipp": "„… isn't working“ sagt, dass etwas nicht funktioniert. Danach höflich um Hilfe bitten.",
+"kultur": "Britinnen und Briten beschweren sich meist leise und höflich („Actually …“, „I'm afraid …“). Das wird als respektvoll gesehen."
+},
+{
+"id": "hotel03",
+"thema": "Hotel",
+"niveau": "A2",
+"kontext": "Du möchtest wissen, wann es Frühstück gibt.",
+"partner": "Is there anything else I can help you with?",
+"muss": [
+[
+"breakfast"
+],
+[
+"what",
+"when",
+"time",
+"where",
+"served",
+"start"
+]
+],
+"muster": [
+"Yes, what time is breakfast?",
+"What time do you serve breakfast, please?"
+],
+"tipp": "Frage nach Zeiten mit „What time is …?“"
+},
+{
+"id": "flug01",
+"thema": "Flughafen",
+"niveau": "A2",
+"kontext": "Am Check-in-Schalter fragt die Mitarbeiterin dich nach deinem Gepäck.",
+"partner": "Are you checking in any luggage today?",
+"muss": [
+[
+"one",
+"two",
+"suitcase",
+"bag",
+"luggage",
+"yes",
+"no",
+"carry"
+],
+[]
+],
+"muster": [
+"Yes, one suitcase, please.",
+"Just hand luggage, thank you."
+],
+"tipp": "„Hand luggage“ ist das Handgepäck (britisch), „carry-on“ sagen Amerikaner."
+},
+{
+"id": "flug02",
+"thema": "Flughafen",
+"niveau": "A2",
+"kontext": "Am Gate hörst du nichts mehr und bist unsicher, ob der Flug schon aufgerufen wurde.",
+"partner": "Can I help you?",
+"muss": [
+[
+"flight",
+"boarding",
+"gate",
+"time",
+"when",
+"what"
+],
+[
+"start",
+"begin",
+"board",
+"delayed",
+"call",
+"announce",
+"this",
+"is"
+]
+],
+"muster": [
+"Excuse me, is this the right gate for the flight to London?",
+"Has boarding started yet?"
+],
+"tipp": "„Excuse me, …“ ist der freundliche Einstieg, wenn du jemanden ansprichst."
+},
+{
+"id": "flug03",
+"thema": "Flughafen",
+"niveau": "B1",
+"kontext": "Dein Koffer ist nicht angekommen. Du sprichst mit dem Schalter für Gepäck.",
+"partner": "Hello. How can I help?",
+"muss": [
+[
+"suitcase",
+"luggage",
+"bag",
+"baggage"
+],
+[
+"not",
+"missing",
+"lost",
+"arrive",
+"arrived",
+"come",
+"came",
+"find",
+"found"
+]
+],
+"muster": [
+"Hello, my suitcase hasn't arrived. I flew in from Munich.",
+"My luggage is missing. Can you help me, please?"
+],
+"tipp": "„hasn't arrived“ (Present Perfect) passt, wenn etwas bis jetzt nicht angekommen ist."
+},
+{
+"id": "rest01",
+"thema": "Restaurant",
+"niveau": "A2",
+"kontext": "Du bist im Restaurant. Der Kellner möchte wissen, was du essen möchtest.",
+"partner": "Are you ready to order?",
+"muss": [
+[
+"would",
+"like",
+"have",
+"please",
+"could",
+"start",
+"moment",
+"minute"
+],
+[]
+],
+"muster": [
+"Yes, I'd like the fish, please.",
+"Could we have a few more minutes, please?"
+],
+"tipp": "Wenn du noch Zeit brauchst: „Could we have a few more minutes?“.",
+"kultur": "In Großbritannien rufst du die Bedienung nicht laut. Ein Blickkontakt und ein Heben der Hand reichen."
+},
+{
+"id": "rest02",
+"thema": "Restaurant",
+"niveau": "A2",
+"kontext": "Du hast eine Allergie und möchtest wissen, ob im Gericht Nüsse sind.",
+"partner": "Is everything OK with the menu?",
+"muss": [
+[
+"nuts",
+"nut"
+],
+[
+"does",
+"is",
+"are",
+"there",
+"any",
+"contain",
+"allergic",
+"allergy",
+"have"
+]
+],
+"muster": [
+"Does this dish contain nuts, please? I'm allergic to nuts.",
+"Are there any nuts in this? I have an allergy."
+],
+"tipp": "„I'm allergic to …“ = Ich bin allergisch gegen … Das ist wichtig und völlig normal zu sagen."
+},
+{
+"id": "rest03",
+"thema": "Restaurant",
+"niveau": "A2",
+"kontext": "Das Essen ist kalt. Du möchtest höflich Bescheid sagen.",
+"partner": "How is everything?",
+"muss": [
+[
+"cold",
+"warm",
+"hot",
+"heat",
+"sorry",
+"bit",
+"little",
+"actually",
+"could",
+"back"
+],
+[]
+],
+"muster": [
+"Actually, my food is a little cold. Could you warm it up, please?",
+"I'm sorry, but this is cold. Could I have another one?"
+],
+"tipp": "Beginne mit „Actually …“ oder „I'm sorry, but …“. Das klingt höflich."
+},
+{
+"id": "arzt01",
+"thema": "Arzt und Apotheke",
+"niveau": "A2",
+"kontext": "In der Apotheke beschreibst du, was dir fehlt.",
+"partner": "Hello. What can I do for you?",
+"muss": [
+[
+"have",
+"headache",
+"sore",
+"throat",
+"cold",
+"pain",
+"stomach",
+"ache",
+"hurts",
+"sunburn"
+],
+[]
+],
+"muster": [
+"I have a bad headache. Do you have anything for it?",
+"I have a sore throat. What would you recommend?"
+],
+"tipp": "„I have a headache / a sore throat“ beschreibt Beschwerden. „Do you have anything for …?“ fragt nach einem Mittel."
+},
+{
+"id": "arzt02",
+"thema": "Arzt und Apotheke",
+"niveau": "B1",
+"kontext": "Du brauchst einen Arzt, weil du dich seit zwei Tagen krank fühlst.",
+"partner": "Hello, what seems to be the problem?",
+"muss": [
+[
+"since",
+"for",
+"days",
+"day",
+"yesterday",
+"two",
+"feel",
+"ill",
+"sick",
+"fever",
+"pain",
+"hurts"
+],
+[]
+],
+"muster": [
+"I've felt ill for two days. I have a fever and a headache.",
+"I've had a pain in my stomach since yesterday."
+],
+"tipp": "„for two days“ = seit zwei Tagen (Dauer). „since yesterday“ = seit gestern (Zeitpunkt)."
+},
+{
+"id": "weg01",
+"thema": "Unterwegs",
+"niveau": "A2",
+"kontext": "Du hast dich verlaufen und fragst einen Passanten.",
+"partner": "Can I help you?",
+"muss": [
+[
+"excuse",
+"sorry",
+"where",
+"how",
+"way",
+"lost",
+"station",
+"museum",
+"hotel",
+"port",
+"get"
+],
+[]
+],
+"muster": [
+"Excuse me, how do I get to the port?",
+"I'm lost. Where is the station, please?"
+],
+"tipp": "„How do I get to …?“ ist die Standardfrage nach dem Weg."
+},
+{
+"id": "weg02",
+"thema": "Unterwegs",
+"niveau": "A2",
+"kontext": "Ein Taxifahrer fragt, wohin du möchtest. Du möchtest zum Hafen.",
+"partner": "Where to?",
+"muss": [
+[
+"port",
+"harbour",
+"harbor",
+"ship",
+"cruise",
+"terminal",
+"hotel",
+"airport",
+"station",
+"please",
+"take"
+],
+[]
+],
+"muster": [
+"To the cruise terminal, please.",
+"Could you take me to the harbour, please?"
+],
+"tipp": "„To … , please“ reicht im Taxi völlig aus."
+},
+{
+"id": "weg03",
+"thema": "Unterwegs",
+"niveau": "B1",
+"kontext": "Auf dem Markt möchtest du einen Preis herunterhandeln.",
+"partner": "These scarves are twenty euros each.",
+"muss": [
+[
+"much",
+"last",
+"best",
+"price",
+"discount",
+"cheaper",
+"less",
+"two",
+"take",
+"buy",
+"how"
+],
+[]
+],
+"muster": [
+"That's a bit expensive. What's your best price if I buy two?",
+"Could you do it for thirty euros for both?"
+],
+"tipp": "„What's your best price?“ ist die freundliche Art zu fragen, ob es günstiger geht.",
+"kultur": "Auf Märkten in Ägypten, der Türkei oder Marokko ist Handeln üblich und gehört zum Spiel. In Großbritannien dagegen nicht."
+},
+{
+"id": "weg04",
+"thema": "Unterwegs",
+"niveau": "B1",
+"kontext": "Dein Schiff legt in zwei Stunden ab und du bist noch weit weg. Du fragst jemanden um Hilfe.",
+"partner": "You look worried. Is everything all right?",
+"muss": [
+[
+"ship",
+"cruise",
+"boat",
+"leave",
+"leaves",
+"leaving",
+"hours",
+"time",
+"late",
+"taxi",
+"help",
+"back",
+"miss"
+],
+[]
+],
+"muster": [
+"My ship leaves in two hours and I'm far from the port. Can you help me find a taxi?",
+"I'm afraid I'll miss my ship. How do I get back to the port quickly?"
+],
+"tipp": "„I'm afraid I'll miss …“ = Ich fürchte, ich verpasse … Eine klare, ruhige Bitte um Hilfe reicht."
+},
+{
+"id": "weg05",
+"thema": "Unterwegs",
+"niveau": "B1",
+"kontext": "Dein Geldbeutel fehlt. Du meldest es bei der Rezeption.",
+"partner": "Good evening. What seems to be the matter?",
+"muss": [
+[
+"wallet",
+"purse",
+"bag",
+"handbag",
+"phone",
+"passport"
+],
+[
+"lost",
+"stolen",
+"missing",
+"gone",
+"lose",
+"stole",
+"can't",
+"find",
+"left"
+]
+],
+"muster": [
+"I think my wallet has been stolen. What should I do?",
+"I can't find my purse. I think I lost it in the town."
+],
+"tipp": "„I've lost my …“ (verloren) oder „… has been stolen“ (gestohlen worden)."
+}
+]
+}

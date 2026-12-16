@@ -132,7 +132,7 @@ function anfang(el) {
       h('li', null, 'Tippe auf der Startseite auf „Heute: 12 Minuten Englisch“.'),
       h('li', null, 'Hör zu, sprich nach und sag, ob du es schon wusstest.'),
       h('li', null, 'Was du noch übst, kommt von allein wieder. Was du kannst, seltener.'),
-      h('li', null, 'Unter „Meine Reise“ findest du die Reiseziele. Für jede Lektion gibt es einen Stempel.'),
+      h('li', null, 'Unter „Sabines Reise“ findest du die Reiseziele. Für jede Lektion gibt es einen Stempel.'),
       h('li', null, 'Unter „Lesen“ findest du kurze Texte mit Fragen, wie eine kleine Zeitung.')),
     h('h3', null, 'Gut zu wissen'),
     h('p', null, 'Es gibt keine Punkte und keine Strafen. Vier Tage pro Woche sind schon eine gute Reisewoche.'),

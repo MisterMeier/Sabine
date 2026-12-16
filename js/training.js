@@ -4,10 +4,9 @@
 const h = App.h;
 
 const STATIONEN = [
-  { id: 'aufwaermen', name: 'Aufwärmen' },
-  { id: 'wiederholen', name: 'Wiederholen' },
-  { id: 'reise', name: 'Weiter auf der Reise' },
-  { id: 'extra', name: 'Extra' }
+  { id: 'woerter', name: 'Wörter' },
+  { id: 'grammatik', name: 'Grammatik' },
+  { id: 'situation', name: 'Situation' }
 ];
 
 let T = null;   // laufendes Training
@@ -21,26 +20,42 @@ App.lernzeit = sek => {
 };
 
 async function planen(kurz) {
-  const alle = await App.alleKarten(), heute = App.todayISO();
-  const sicher = alle.filter(k => { const c = App.kk.zustand(k.id); return c && c.f >= 2 && c.due > heute; });
+  const alle = await App.alleKarten();
   const faellig = alle.filter(k => App.kk.faellig(App.kk.zustand(k.id)));
   const neu = alle.filter(k => !App.kk.zustand(k.id));
-  const maxGesamt = kurz ? 6 : 15, maxNeu = kurz ? 2 : 5;
+  const maxGesamt = kurz ? 6 : 12, maxNeu = kurz ? 2 : 4;
   const wdh = App.mischen(faellig).slice(0, maxGesamt);
   wdh.push(...neu.slice(0, Math.max(0, Math.min(maxNeu, maxGesamt - wdh.length))));
-  return {
-    kurz,
-    karten: { aufwaermen: App.mischen(sicher).slice(0, kurz ? 2 : 3), wiederholen: wdh },
-    fertig: {}, station: 'aufwaermen', pos: 0, wiederholt: {}, geuebt: 0, richtig: 0
-  };
+
+  // Grammatik: aus Themen, die sie schon angesehen hat, sonst aus den ersten A2-Themen
+  let gr = [];
+  try {
+    const { themen } = await App.daten('grammatik');
+    let quelle = themen.filter(t => App.S.grammatik[t.id] != null);
+    if (quelle.length < 3) quelle = quelle.concat(themen.filter(t => t.niveau === 'A2' && !quelle.includes(t)).slice(0, 3 - quelle.length));
+    gr = App.mischen(quelle.flatMap(t => t.uebungen.map(u => ({ ...u, thema: t.titel })))).slice(0, kurz ? 2 : 4);
+  } catch (e) {}
+
+  // Situationen: erst neue, dann alte
+  let sit = [];
+  try {
+    const { situationen } = await App.daten('situationen');
+    const neue = App.mischen(situationen.filter(x => !App.S.situationen[x.id]));
+    const alte = App.mischen(situationen.filter(x => App.S.situationen[x.id]));
+    sit = neue.concat(alte).slice(0, kurz ? 1 : 2);
+  } catch (e) {}
+
+  return { kurz, alle, karten: { woerter: wdh }, gr, sit, fertig: {}, station: 'woerter', pos: 0, wiederholt: {}, geuebt: 0, richtig: 0 };
 }
 
 App.zeigeTraining = async (el, kurz) => {
   T = await planen(!!kurz);
-  // Mit der ersten Station beginnen, die etwas zu tun hat
-  if (!T.karten.aufwaermen.length) T.station = 'wiederholen';
+  const erste = STATIONEN.find(s => stationLeer(s.id) === false);
+  T.station = erste ? erste.id : 'woerter';
   zeichnen(el);
 };
+
+const stationLeer = id => id === 'woerter' ? !T.karten.woerter.length : id === 'grammatik' ? !T.gr.length : !T.sit.length;
 
 function leiste(el) {
   return h('div', { class: 'stationen', role: 'tablist' }, STATIONEN.map(s =>
@@ -59,15 +74,15 @@ function zeichnen(el) {
     leiste(el), body
   );
   const s = T.station;
-  if (s === 'aufwaermen' || s === 'wiederholen') kartenStation(body, el, s);
-  else if (s === 'reise') platzhalter(body, el, 'Weiter auf der Reise', 'Hier geht es mit deiner aktuellen Lektion weiter. Das erste Reiseziel (Café) kommt bald.');
-  else if (s === 'extra') platzhalter(body, el, 'Extra (freiwillig)', 'Hier kommen später kurze Hörstücke und Lesetexte dazu, zum Beispiel eine Speisekarte oder eine Mail vom Hotel.');
+  if (s === 'woerter') kartenStation(body, el);
+  else if (s === 'grammatik') grammatikStation(body, el);
+  else if (s === 'situation') situationStation(body, el);
   else ende(body);
 }
 
 function naechsteStation(el) {
   T.fertig[T.station] = true;
-  const offen = STATIONEN.find(s => !T.fertig[s.id]);
+  const offen = STATIONEN.find(s => !T.fertig[s.id] && !stationLeer(s.id));
   if (!offen) { T.station = 'ende'; }
   else { T.station = offen.id; T.pos = 0; }
   zeichnen(el);
@@ -90,28 +105,50 @@ function ende(body) {
   );
 }
 
-function kartenStation(body, el, s) {
-  const liste = T.karten[s];
-  if (!liste.length) {
-    const text = s === 'aufwaermen'
-      ? 'Zum Aufwärmen nehmen wir Karten, die du schon sicher kannst. Die gibt es nach ein paar Tagen Training von allein.'
-      : 'Für heute ist nichts mehr fällig. Sehr schön!';
-    platzhalter(body, el, s === 'aufwaermen' ? 'Aufwärmen' : 'Wiederholen', text);
-    return;
-  }
+function kartenStation(body, el) {
+  const liste = T.karten.woerter;
+  if (!liste.length) { platzhalter(body, el, 'Wörter', 'Für heute ist nichts mehr fällig. Sehr schön! Im Vokabelheft kannst du neue Themen für dein Training auswählen.'); return; }
   if (T.pos >= liste.length) {
-    body.append(h('div', { class: 'meldung gut' }, s === 'aufwaermen' ? 'Gut aufgewärmt!' : 'Alle Karten für heute geschafft!'));
+    body.append(h('div', { class: 'meldung gut' }, 'Alle Wörter für heute geschafft!'));
     body.append(h('div', { class: 'reihe' }, App.knopf('Weiter', () => naechsteStation(el), 'haupt')));
     return;
   }
-  karte(body, el, s, liste[T.pos], liste);
+  karte(body, el, 'woerter', liste[T.pos], liste);
+}
+
+function grammatikStation(body, el) {
+  if (!T.gr.length) { platzhalter(body, el, 'Grammatik', 'Für heute gibt es keine Grammatik-Aufgaben.'); return; }
+  if (T.pos >= T.gr.length) {
+    body.append(h('div', { class: 'meldung gut' }, 'Grammatik für heute geschafft!'), h('div', { class: 'reihe' }, App.knopf('Weiter', () => naechsteStation(el), 'haupt')));
+    return;
+  }
+  const u = T.gr[T.pos], start = Date.now();
+  const bew = (box, ok, richtigText) => {
+    if (box.dataset.fertig) return; box.dataset.fertig = '1';
+    T.geuebt++; if (ok) { T.richtig++; App.ton('gut'); }
+    App.lernzeit(Math.min(90, Math.round((Date.now() - start) / 1000)));
+    box.append(ok ? h('div', { class: 'meldung gut' }, 'Sehr gut.') : h('div', { class: 'meldung fast' }, h('span', null, 'Fast. So passt es: '), h('b', { lang: 'en' }, richtigText)),
+      h('div', { class: 'reihe', style: 'margin-top:12px' }, App.knopf('Weiter', () => { T.pos++; zeichnen(el); }, 'haupt')));
+  };
+  body.append(h('div', { class: 'fortschritt' }, `Aufgabe ${T.pos + 1} von ${T.gr.length} · ${u.thema}`), App.grammatikAufgabe(u, T.pos, bew));
+}
+
+function situationStation(body, el) {
+  if (!T.sit.length) { platzhalter(body, el, 'Situation', 'Für heute gibt es keine Situation.'); return; }
+  if (T.pos >= T.sit.length) { naechsteStation(el); return; }
+  body.append(h('div', { class: 'fortschritt' }, `Situation ${T.pos + 1} von ${T.sit.length}`));
+  App.situationAufgabe(body, T.sit[T.pos], () => { T.pos++; T.geuebt++; zeichnen(el); });
 }
 
 const beispiel = k => k.b ? h('div', { class: 'beispiel' }, h('span', { lang: 'en' }, k.b), k.bd ? h('span', { class: 'leise' }, k.bd) : null) : null;
 
 function karte(body, el, s, k, liste) {
   const start = Date.now(), c = App.kk.zustand(k.id);
-  const richtung = c && c.f >= 2 && Math.random() < 0.6 ? 'de-en' : 'en-de';
+  // Aufgabenform je nach Sicherheit: neu → ansehen, unsicher → auswählen, sicherer → tippen oder sprechen
+  let format = !c ? 'flip' : c.f <= 1 ? 'wahl-ed' : c.f <= 3 ? (Math.random() < 0.5 ? 'wahl-de' : 'tippen') : (App.kannErkennen() && Math.random() < 0.4 ? 'sprechen' : 'tippen');
+  if (format.startsWith('wahl') && T.alle.length < 6) format = 'flip';
+  const richtung = format === 'sprechen' ? 'de-en' : 'en-de';
+  const falsche = feld => App.mischen(T.alle.filter(x => x.id !== k.id && x[feld] && App.vokNorm(x[feld]) !== App.vokNorm(k[feld]))).slice(0, 3).map(x => x[feld]);
   const box = h('div', { class: 'karte' });
   const unten = h('div', { class: 'stapel' });
   const anhoeren = () => h('div', { class: 'reihe mitte' },
@@ -136,7 +173,38 @@ function karte(body, el, s, k, liste) {
     App.knopf('Noch üben', () => antwort(false), 'zweit'),
     App.knopf('Wusste ich', () => antwort(true), 'haupt')));
 
-  if (richtung === 'en-de') {
+  if (format === 'wahl-ed' || format === 'wahl-de') {
+    const frageFeld = format === 'wahl-ed' ? 'en' : 'de', antwFeld = format === 'wahl-ed' ? 'de' : 'en';
+    const opts = App.mischen([{ t: k[antwFeld], ok: true }, ...falsche(antwFeld).map(t => ({ t, ok: false }))]);
+    box.append(h('div', { class: 'wort', lang: frageFeld === 'en' ? 'en' : null }, k[frageFeld]), frageFeld === 'en' ? anhoeren() : null,
+      h('div', { class: 'hinweis' }, frageFeld === 'en' ? 'Was heißt das auf Deutsch?' : 'Wie sagt man das auf Englisch?'));
+    const liste2 = h('div', { class: 'stapel' }, opts.map(o => {
+      const b = h('button', { class: 'knopf zweit antwort', type: 'button', lang: antwFeld === 'en' ? 'en' : null }, o.t);
+      b.onclick = () => {
+        liste2.querySelectorAll('button').forEach(y => y.disabled = true);
+        b.classList.add(o.ok ? 'richtig' : 'fast');
+        liste2.after(o.ok ? h('div', { class: 'meldung gut' }, 'Sehr gut!') : h('div', { class: 'meldung fast' }, h('span', null, 'Fast. Richtig ist: '), h('b', { lang: antwFeld === 'en' ? 'en' : null }, k[antwFeld])), beispiel(k) || '',
+          h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, App.knopf('Weiter', () => antwort(o.ok), 'haupt')));
+      };
+      return b;
+    }));
+    unten.append(liste2);
+  } else if (format === 'tippen') {
+    box.append(h('div', { class: 'wort' }, k.de), h('div', { class: 'hinweis' }, 'Schreibe es auf Englisch.'));
+    const feld = h('input', { type: 'text', lang: 'en', autocapitalize: 'none', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Englisch' });
+    const fertig = (ok, meldung) => {
+      feld.disabled = true;
+      unten.replaceChildren(meldung, h('div', { class: 'loesung', lang: 'en' }, k.en), beispiel(k) || '', anhoeren(),
+        h('div', { class: 'reihe mitte' }, App.knopf('Weiter', () => antwort(ok), 'haupt')));
+    };
+    const pruefen = App.knopf('Prüfen', () => {
+      if (!feld.value.trim()) return;
+      const ok = App.vokOk(k.en, feld.value);
+      fertig(ok, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut!') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
+    }, 'haupt');
+    feld.onkeydown = ev => { if (ev.key === 'Enter') pruefen.click(); };
+    unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')));
+  } else if (richtung === 'en-de') {
     box.append(h('div', { class: 'wort', lang: 'en' }, k.en), anhoeren(), h('div', { class: 'hinweis' }, 'Was heißt das auf Deutsch?'));
     unten.append(h('div', { class: 'reihe mitte' }, App.knopf('Lösung zeigen', () => {
       box.append(h('div', { class: 'loesung' }, k.de), beispiel(k)); bewerten();

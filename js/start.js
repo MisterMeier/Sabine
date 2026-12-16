@@ -5,7 +5,7 @@ const h = App.h;
 
 const ROUTEN = {
   start: { titel: () => gruss(), zeige: el => startseite(el) },
-  reise: { titel: 'Meine Reise', zeige: el => App.zeigeReise(el) },
+  reise: { titel: 'Sabines Reise', zeige: el => App.zeigeReise(el) },
   'reise/pass': { titel: 'Mein Reisepass', zurueck: 'reise', zeige: el => App.zeigePass(el) },
   training: { titel: 'Training', zeige: el => App.zeigeTraining(el, false) },
   'training/kurz': { titel: 'Training', nav: 'training', zeige: el => App.zeigeTraining(el, true) },
@@ -69,7 +69,7 @@ async function startseite(el) {
         h('span', { class: 'status' }, 'Den ganzen Artikel lesen')) : null,
       h('a', { class: 'kachel klick reise-kachel', href: '#reise' },
         h('span', { class: 'reise-bild', style: 'background-image:url(bilder/start.webp)', 'aria-hidden': 'true' }),
-        h('h3', null, 'Meine Reise'),
+        h('h3', null, 'Sabines Reise'),
         h('p', { style: 'margin:0' }, 'Café, Flughafen, Hotel – und was du tust, wenn etwas schiefgeht.'),
         h('p', { class: 'status', style: 'margin:8px 0 0' }, 'Situation aussuchen')),
       await App.karteKachel())

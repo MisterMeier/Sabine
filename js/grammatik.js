@@ -8,45 +8,7 @@ const md = t => String(t).split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map
   s.startsWith('**') ? h('b', null, s.slice(2, -2)) : s.startsWith('*') ? h('i', { lang: 'en' }, s.slice(1, -1)) : s);
 const norm = t => String(t).toLowerCase().replace(/[’`´]/g, "'").replace(/[.!?,]/g, '').replace(/\s+/g, ' ').trim();
 
-App.zeigeGrammatik = async el => {
-  const { themen } = await App.daten('grammatik');
-  const gruppen = [['A2', 'Grundlagen (A2)'], ['B1', 'Sicherer werden (B1)'], ['B2', 'Mehr können (B2)']];
-  el.replaceChildren(
-    App.tipp('Hier steht kurz und klar, wie Englisch funktioniert. Danach übst du mit ein paar Aufgaben.'),
-    gruppen.map(([n, name]) => h('section', { class: 'reise-reihe' },
-      h('h2', null, name),
-      h('div', { class: 'gitter' }, themen.filter(t => t.niveau === n).map(t => {
-        const p = App.S.grammatik[t.id];
-        return h('a', { class: 'kachel klick', href: '#grammatik/' + t.id },
-          h('span', { class: 'niveau' }, t.niveau),
-          h('h3', null, t.titel),
-          h('p', { class: 'leise klein' }, t.frage),
-          h('span', { class: 'status' }, p != null ? `Geübt · ${p} von ${t.uebungen.length} richtig` : 'Ansehen und üben'));
-      })))));
-};
-
-App.zeigeGrammatikThema = async (el, id) => {
-  const { themen } = await App.daten('grammatik');
-  const t = themen.find(x => x.id === id);
-  if (!t) { location.hash = 'grammatik'; return; }
-  let richtig = 0, fertig = 0;
-  const ergebnis = h('div', { class: 'stapel' });
-  const abschluss = () => {
-    if ((App.S.grammatik[t.id] ?? -1) < richtig) { App.S.grammatik[t.id] = richtig; App.speichern(); }
-    ergebnis.replaceChildren(
-      h('div', { class: 'meldung ' + (richtig >= 4 ? 'gut' : 'info') }, richtig === t.uebungen.length ? 'Alles richtig. Wunderbar!' : `${richtig} von ${t.uebungen.length} richtig. Lies die Regel gern noch einmal und versuch es wieder.`),
-      h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: '#grammatik' }, 'Weiter zum nächsten Thema'), App.knopf('Noch einmal üben', () => App.zeigeGrammatikThema(el, id))));
-    ergebnis.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  };
-  const bewertet = (box, ok, richtigText) => {
-    if (box.dataset.fertig) return; box.dataset.fertig = '1'; fertig++;
-    if (ok) { richtig++; App.ton('gut'); }
-    box.append(ok ? h('div', { class: 'meldung gut' }, 'Sehr gut.')
-      : h('div', { class: 'meldung fast' }, h('span', null, 'Fast. So passt es: '), h('b', { lang: 'en' }, richtigText)));
-    if (fertig === t.uebungen.length) abschluss();
-  };
-
-  const aufgabe = (u, nr) => {
+function baueAufgabe(u, nr, bewertet) {
     const box = h('div', { class: 'kachel frage' });
     if (u.typ === 'wahl') {
       const opts = App.mischen(u.optionen.map((o, i) => ({ o, ok: i === u.r })));
@@ -95,7 +57,48 @@ App.zeigeGrammatikThema = async (el, id) => {
       neu();
     }
     return box;
+}
+App.grammatikAufgabe = baueAufgabe;
+
+App.zeigeGrammatik = async el => {
+  const { themen } = await App.daten('grammatik');
+  const gruppen = [['A2', 'Grundlagen (A2)'], ['B1', 'Sicherer werden (B1)'], ['B2', 'Mehr können (B2)']];
+  el.replaceChildren(
+    App.tipp('Hier steht kurz und klar, wie Englisch funktioniert. Danach übst du mit ein paar Aufgaben.'),
+    gruppen.map(([n, name]) => h('section', { class: 'reise-reihe' },
+      h('h2', null, name),
+      h('div', { class: 'gitter' }, themen.filter(t => t.niveau === n).map(t => {
+        const p = App.S.grammatik[t.id];
+        return h('a', { class: 'kachel klick', href: '#grammatik/' + t.id },
+          h('span', { class: 'niveau' }, t.niveau),
+          h('h3', null, t.titel),
+          h('p', { class: 'leise klein' }, t.frage),
+          h('span', { class: 'status' }, p != null ? `Geübt · ${p} von ${t.uebungen.length} richtig` : 'Ansehen und üben'));
+      })))));
+};
+
+App.zeigeGrammatikThema = async (el, id) => {
+  const { themen } = await App.daten('grammatik');
+  const t = themen.find(x => x.id === id);
+  if (!t) { location.hash = 'grammatik'; return; }
+  let richtig = 0, fertig = 0;
+  const ergebnis = h('div', { class: 'stapel' });
+  const abschluss = () => {
+    if ((App.S.grammatik[t.id] ?? -1) < richtig) { App.S.grammatik[t.id] = richtig; App.speichern(); }
+    ergebnis.replaceChildren(
+      h('div', { class: 'meldung ' + (richtig >= 4 ? 'gut' : 'info') }, richtig === t.uebungen.length ? 'Alles richtig. Wunderbar!' : `${richtig} von ${t.uebungen.length} richtig. Lies die Regel gern noch einmal und versuch es wieder.`),
+      h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: '#grammatik' }, 'Weiter zum nächsten Thema'), App.knopf('Noch einmal üben', () => App.zeigeGrammatikThema(el, id))));
+    ergebnis.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
+  const bewertet = (box, ok, richtigText) => {
+    if (box.dataset.fertig) return; box.dataset.fertig = '1'; fertig++;
+    if (ok) { richtig++; App.ton('gut'); }
+    box.append(ok ? h('div', { class: 'meldung gut' }, 'Sehr gut.')
+      : h('div', { class: 'meldung fast' }, h('span', null, 'Fast. So passt es: '), h('b', { lang: 'en' }, richtigText)));
+    if (fertig === t.uebungen.length) abschluss();
+  };
+
+  const aufgabe = (u, nr) => baueAufgabe(u, nr, bewertet);
 
   el.replaceChildren(
     h('div', { class: 'kachel artikel' },
