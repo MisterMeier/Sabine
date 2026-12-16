@@ -56,6 +56,15 @@ function baueAufgabe(u, nr, bewertet) {
       box.append(h('h3', null, `${nr + 1}. Ordne den Satz`), zeile, vorrat, h('div', { class: 'reihe', style: 'margin-top:12px' }, zurueck));
       neu();
     }
+    if (u.hilfe) {
+      const hb = h('div', { class: 'hilfebox', hidden: true },
+        h('p', null, h('b', null, 'So geht es:')),
+        (u.hilfe.regel || []).map(r => h('p', null, md(r))),
+        u.hilfe.bsp ? h('p', null, h('i', { lang: 'en' }, u.hilfe.bsp.en), ' – ', u.hilfe.bsp.de) : null,
+        u.hilfe.merke ? h('p', { class: 'merke' }, h('b', null, 'Merke: '), u.hilfe.merke) : null);
+      const knopf = App.knopf('Ich bin nicht sicher – Hilfe', () => { hb.hidden = !hb.hidden; knopf.textContent = hb.hidden ? 'Ich bin nicht sicher – Hilfe' : 'Hilfe schließen'; }, 'leise');
+      box.append(h('div', { class: 'reihe', style: 'margin-top:8px' }, knopf), hb);
+    }
     return box;
 }
 App.grammatikAufgabe = baueAufgabe;

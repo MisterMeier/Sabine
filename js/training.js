@@ -23,17 +23,27 @@ async function planen(kurz) {
   const alle = await App.alleKarten();
   const faellig = alle.filter(k => App.kk.faellig(App.kk.zustand(k.id)));
   const neu = alle.filter(k => !App.kk.zustand(k.id));
-  const maxGesamt = kurz ? 6 : 12, maxNeu = kurz ? 2 : 4;
+  const maxGesamt = kurz ? 8 : 22, maxNeu = kurz ? 2 : 6;
   const wdh = App.mischen(faellig).slice(0, maxGesamt);
   wdh.push(...neu.slice(0, Math.max(0, Math.min(maxNeu, maxGesamt - wdh.length))));
+  // Zu wenig fällig? Dann Wörter auffrischen, die sie schon kennt
+  if (wdh.length < maxGesamt) {
+    const ids = new Set(wdh.map(k => k.id));
+    wdh.push(...App.mischen(alle.filter(k => !ids.has(k.id) && App.kk.zustand(k.id))).slice(0, maxGesamt - wdh.length));
+  }
+  // Noch immer zu wenig (ganz am Anfang)? Dann ein paar weitere neue Wörter
+  if (wdh.length < Math.min(maxGesamt, 10)) {
+    const ids = new Set(wdh.map(k => k.id));
+    wdh.push(...neu.filter(k => !ids.has(k.id)).slice(0, Math.min(maxGesamt, 10) - wdh.length));
+  }
 
   // Grammatik: aus Themen, die sie schon angesehen hat, sonst aus den ersten A2-Themen
   let gr = [];
   try {
     const { themen } = await App.daten('grammatik');
     let quelle = themen.filter(t => App.S.grammatik[t.id] != null);
-    if (quelle.length < 3) quelle = quelle.concat(themen.filter(t => t.niveau === 'A2' && !quelle.includes(t)).slice(0, 3 - quelle.length));
-    gr = App.mischen(quelle.flatMap(t => t.uebungen.map(u => ({ ...u, thema: t.titel })))).slice(0, kurz ? 2 : 4);
+    if (quelle.length < 5) quelle = quelle.concat(themen.filter(t => t.niveau === 'A2' && !quelle.includes(t)).slice(0, 5 - quelle.length));
+    gr = App.mischen(quelle.flatMap(t => t.uebungen.map(u => ({ ...u, thema: t.titel, hilfe: { merke: t.merke, regel: (t.regel || []).slice(0, 3), bsp: (t.beispiele || [])[0] } })))).slice(0, kurz ? 3 : 10);
   } catch (e) {}
 
   // Situationen: erst neue, dann alte
@@ -42,7 +52,7 @@ async function planen(kurz) {
     const { situationen } = await App.daten('situationen');
     const neue = App.mischen(situationen.filter(x => !App.S.situationen[x.id]));
     const alte = App.mischen(situationen.filter(x => App.S.situationen[x.id]));
-    sit = neue.concat(alte).slice(0, kurz ? 1 : 2);
+    sit = neue.concat(alte).slice(0, kurz ? 1 : 3);
   } catch (e) {}
 
   return { kurz, alle, karten: { woerter: wdh }, gr, sit, fertig: {}, station: 'woerter', pos: 0, wiederholt: {}, geuebt: 0, richtig: 0 };
@@ -142,10 +152,25 @@ function situationStation(body, el) {
 
 const beispiel = k => k.b ? h('div', { class: 'beispiel' }, h('span', { lang: 'en' }, k.b), k.bd ? h('span', { class: 'leise' }, k.bd) : null) : null;
 
+// Hilfe für unsichere Momente: Anfangsbuchstabe, Satz mit Lücke, Anhören
+function hilfeBox(k, art) {
+  const box = h('div', { class: 'hilfebox', hidden: true });
+  const en = k.en.replace(/[.!?]$/, '');
+  if (art === 'tippen' || art === 'hoeren') box.append(h('p', null, `Es beginnt mit „${k.en[0]}“ und hat ${en.replace(/\s/g, '').length} Buchstaben${en.includes(' ') ? ` (${en.split(' ').length} Wörter)` : ''}.`));
+  if (k.b) {
+    const luecke = k.b.replace(new RegExp(en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), '___');
+    box.append(h('p', null, h('b', null, 'Ein Beispiel: '), h('span', { lang: 'en' }, luecke !== k.b ? luecke : k.b), k.bd ? h('span', { class: 'leise' }, ' ' + k.bd) : null));
+  }
+  if (art === 'wahl') box.append(h('p', null, 'Tipp: Sprich das Wort laut aus. Manchmal klingt die richtige Antwort vertraut.'));
+  const knopf = App.knopf('Ich bin nicht sicher – Hilfe', () => { box.hidden = !box.hidden; knopf.textContent = box.hidden ? 'Ich bin nicht sicher – Hilfe' : 'Hilfe schließen'; }, 'leise');
+  return h('div', null, h('div', { class: 'reihe mitte' }, knopf), box);
+}
+
 function karte(body, el, s, k, liste) {
   const start = Date.now(), c = App.kk.zustand(k.id);
   // Aufgabenform je nach Sicherheit: neu → ansehen, unsicher → auswählen, sicherer → tippen oder sprechen
   let format = !c ? 'flip' : c.f <= 1 ? 'wahl-ed' : c.f <= 3 ? (Math.random() < 0.5 ? 'wahl-de' : 'tippen') : (App.kannErkennen() && Math.random() < 0.4 ? 'sprechen' : 'tippen');
+  if (c && c.f >= 2 && format === 'tippen' && Math.random() < 0.35) format = 'hoeren';
   if (format.startsWith('wahl') && T.alle.length < 6) format = 'flip';
   const richtung = format === 'sprechen' ? 'de-en' : 'en-de';
   const falsche = feld => App.mischen(T.alle.filter(x => x.id !== k.id && x[feld] && App.vokNorm(x[feld]) !== App.vokNorm(k[feld]))).slice(0, 3).map(x => x[feld]);
@@ -188,7 +213,22 @@ function karte(body, el, s, k, liste) {
       };
       return b;
     }));
-    unten.append(liste2);
+    unten.append(liste2, hilfeBox(k, 'wahl'));
+  } else if (format === 'hoeren') {
+    box.append(h('div', { class: 'wort' }, '🔊'), h('div', { class: 'hinweis' }, 'Hör gut zu und schreibe, was du hörst.'), anhoeren());
+    const feld = h('input', { type: 'text', lang: 'en', autocapitalize: 'none', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Was du hörst' });
+    const fertig = (ok, meldung) => {
+      feld.disabled = true;
+      unten.replaceChildren(meldung, h('div', { class: 'loesung', lang: 'en' }, k.en), h('p', { class: 'leise' }, k.de), beispiel(k) || '',
+        h('div', { class: 'reihe mitte' }, App.knopf('Weiter', () => antwort(ok), 'haupt')));
+    };
+    const pruefen = App.knopf('Prüfen', () => {
+      if (!feld.value.trim()) return;
+      const ok = App.vokOk(k.en, feld.value);
+      fertig(ok, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut gehört!') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
+    }, 'haupt');
+    feld.onkeydown = ev => { if (ev.key === 'Enter') pruefen.click(); };
+    unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')), hilfeBox(k, 'hoeren'));
   } else if (format === 'tippen') {
     box.append(h('div', { class: 'wort' }, k.de), h('div', { class: 'hinweis' }, 'Schreibe es auf Englisch.'));
     const feld = h('input', { type: 'text', lang: 'en', autocapitalize: 'none', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Englisch' });
@@ -203,12 +243,12 @@ function karte(body, el, s, k, liste) {
       fertig(ok, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut!') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
     }, 'haupt');
     feld.onkeydown = ev => { if (ev.key === 'Enter') pruefen.click(); };
-    unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')));
+    unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')), hilfeBox(k, 'tippen'));
   } else if (richtung === 'en-de') {
     box.append(h('div', { class: 'wort', lang: 'en' }, k.en), anhoeren(), h('div', { class: 'hinweis' }, 'Was heißt das auf Deutsch?'));
     unten.append(h('div', { class: 'reihe mitte' }, App.knopf('Lösung zeigen', () => {
       box.append(h('div', { class: 'loesung' }, k.de), beispiel(k)); bewerten();
-    }, 'haupt')));
+    }, 'haupt')), hilfeBox(k, 'flip'));
   } else {
     box.append(h('div', { class: 'wort' }, k.de), h('div', { class: 'hinweis' }, 'Sag es auf Englisch.'));
     const zeigen = (meldung) => {

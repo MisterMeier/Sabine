@@ -491,3 +491,7 @@ p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
 .bildkachel .bk-text { padding: 16px 22px 20px; }
 .kopfbild { display: block; height: 130px; background-size: cover; background-position: center; }
 .ton0 { background-color: #cfe9e7; } .ton1 { background-color: #fbe3d5; } .ton2 { background-color: #dbe6f3; } .ton3 { background-color: #e9e3f3; } .ton4 { background-color: #e3efd5; }
+
+.hilfebox { background: var(--warm-hell); border-radius: var(--r-gross, 20px); padding: 4px 20px; margin: 10px 0; text-align: left; }
+.hilfebox[hidden] { display: none; }
+.hilfebox .merke { color: var(--warm); }
