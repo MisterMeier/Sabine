@@ -26,7 +26,6 @@ App.zeigeReise = async el => {
 
   el.replaceChildren(
     h('p', { class: 'einleitung' }, 'Such dir eine Situation aus. Tippe auf ein Bild, dann siehst du, was du dort übst.'),
-    h('div', { class: 'reihe', style: 'margin-bottom:8px' }, h('a', { class: 'knopf zweit', href: '#reise/pass' }, 'Mein Reisepass')),
     reihen.map((r, ri) => {
       const band = h('div', { class: 'band' });
       const detail = h('div', { class: 'detail', hidden: true });
@@ -61,21 +60,6 @@ App.zeigeReise = async el => {
             App.knopf('Weiter', () => schieben(1), 'leise')) : null),
         band, detail);
     })
-  );
-};
-
-App.zeigePass = async el => {
-  const { ziele } = await App.daten('ziele');
-  const stempel = App.S.stempel;
-  el.replaceChildren(
-    h('p', null, `Hier sammelst du deine Stempel, ${App.S.name}. Eine Seite für jedes Reiseziel.`),
-    h('div', { class: 'gitter' }, ziele.map(z => h('div', { class: 'kachel' },
-      h('span', { class: 'nr' }, z.nr), h('b', null, z.titel),
-      h('div', { class: 'stempel-reihe' }, [1, 2, 3, 4].map(i => {
-        const id = z.id + '-l' + i, da = stempel[id];
-        return h('div', { class: 'stempel' + (da ? ' da' : ''), title: da ? 'Gestempelt am ' + App.datumDE(da) : 'Noch offen' }, da ? '✓' : i);
-      }))
-    )))
   );
 };
 }

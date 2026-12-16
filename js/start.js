@@ -6,10 +6,12 @@ const h = App.h;
 const ROUTEN = {
   start: { titel: () => gruss(), zeige: el => startseite(el) },
   reise: { titel: 'Sabines Reise', zeige: el => App.zeigeReise(el) },
-  'reise/pass': { titel: 'Mein Reisepass', zurueck: 'reise', zeige: el => App.zeigePass(el) },
   training: { titel: 'Training', zeige: el => App.zeigeTraining(el, false) },
   'training/kurz': { titel: 'Training', nav: 'training', zeige: el => App.zeigeTraining(el, true) },
-  karte: { titel: 'Meine Weltkarte', zeige: el => App.zeigeKarte(el) },
+  karte: { titel: 'Weltkarte', zeige: el => App.zeigeKarte(el) },
+  'karte/reisen': { titel: 'Meine Reisen', nav: 'karte', zeige: el => App.zeigeReisen(el) },
+  'karte/pass': { titel: 'Mein Reisepass', nav: 'karte', zeige: el => App.zeigePass(el) },
+  'karte/reise-neu': { titel: 'Reise eintragen', zurueck: 'karte/reisen', nav: 'karte', zeige: el => App.zeigeReiseNeu(el) },
   'karte/neu': { titel: 'Eintragen', zurueck: 'karte', zeige: el => App.zeigeKarteNeu(el) },
   grammatik: { titel: 'So funktioniert’s', zeige: el => App.zeigeGrammatik(el) },
   lesen: { titel: 'The Travel Times', zeige: el => App.zeigeLesen(el) },
@@ -63,6 +65,7 @@ async function startseite(el) {
           h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
             w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))),
       h('div', null,
+      await App.reiseKachel(),
       fakt ? h('a', { class: 'kachel klick fakt', href: '#lesen/' + fakt.id },
         h('span', { class: 'fakt-kopf' }, 'Fun fact of the day'),
         h('p', { class: 'fakt-text', lang: 'en' }, fakt.fakt),
@@ -86,7 +89,7 @@ async function zeigen() {
   App.leise();
     document.getElementById('dialog').hidden = true;
   const pfad = (location.hash || '#start').slice(1);
-  const r = ROUTEN[pfad] || (pfad.startsWith('grammatik/') ? { titel: 'So funktioniert’s', zurueck: 'grammatik', zeige: el => App.zeigeGrammatikThema(el, pfad.slice(10)) } : pfad.startsWith('woerter/') ? { titel: 'Vokabelheft', zurueck: 'woerter', zeige: el => App.zeigeThema(el, pfad.slice(8)) } : pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
+  const r = ROUTEN[pfad] || (pfad.startsWith('karte/land/') ? { titel: 'Länder-Info', zurueck: 'karte/pass', nav: 'karte', zeige: el => App.zeigeLand(el, pfad.slice(10)) } : pfad.startsWith('grammatik/') ? { titel: 'So funktioniert’s', zurueck: 'grammatik', zeige: el => App.zeigeGrammatikThema(el, pfad.slice(10)) } : pfad.startsWith('woerter/') ? { titel: 'Vokabelheft', zurueck: 'woerter', zeige: el => App.zeigeThema(el, pfad.slice(8)) } : pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
   titel.textContent = typeof r.titel === 'function' ? r.titel() : r.titel;
   document.title = titel.textContent + ' · Englisch auf Reisen';
   zurueckZiel = r.zurueck || null;

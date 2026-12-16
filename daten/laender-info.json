@@ -1,0 +1,516 @@
+{
+"laender": [
+{
+"id": "AE",
+"hauptstadt": "Abu Dhabi",
+"sprache": "Arabisch",
+"waehrung": "Dirham",
+"steckdose": "Typ G. Du brauchst einen Adapter.",
+"trinkgeld": "Etwa zehn Prozent, wenn nicht enthalten.",
+"reisezeit": "November bis März. Im Sommer ist es extrem heiß.",
+"englisch": "Überall sehr gut.",
+"tipp": "Kleide dich in der Stadt respektvoll, Schultern und Knie bedeckt. Alkohol gibt es nur an lizenzierten Orten.",
+"saetze": [
+"Could you call me a taxi, please?",
+"What time does the tour start?",
+"Is this place family-friendly?"
+]
+},
+{
+"id": "AT",
+"hauptstadt": "Wien",
+"sprache": "Deutsch",
+"waehrung": "Euro",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Etwa fünf bis zehn Prozent, man sagt den Betrag beim Bezahlen.",
+"reisezeit": "Das ganze Jahr, Winter für Weihnachtsmärkte.",
+"englisch": "Gut, aber du kannst dich auch auf Deutsch durchfragen.",
+"tipp": "Im Kaffeehaus bleibst du so lange, wie du magst. Man wird nicht gedrängt.",
+"saetze": [
+"A coffee and a piece of cake, please.",
+"Could I see the menu?",
+"Is this table free?"
+]
+},
+{
+"id": "CH",
+"hauptstadt": "Bern",
+"sprache": "Deutsch, Französisch, Italienisch und Rätoromanisch",
+"waehrung": "Schweizer Franken",
+"steckdose": "Typ J, Typ C passt meist auch",
+"trinkgeld": "Der Service ist im Preis enthalten. Aufrunden ist freundlich.",
+"reisezeit": "Juni bis September, im Winter Ski.",
+"englisch": "Gut in Städten und Touristenorten.",
+"tipp": "Pünktlichkeit zählt. Öffentlicher Verkehr fährt auf die Minute.",
+"saetze": [
+"Does this train go to Lucerne?",
+"Could I pay by card?",
+"What time is the last train?"
+]
+},
+{
+"id": "CV",
+"hauptstadt": "Praia",
+"sprache": "Portugiesisch und Kriolu",
+"waehrung": "Kap-Verde-Escudo",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Etwa zehn Prozent.",
+"reisezeit": "Das ganze Jahr, am trockensten von November bis Juni.",
+"englisch": "In Hotels und Resorts gut.",
+"tipp": "Das Tempo ist entspannt. „Sem pressa“ heißt: keine Eile.",
+"saetze": [
+"Could I have some water, please?",
+"What time is the boat?",
+"Is the beach far from here?"
+]
+},
+{
+"id": "CY",
+"hauptstadt": "Nikosia",
+"sprache": "Griechisch und Türkisch",
+"waehrung": "Euro (Republik Zypern)",
+"steckdose": "Typ G. Du brauchst einen Adapter.",
+"trinkgeld": "Etwa zehn Prozent, wenn nicht enthalten.",
+"reisezeit": "April bis Juni und September bis November.",
+"englisch": "Sehr gut, viele sprechen Englisch.",
+"tipp": "Es gilt Linksverkehr. Im Sommer ist die Mittagssonne stark.",
+"saetze": [
+"Could I have some water, please?",
+"Where can I buy a ticket?",
+"Is the beach far from here?"
+]
+},
+{
+"id": "CZ",
+"hauptstadt": "Prag",
+"sprache": "Tschechisch",
+"waehrung": "Tschechische Krone",
+"steckdose": "Typ C oder E",
+"trinkgeld": "Etwa zehn Prozent, man sagt den Betrag beim Bezahlen.",
+"reisezeit": "April bis Oktober.",
+"englisch": "In Prag gut, sonst weniger.",
+"tipp": "Wechsle Geld nicht an der Straße. Nimm Geldautomaten oder Banken.",
+"saetze": [
+"Could we have the bill, please?",
+"How do I get to the castle?",
+"Do you accept cards?"
+]
+},
+{
+"id": "DK",
+"hauptstadt": "Kopenhagen",
+"sprache": "Dänisch",
+"waehrung": "Dänische Krone",
+"steckdose": "Typ C, E, F oder K",
+"trinkgeld": "Der Service ist enthalten. Aufrunden ist freundlich.",
+"reisezeit": "Mai bis September.",
+"englisch": "Sehr gut.",
+"tipp": "Radfahrer haben eigene Wege. Bleib als Fußgängerin davon weg.",
+"saetze": [
+"Excuse me, is this the bike lane?",
+"Could I have a coffee, please?",
+"Where is the harbour?"
+]
+},
+{
+"id": "DO",
+"hauptstadt": "Santo Domingo",
+"sprache": "Spanisch",
+"waehrung": "Dominikanischer Peso",
+"steckdose": "Typ A/B",
+"trinkgeld": "Etwa zehn Prozent, wenn nicht enthalten.",
+"reisezeit": "Dezember bis April. Hurrikan-Saison ist von Juni bis November.",
+"englisch": "In Resorts gut, sonst hilft Spanisch.",
+"tipp": "In Resorts ist vieles inklusive. Nimm kleine Scheine für Trinkgeld mit.",
+"saetze": [
+"Could we have a table for two, please?",
+"Is breakfast included?",
+"What time is the shuttle to the beach?"
+]
+},
+{
+"id": "EG",
+"hauptstadt": "Kairo",
+"sprache": "Arabisch",
+"waehrung": "Ägyptisches Pfund",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Kleine Trinkgelder („Bakschisch“) sind üblich, etwa für Gepäck oder Service.",
+"reisezeit": "Oktober bis April. Im Sommer ist es sehr heiß.",
+"englisch": "In Hotels und an Sehenswürdigkeiten kommst du mit Englisch gut zurecht.",
+"tipp": "In Moscheen sind Schultern und Knie bedeckt. Auf Märkten ist Handeln üblich und gehört zum Spiel.",
+"saetze": [
+"How much is this, please?",
+"Could you give me a better price?",
+"No, thank you. I am just looking."
+]
+},
+{
+"id": "ES",
+"hauptstadt": "Madrid",
+"sprache": "Spanisch",
+"waehrung": "Euro",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Kleine Beträge, aufrunden oder etwa fünf Prozent.",
+"reisezeit": "Frühling und Herbst. Im Sommer ist es im Süden sehr heiß.",
+"englisch": "In Touristenorten gut, sonst oft nur Spanisch.",
+"tipp": "Man isst spät: Abendessen gibt es oft erst ab 21 Uhr. Am Mittag ist manches geschlossen.",
+"saetze": [
+"Do you speak English?",
+"A table for two, please.",
+"Could you speak more slowly?"
+]
+},
+{
+"id": "FR",
+"hauptstadt": "Paris",
+"sprache": "Französisch",
+"waehrung": "Euro",
+"steckdose": "Typ C oder E",
+"trinkgeld": "Der Service ist im Preis enthalten („service compris“). Ein paar Münzen extra sind freundlich.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "Du wirst freundlicher behandelt, wenn du mit „Bonjour“ beginnst, auch wenn du dann Englisch sprichst.",
+"tipp": "Beim Betreten eines Ladens sagt man „Bonjour“, beim Gehen „Merci, au revoir“.",
+"saetze": [
+"Do you speak English?",
+"Could I have the bill, please?",
+"Excuse me, where is the metro?"
+]
+},
+{
+"id": "GB",
+"hauptstadt": "London",
+"sprache": "Englisch",
+"waehrung": "Pfund Sterling",
+"steckdose": "Typ G. Du brauchst einen Adapter.",
+"trinkgeld": "Im Restaurant etwa 10 bis 12,5 Prozent, wenn der Service nicht schon auf der Rechnung steht. Im Pub nicht üblich.",
+"reisezeit": "Mai bis September. Regenjacke immer dabei.",
+"englisch": "Hier sprichst du das Englisch, das du lernst. Man sagt oft „please“, „sorry“ und „cheers“.",
+"tipp": "Anstellen („queue“) ist heilig. Im Pub bestellt und bezahlt man an der Theke.",
+"saetze": [
+"Could I have a pot of tea, please?",
+"Sorry, could you say that again?",
+"Cheers, thank you very much!"
+]
+},
+{
+"id": "GR",
+"hauptstadt": "Athen",
+"sprache": "Griechisch",
+"waehrung": "Euro",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa fünf bis zehn Prozent.",
+"reisezeit": "Mai bis Juni und September bis Oktober.",
+"englisch": "Sehr gut, vor allem auf den Inseln und in Athen.",
+"tipp": "In vielen Häusern gehört das Toilettenpapier in den Eimer, nicht in die Toilette. Frag im Zweifel nach.",
+"saetze": [
+"Could we have the bill, please?",
+"What do you recommend?",
+"Is this the way to the beach?"
+]
+},
+{
+"id": "HR",
+"hauptstadt": "Zagreb",
+"sprache": "Kroatisch",
+"waehrung": "Euro (seit 2023)",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa zehn Prozent.",
+"reisezeit": "Mai bis Juni und September.",
+"englisch": "An der Küste sehr gut.",
+"tipp": "Viele Hafenstädte haben steile Altstädte mit glatten Steinen. Feste Schuhe sind wichtig.",
+"saetze": [
+"Is this seat free?",
+"Could we sit outside, please?",
+"What time does the ferry leave?"
+]
+},
+{
+"id": "HU",
+"hauptstadt": "Budapest",
+"sprache": "Ungarisch",
+"waehrung": "Forint",
+"steckdose": "Typ C oder F",
+"trinkgeld": "Etwa zehn bis fünfzehn Prozent, oft schon als Service auf der Rechnung.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "In Budapest gut.",
+"tipp": "Prüfe die Rechnung: Manchmal ist der Service schon enthalten. Dann gibst du nichts extra.",
+"saetze": [
+"Is the service charge included?",
+"Could I have the bill, please?",
+"Where is the thermal bath?"
+]
+},
+{
+"id": "IE",
+"hauptstadt": "Dublin",
+"sprache": "Englisch und Irisch",
+"waehrung": "Euro",
+"steckdose": "Typ G. Du brauchst einen Adapter.",
+"trinkgeld": "Im Restaurant etwa 10 Prozent. Im Pub nicht nötig.",
+"reisezeit": "Mai bis September.",
+"englisch": "Alles auf Englisch, mit freundlichem Akzent. Fragen kostet nichts.",
+"tipp": "Gespräche im Pub gehören zum Alltag. Man kommt schnell mit Fremden ins Plaudern.",
+"saetze": [
+"Lovely weather today!",
+"Could I have a pint of lager, please?",
+"What would you recommend to see?"
+]
+},
+{
+"id": "IS",
+"hauptstadt": "Reykjavik",
+"sprache": "Isländisch",
+"waehrung": "Isländische Krone",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Trinkgeld ist nicht üblich.",
+"reisezeit": "Juni bis August für lange Tage, September bis März für Nordlichter.",
+"englisch": "Sehr gut, fast alle sprechen Englisch.",
+"tipp": "Das Wetter wechselt schnell. Zieh mehrere Schichten an und nimm eine Regenjacke mit.",
+"saetze": [
+"Is the weather going to be good tomorrow?",
+"Could I have a hot chocolate, please?",
+"What time does the tour start?"
+]
+},
+{
+"id": "IT",
+"hauptstadt": "Rom",
+"sprache": "Italienisch",
+"waehrung": "Euro",
+"steckdose": "Typ C, F oder L; ein Adapter kann helfen",
+"trinkgeld": "Kein Muss. Manchmal steht „coperto“ (Gedeck) auf der Rechnung. Aufrunden reicht.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "In Städten und Touristenorten gut, auf dem Land weniger.",
+"tipp": "In Kirchen sind die Schultern bedeckt. Am Tresen ist der Kaffee oft günstiger als am Tisch.",
+"saetze": [
+"A coffee, please.",
+"Could I have the menu?",
+"Where is the nearest station?"
+]
+},
+{
+"id": "JP",
+"hauptstadt": "Tokio",
+"sprache": "Japanisch",
+"waehrung": "Yen",
+"steckdose": "Typ A/B mit 100 Volt, deine deutschen Geräte brauchen oft einen Adapter",
+"trinkgeld": "Trinkgeld ist nicht üblich und kann sogar unhöflich wirken.",
+"reisezeit": "März bis Mai (Kirschblüte) und Oktober bis November.",
+"englisch": "In Großstädten hilft Englisch, sonst oft wenig.",
+"tipp": "Schuhe zieht man in Häusern und manchen Restaurants aus. In der Bahn ist man leise.",
+"saetze": [
+"Excuse me, could you help me?",
+"Where is the nearest station?",
+"Could I have the menu in English?"
+]
+},
+{
+"id": "MA",
+"hauptstadt": "Rabat",
+"sprache": "Arabisch, Tamazight und Französisch",
+"waehrung": "Marokkanischer Dirham",
+"steckdose": "Typ C oder E",
+"trinkgeld": "Kleine Trinkgelder sind üblich, etwa zehn Prozent im Restaurant.",
+"reisezeit": "März bis Mai und September bis November.",
+"englisch": "Französisch hilft oft mehr als Englisch.",
+"tipp": "Auf dem Souk gilt: freundlich handeln, nichts „aus Höflichkeit“ kaufen. Minztee ist ein Zeichen der Gastfreundschaft.",
+"saetze": [
+"How much is it?",
+"That is too expensive for me.",
+"Thank you, no thank you."
+]
+},
+{
+"id": "MT",
+"hauptstadt": "Valletta",
+"sprache": "Maltesisch und Englisch",
+"waehrung": "Euro",
+"steckdose": "Typ G. Du brauchst einen Adapter.",
+"trinkgeld": "Etwa zehn Prozent, wenn nicht enthalten.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "Englisch ist hier Amtssprache. Du kannst überall Englisch sprechen.",
+"tipp": "Es gilt Linksverkehr. Schau beim Überqueren der Straße zuerst nach rechts.",
+"saetze": [
+"Could you tell me the way to the harbour?",
+"How much is the ticket to Valletta?",
+"Is the bus on time?"
+]
+},
+{
+"id": "MV",
+"hauptstadt": "Malé",
+"sprache": "Dhivehi (Englisch in den Resorts)",
+"waehrung": "Rufiyaa. In Resorts wird oft in US-Dollar bezahlt.",
+"steckdose": "Typ D oder G. Du brauchst einen Adapter.",
+"trinkgeld": "Eine Servicegebühr von etwa zehn Prozent ist meist schon enthalten.",
+"reisezeit": "November bis April.",
+"englisch": "In den Resorts sehr gut.",
+"tipp": "Auf den bewohnten Inseln sind Schultern und Knie bedeckt. Bikini trägst du in Resorts oder an speziellen Stränden.",
+"saetze": [
+"Could we book a snorkelling trip?",
+"What time is breakfast?",
+"Is the water safe to swim in?"
+]
+},
+{
+"id": "MX",
+"hauptstadt": "Mexiko-Stadt",
+"sprache": "Spanisch",
+"waehrung": "Mexikanischer Peso",
+"steckdose": "Typ A/B",
+"trinkgeld": "Etwa zehn bis fünfzehn Prozent im Restaurant.",
+"reisezeit": "November bis April.",
+"englisch": "In Touristenorten gut, sonst hilft Spanisch.",
+"tipp": "Trinke nur Wasser aus Flaschen. Eis in Getränken ist in guten Hotels meist sicher.",
+"saetze": [
+"Could I have a bottle of water, please?",
+"How much is this?",
+"Is the tip included?"
+]
+},
+{
+"id": "NL",
+"hauptstadt": "Amsterdam",
+"sprache": "Niederländisch",
+"waehrung": "Euro",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa fünf bis zehn Prozent.",
+"reisezeit": "April bis Mai (Tulpen) und Juni bis September.",
+"englisch": "Hervorragend, fast alle sprechen Englisch.",
+"tipp": "Auf den roten Radwegen haben Radfahrer Vorrang. Schau gut, bevor du sie überquerst.",
+"saetze": [
+"Could I have the bill, please?",
+"Where can I rent a bike?",
+"Is this the way to the museum?"
+]
+},
+{
+"id": "NO",
+"hauptstadt": "Oslo",
+"sprache": "Norwegisch",
+"waehrung": "Norwegische Krone",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa zehn Prozent.",
+"reisezeit": "Juni bis August, für Nordlichter Oktober bis März.",
+"englisch": "Sehr gut.",
+"tipp": "Norwegen ist teuer. Wasser aus dem Hahn ist sehr gut und kostenlos.",
+"saetze": [
+"Could I have the menu, please?",
+"Is there a fjord tour today?",
+"How much does it cost?"
+]
+},
+{
+"id": "PL",
+"hauptstadt": "Warschau",
+"sprache": "Polnisch",
+"waehrung": "Złoty",
+"steckdose": "Typ C oder E",
+"trinkgeld": "Etwa zehn Prozent.",
+"reisezeit": "Mai bis September.",
+"englisch": "In Städten und bei jüngeren Leuten gut.",
+"tipp": "Preise sind niedriger als in Westeuropa. Karte wird fast überall akzeptiert.",
+"saetze": [
+"Do you speak English?",
+"Could I have the menu, please?",
+"How much is the ticket?"
+]
+},
+{
+"id": "PT",
+"hauptstadt": "Lissabon",
+"sprache": "Portugiesisch",
+"waehrung": "Euro",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa fünf bis zehn Prozent.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "Gut in Lissabon, Porto und an der Algarve.",
+"tipp": "Die Straßen in Lissabon sind steil und das Pflaster ist glatt. Bequeme Schuhe helfen.",
+"saetze": [
+"Excuse me, where is the tram stop?",
+"Could I have a glass of water?",
+"How much is a ticket?"
+]
+},
+{
+"id": "SE",
+"hauptstadt": "Stockholm",
+"sprache": "Schwedisch",
+"waehrung": "Schwedische Krone",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Aufrunden oder etwa zehn Prozent.",
+"reisezeit": "Mai bis September.",
+"englisch": "Sehr gut.",
+"tipp": "Fast überall zahlt man mit Karte. Bargeld brauchst du kaum.",
+"saetze": [
+"Can I pay by card?",
+"Is this seat taken?",
+"Where is the ferry terminal?"
+]
+},
+{
+"id": "TH",
+"hauptstadt": "Bangkok",
+"sprache": "Thai",
+"waehrung": "Baht",
+"steckdose": "Verschiedene Stecker, ein Adapter ist sinnvoll",
+"trinkgeld": "Kein Muss. Aufrunden oder kleine Scheine sind willkommen.",
+"reisezeit": "November bis Februar.",
+"englisch": "In Touristenorten gut.",
+"tipp": "Zur Begrüßung legt man die Hände zusammen („Wai“). Den Kopf anderer Menschen berührt man nicht, und die Füße zeigen nicht auf andere.",
+"saetze": [
+"Could I have less spicy, please?",
+"How much is the boat tour?",
+"Is this seat free?"
+]
+},
+{
+"id": "TN",
+"hauptstadt": "Tunis",
+"sprache": "Arabisch und Französisch",
+"waehrung": "Tunesischer Dinar",
+"steckdose": "Typ C oder E",
+"trinkgeld": "Kleine Trinkgelder sind üblich.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "Französisch hilft mehr als Englisch. In Hotels spricht man oft Englisch.",
+"tipp": "Auf dem Souk ist Handeln üblich. Frag vor dem Fotografieren von Menschen höflich um Erlaubnis.",
+"saetze": [
+"Do you speak English or French?",
+"How much is this, please?",
+"Could you write the price down?"
+]
+},
+{
+"id": "TR",
+"hauptstadt": "Ankara",
+"sprache": "Türkisch",
+"waehrung": "Türkische Lira",
+"steckdose": "Wie in Deutschland (Typ C/F)",
+"trinkgeld": "Etwa zehn Prozent oder aufrunden.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "In Touristenorten gut, im Alltag oft ein paar Wörter.",
+"tipp": "In Moscheen ziehst du die Schuhe aus. Auf dem Basar ist Handeln normal. Tee wird oft angeboten und verpflichtet zu nichts.",
+"saetze": [
+"How much is this scarf?",
+"Could you do a better price?",
+"Thank you, I will think about it."
+]
+},
+{
+"id": "US",
+"hauptstadt": "Washington, D.C.",
+"sprache": "Englisch",
+"waehrung": "US-Dollar",
+"steckdose": "Typ A/B mit 120 Volt. Du brauchst einen Adapter.",
+"trinkgeld": "Wichtig: im Restaurant 15 bis 20 Prozent. Das Personal lebt vom Trinkgeld.",
+"reisezeit": "April bis Juni und September bis Oktober.",
+"englisch": "Du sprichst Amerikanisch, das du aus Filmen kennst. Es unterscheidet sich vom britischen Englisch.",
+"tipp": "Die Preise im Laden stehen ohne Steuer, die Steuer kommt an der Kasse dazu.",
+"saetze": [
+"Could I get the check, please?",
+"Is the tip included?",
+"Where can I find a restroom?"
+]
+}
+]
+}

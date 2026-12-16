@@ -78,6 +78,7 @@ App.reiseZahlen = () => {
     const k = km(a, b) * (f.rueck ? 2 : 1); summe += k; anzahl += f.rueck ? 2 : 1;
     besucht.add(a.land); besucht.add(b.land);
   });
+  (App.S.reisen || []).forEach(r => { if (r.von <= App.todayISO()) besucht.add(r.land); });
   return { anzahl, km: Math.round(summe), besucht, runden: summe / ERDUMFANG };
 };
 const zahl = n => n.toLocaleString('de-DE');
@@ -190,6 +191,7 @@ App.zeigeKarte = async el => {
   };
 
   el.replaceChildren(
+    App.kartenReiter('karte'),
     h('div', { class: 'zahlen' },
       h('div', null, h('b', null, zahl(z.anzahl)), h('span', null, z.anzahl === 1 ? 'Flug' : 'Flüge')),
       h('div', null, h('b', null, zahl(z.km)), h('span', null, 'Kilometer')),
