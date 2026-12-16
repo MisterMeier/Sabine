@@ -3,7 +3,7 @@
 const App = window.App = {};
 
 App.KEY = 'sabine-v1';
-App.VERSION = '0.11.0';
+App.VERSION = '0.11.1';
 App.BEGLEITERIN = 'Emma';
 
 const pad2 = n => String(n).padStart(2, '0');
