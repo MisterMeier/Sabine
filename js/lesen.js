@@ -28,11 +28,13 @@ App.zeigeLesen = async el => {
     App.tipp('Lies in Ruhe. Du darfst jedes Wort nachschauen und dir den Text vorlesen lassen. Danach gibt es drei kurze Fragen.'),
     h('div', { class: 'gitter' }, artikel.map(a => {
       const punkte = App.S.gelesen[a.id];
-      return h('a', { class: 'kachel klick lesekachel', href: '#lesen/' + a.id },
+      return h('a', { class: 'kachel klick lesekachel bildkachel', href: '#lesen/' + a.id },
+        App.kopfbild(`bilder/l-${a.id}.webp`, artikel.indexOf(a)),
+        h('div', { class: 'bk-text' },
         h('span', { class: 'niveau' }, a.niveau),
         h('h3', { lang: 'en' }, a.titel),
         h('p', { class: 'leise klein', lang: 'en' }, a.fakt),
-        h('span', { class: 'status' }, punkte != null ? `Gelesen · ${punkte} von 3 Fragen richtig` : 'Jetzt lesen'));
+        h('span', { class: 'status' }, punkte != null ? `Gelesen · ${punkte} von 3 Fragen richtig` : 'Jetzt lesen')));
     })),
     videos().length ? [h('h2', { style: 'margin-top:32px' }, 'Videos zum Üben (Aussprache und mehr)'), h('p', { class: 'leise' }, 'Die Videos öffnen sich auf YouTube. Dafür brauchst du Internet.'), videos().map(videoKachel)] : null);
 };

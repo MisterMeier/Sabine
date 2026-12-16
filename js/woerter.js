@@ -32,10 +32,11 @@ App.zeigeWoerter = async el => {
     h('h2', null, 'Wortschatz nach Themen'),
     h('div', { class: 'gitter themen' }, themen.map(t => {
       const an = !!App.S.themen[t.id];
-      return h('a', { class: 'kachel klick', href: '#woerter/' + t.id },
-        h('h3', null, t.titel),
+      return h('a', { class: 'kachel klick bildkachel', href: '#woerter/' + t.id },
+        App.kopfbild(`bilder/w-${t.id}.webp`, themen.indexOf(t)),
+        h('div', { class: 'bk-text' }, h('h3', null, t.titel),
         h('p', { class: 'leise klein' }, t.untertitel),
-        h('span', { class: 'status' }, an ? `Im Training · ${gelernt(t)} von ${t.woerter.length} sicher` : `${t.woerter.length} Einträge · noch nicht gestartet`));
+        h('span', { class: 'status' }, an ? `Im Training · ${gelernt(t)} von ${t.woerter.length} sicher` : `${t.woerter.length} Einträge · noch nicht gestartet`)));
     })),
     h('h2', { style: 'margin-top:32px' }, 'Eigene Wörter'),
     h('div', { class: 'kachel' },

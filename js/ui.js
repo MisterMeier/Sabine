@@ -73,3 +73,6 @@ App.tonWeiter = () => { try { if (ac && ac.state === 'suspended') ac.resume(); }
 
 App.datumDE = iso => { if (!iso) return ''; const [j, m, t] = iso.split('-'); return `${+t}.${+m}.${j}`; };
 App.mischen = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// Kopfbild für Kacheln: fehlt die Datei, bleibt der Farbverlauf
+App.kopfbild = (pfad, ton = 0) => h('span', { class: 'kopfbild ton' + (ton % 5), style: `background-image:url(${pfad}),none`, 'aria-hidden': 'true' });

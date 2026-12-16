@@ -485,3 +485,9 @@ p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
 .weiter-kachel .weiter-text { padding: 0 24px 22px; }
 .weiter-kachel .status { margin-bottom: 0; }
 .start-reihe { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+/* Kacheln mit Kopfbild (Netflix-Stil) */
+.bildkachel { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.bildkachel .bk-text { padding: 16px 22px 20px; }
+.kopfbild { display: block; height: 130px; background-size: cover; background-position: center; }
+.ton0 { background-color: #cfe9e7; } .ton1 { background-color: #fbe3d5; } .ton2 { background-color: #dbe6f3; } .ton3 { background-color: #e9e3f3; } .ton4 { background-color: #e3efd5; }

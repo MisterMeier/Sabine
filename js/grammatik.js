@@ -69,11 +69,13 @@ App.zeigeGrammatik = async el => {
       h('h2', null, name),
       h('div', { class: 'gitter' }, themen.filter(t => t.niveau === n).map(t => {
         const p = App.S.grammatik[t.id];
-        return h('a', { class: 'kachel klick', href: '#grammatik/' + t.id },
+        return h('a', { class: 'kachel klick bildkachel', href: '#grammatik/' + t.id },
+          App.kopfbild(`bilder/g-${t.id}.webp`, themen.indexOf(t)),
+          h('div', { class: 'bk-text' },
           h('span', { class: 'niveau' }, t.niveau),
           h('h3', null, t.titel),
           h('p', { class: 'leise klein' }, t.frage),
-          h('span', { class: 'status' }, p != null ? `Geübt · ${p} von ${t.uebungen.length} richtig` : 'Ansehen und üben'));
+          h('span', { class: 'status' }, p != null ? `Geübt · ${p} von ${t.uebungen.length} richtig` : 'Ansehen und üben')));
       })))));
 };
 
