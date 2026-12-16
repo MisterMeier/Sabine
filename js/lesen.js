@@ -33,7 +33,29 @@ App.zeigeLesen = async el => {
     videos().length ? [h('h2', { style: 'margin-top:32px' }, 'Videotipps'), videos().map(videoKachel)] : null);
 };
 
+// ---- Tippen auf ein Wort: deutsche Übersetzung ----
+let LEX = null;
+const stamm = w => [w, w.replace(/'s$/, ''), w.replace(/ies$/, 'y'), w.replace(/es$/, ''), w.replace(/s$/, ''), w.replace(/ied$/, 'y'), w.replace(/ed$/, ''), w.replace(/ed$/, 'e'),
+  w.replace(/(.)\1ed$/, '$1'), w.replace(/ing$/, ''), w.replace(/ing$/, 'e'), w.replace(/(.)\1ing$/, '$1'), w.replace(/ly$/, ''), w.replace(/ier$/, 'y'), w.replace(/er$/, ''), w.replace(/est$/, '')];
+const suche = (roh, a) => {
+  const w = roh.toLowerCase().replace(/[’`´]/g, "'");
+  const ex = (a.woerter || []).find(x => x.en.toLowerCase() === w);
+  if (ex) return { de: ex.de };
+  if (LEX[w]) return { de: LEX[w] };
+  for (const c of stamm(w)) if (c !== w && c.length > 2 && LEX[c]) return { de: LEX[c], grund: c };
+  return null;
+};
+
+const wortText = (p, a, zeigen) => h('p', { class: 'text-en', lang: 'en' }, p.split(/([A-Za-z]+(?:['’][A-Za-z]+)?)/).filter(Boolean).map(t => {
+  if (!/^[A-Za-z]/.test(t)) return t;
+  const s = h('span', { class: 'wort-tipp', role: 'button', tabindex: '0' }, t);
+  const los = () => zeigen(t, s);
+  s.onclick = los; s.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); los(); } };
+  return s;
+}));
+
 App.zeigeArtikel = async (el, id) => {
+  try { LEX = LEX || await App.daten('lexikon'); } catch (e) { LEX = {}; }
   const { artikel } = await App.daten('lesen');
   const a = artikel.find(x => x.id === id);
   if (!a) { location.hash = 'lesen'; return; }
@@ -68,16 +90,41 @@ App.zeigeArtikel = async (el, id) => {
     ergebnis.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
 
+  const box = h('div', { class: 'wortbox', hidden: true, 'aria-live': 'polite' });
+  let aktiv = null;
+  const zeigen = (wort, span) => {
+    if (aktiv) aktiv.classList.remove('gewaehlt-wort');
+    aktiv = span; span.classList.add('gewaehlt-wort');
+    const r = suche(wort, a);
+    box.hidden = false;
+    box.replaceChildren(
+      h('div', { class: 'wortbox-wort', lang: 'en' }, wort),
+      r ? h('div', { class: 'wortbox-de' }, r.de, r.grund ? h('span', { class: 'leise klein' }, ' (von „' + r.grund + '“)') : null)
+        : h('div', { class: 'leise' }, 'Dieses Wort habe ich leider noch nicht im Wörterbuch. Du kannst es selbst eintragen.'),
+      h('div', { class: 'reihe' },
+        App.knopf('▶ Anhören', () => App.sprich(wort), 'zweit'),
+        App.knopf('Ins Vokabelheft', async () => {
+          const de = r ? r.de : '';
+          if (App.S.eigene.some(x => x.en.toLowerCase() === wort.toLowerCase())) { App.hinweis('„' + wort + '“ ist schon in deinem Vokabelheft.'); return; }
+          if (!de) { location.hash = 'woerter'; return; }
+          App.S.eigene.push({ id: App.id(), en: wort.toLowerCase(), de, t: App.todayISO() }); App.speichern(); App.ton('gut');
+          App.hinweis('„' + wort + '“ ist jetzt in deinem Vokabelheft und kommt ins Training.');
+        }, 'zweit'),
+        App.knopf('Schließen', () => { box.hidden = true; if (aktiv) aktiv.classList.remove('gewaehlt-wort'); }, 'leise')));
+  };
+
   el.replaceChildren(
+    h('p', { class: 'leise' }, 'Tippe auf ein Wort, dann siehst du die deutsche Übersetzung.'),
     h('div', { class: 'kachel artikel' },
       h('span', { class: 'niveau' }, a.niveau),
       h('h2', { lang: 'en' }, a.titel),
-      a.absaetze.map(p => h('p', { class: 'text-en', lang: 'en' }, p)),
-      h('div', { class: 'reihe' }, App.knopf('▶ Vorlesen', () => App.sprich(a.absaetze.join(' ')), 'zweit'))),
+      a.absaetze.map(p => wortText(p, a, zeigen)),
+      h('div', { class: 'reihe' }, App.knopf('▶ Vorlesen', () => App.sprich(a.absaetze.join(' ')), 'zweit')),
+      a.quelle ? h('p', { class: 'leise klein' }, 'Nach einem Text von ', h('a', { href: a.quelle.url, target: '_blank', rel: 'noopener noreferrer' }, a.quelle.name), ' (' + a.quelle.lizenz + '), vereinfacht und gekürzt.') : null),
     h('div', { class: 'kachel' },
       h('h3', null, 'Diese Wörter helfen dir'),
       h('ul', { class: 'woerterliste' }, a.woerter.map(w => h('li', null, h('b', { lang: 'en' }, w.en), ' = ', w.de)))),
     h('h2', null, 'Drei Fragen'),
-    a.fragen.map(frage), ergebnis);
+    a.fragen.map(frage), ergebnis, box);
 };
 }
