@@ -11,7 +11,8 @@ App.UNTERSEITEN = {
   sprechtest: 'Sprechen testen',
   claude: 'Mit Claude weiterbauen',
   anfang: 'So fängst du an',
-  datenschutz: 'Datenschutz'
+  datenschutz: 'Datenschutz',
+  quellen: 'Quellen und Dank'
 };
 
 App.zeigeMehr = el => {
@@ -21,7 +22,7 @@ App.zeigeMehr = el => {
 };
 
 App.zeigeUnterseite = (el, id) => {
-  const f = { einstellungen, sicherung, sprechtest, anfang, datenschutz, claude: App.zeigeWeiterbauen }[id];
+  const f = { einstellungen, sicherung, sprechtest, anfang, datenschutz, quellen, claude: App.zeigeWeiterbauen }[id];
   if (f) f(el); else App.zeigeMehr(el);
 };
 
@@ -137,6 +138,19 @@ function anfang(el) {
     h('h3', null, 'Gut zu wissen'),
     h('p', null, 'Es gibt keine Punkte und keine Strafen. Vier Tage pro Woche sind schon eine gute Reisewoche.'),
     h('p', null, 'Die App funktioniert auch ohne Internet, zum Beispiel im Flugzeug oder auf dem Schiff.')));
+}
+
+function quellen(el) {
+  const q = (titel, text, lizenz, url) => h('div', { class: 'kachel' }, h('h3', null, titel), h('p', null, text),
+    h('p', { class: 'leise klein' }, lizenz, url ? [' · ', h('a', { href: url, target: '_blank', rel: 'noopener' }, 'Zur Quelle')] : null));
+  el.replaceChildren(
+    App.tipp('Die App ist selbst geschrieben. Für ein paar Hilfen durften wir freie Quellen nutzen. Dafür sagen wir Danke.'),
+    q('Wikivoyage', 'Vier Lesetexte (Kabine, Hafentag, Jetlag, Handeln) sind frei nach Wikivoyage-Artikeln gekürzt und vereinfacht.', 'Lizenz CC BY-SA 4.0', 'https://en.wikivoyage.org'),
+    q('CEFR-J Wordlist und Grammar Profile', 'Hilfe bei der Einordnung von Wortschatz und Grammatik nach Niveau und für die Rechtschreibhilfe. Tono Laboratory, Tokyo University of Foreign Studies.', 'Freie Nutzung mit Quellenangabe', 'https://www.cefr-j.org'),
+    q('Tatoeba', 'Eine Liste englischer Wörter für die Rechtschreibhilfe stammt aus Beispielsätzen des Tatoeba-Projekts.', 'Lizenz CC BY 2.0 FR', 'https://tatoeba.org'),
+    q('Videotipps', 'BBC Learning English, English with Lucy, Pronunciation with Emma, ETJ English und Rachel’s English. Die Videos laufen auf YouTube und gehören ihren Machern.', 'Nur Verweise, nichts eingebettet', null),
+    q('Schriften', 'Baloo 2 und Nunito liegen als Dateien in der App. Es wird nichts aus dem Internet geladen.', 'Open Font License', null),
+    h('p', { class: 'leise klein' }, 'Alle anderen Texte, Dialoge und Aufgaben sind eigens für diese App geschrieben.'));
 }
 
 function datenschutz(el) {
