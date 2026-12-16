@@ -75,4 +75,11 @@ App.datumDE = iso => { if (!iso) return ''; const [j, m, t] = iso.split('-'); re
 App.mischen = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 // Kopfbild für Kacheln: fehlt die Datei, bleibt der Farbverlauf
-App.kopfbild = (pfad, ton = 0) => h('span', { class: 'kopfbild ton' + (ton % 5), style: `background-image:url(${pfad}),none`, 'aria-hidden': 'true' });
+// Vorhandene Stationsbilder werden mehrfach genutzt
+App.BILD_VON = {
+  w: {'cafe': 'z01', 'restaurant': 'z05', 'hotel': 'z02', 'flughafen': 'z03', 'schiff': 'z04', 'sightseeing': 'z06', 'einkaufen': 'z07', 'smalltalk': 'z08', 'bar': 'z20', 'gesundheit': 'z09', 'probleme': 'z10', 'verkehr': 'z17', 'notfall': 'z19'}, l: {'kreuzfahrt': 'z04', 'hafentag': 'z06'}, g: {'bitten': 'z05', 'indirekt': 'z02', 'passiv': 'z13', 'indirekterede': 'z08', 'zukunft': 'z11', 'perfekt': 'z12'} };
+App.kopfbild = (pfad, ton = 0) => {
+  const m = /bilder\/([wlg])-(.+)\.webp$/.exec(pfad);
+  const von = m && App.BILD_VON[m[1]][m[2]];
+  return h('span', { class: 'kopfbild ton' + (ton % 5), style: `background-image:url(${von ? 'bilder/' + von + '.webp' : pfad})`, 'aria-hidden': 'true' });
+};
