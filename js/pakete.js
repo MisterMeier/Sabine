@@ -140,7 +140,14 @@ App.pakete = {
 const laden = App.daten;
 App.daten = async name => {
   const d = await laden(name);
-  const eigene = App.pakete.alle().filter(p => p.typ === name);
+  let eigene = App.pakete.alle().filter(p => p.typ === name);
+  if (name === 'wortschatz') {   // Sätze aus den Lektionen von „Sabines Reise“ als eigene Themen
+    try {
+      const [{ ziele }, { lektionen }] = await Promise.all([laden('ziele'), laden('lektionen')]);
+      eigene = ziele.filter(z => lektionen[z.id]).map(z => ({ id: 'lek-' + z.id, typ: 'wortschatz', inhalt: { titel: z.titel, untertitel: 'Sätze aus Sabines Reise',
+        woerter: lektionen[z.id].woerter.map(w => ({ en: w.en, de: w.de, b: '', bd: '', n: 'A2' })) } })).concat(eigene);
+    } catch (e) {}
+  }
   if (!eigene.length) return d;
   if (name === 'wortschatz') return { ...d, themen: d.themen.concat(eigene.map(p => ({ id: p.id, titel: p.inhalt.titel, untertitel: p.inhalt.untertitel, eigen: true,
     woerter: p.inhalt.woerter.map((w, i) => ({ id: p.id + '-' + i, ...w })) }))) };

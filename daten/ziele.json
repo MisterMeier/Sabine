@@ -15,7 +15,7 @@
    "situationen": "bestellen, Sonderwünsche, bezahlen, Trinkgeld",
    "muster": "höflich bitten: Could I …? I'd like …",
    "bild": "bilder/z01.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z02",
@@ -31,7 +31,7 @@
    "situationen": "einchecken, nachfragen, Problem im Zimmer, auschecken",
    "muster": "there is/are, Could you …? Would you mind …?",
    "bild": "bilder/z02.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z03",
@@ -47,7 +47,7 @@
    "situationen": "einchecken, Gepäck, Sicherheitskontrolle, Gate, Verspätung",
    "muster": "Fragewörter, How long / How often",
    "bild": "bilder/z03.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z04",
@@ -63,7 +63,7 @@
    "situationen": "Kabine, Bordkarte, Ansagen verstehen, Treffpunkt",
    "muster": "Ansagen verstehen, Uhrzeiten",
    "bild": "bilder/z04.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z06",
@@ -79,7 +79,7 @@
    "situationen": "Führung, Eintritt, Treffpunkt am Bus, Fotos",
    "muster": "Present perfect: Have you ever …?",
    "bild": "bilder/z06.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z07",
@@ -95,7 +95,7 @@
    "situationen": "Preis fragen, handeln, Größe, umtauschen",
    "muster": "Vergleiche: cheaper, the best, as … as",
    "bild": "bilder/z07.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z08",
@@ -111,7 +111,23 @@
    "situationen": "sich vorstellen, Familie, Reisen, Wetter",
    "muster": "Present simple, Fragen zurückgeben",
    "bild": "bilder/z08.webp",
-   "fertig": false
+   "fertig": true
+  },
+  {
+   "id": "z20",
+   "nr": 20,
+   "reihe": "An Bord und unterwegs",
+   "titel": "An der Bar",
+   "kurz": "Abends an der Bar sitzt eine Engländerin neben dir. Woher kommst du? Hast du Kinder? Was machst du gern?",
+   "lernt": [
+    "ins Gespräch kommen",
+    "über Familie und Hobbys sprechen",
+    "ein Getränk annehmen und ausgeben"
+   ],
+   "situationen": "sich vorstellen, Familie, Reisen, Wetter",
+   "muster": "Present simple, Fragen zurückgeben",
+   "bild": "bilder/z08.webp",
+   "fertig": true
   },
   {
    "id": "z05",
@@ -127,7 +143,7 @@
    "situationen": "reservieren, Speisekarte, Allergien, sich beschweren",
    "muster": "some/any, much/many, Mengen",
    "bild": "bilder/z05.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z09",
@@ -143,7 +159,7 @@
    "situationen": "Beschwerden, Medikamente, Notfall",
    "muster": "should / must / have to",
    "bild": "bilder/z09.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z15",
@@ -159,7 +175,7 @@
    "situationen": "höflich reklamieren, um Ersatz bitten, freundlich bleiben, wenn es ernst ist",
    "muster": "",
    "bild": "bilder/z15.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z10",
@@ -175,7 +191,7 @@
    "situationen": "Koffer weg, Anschluss verpasst, Beschwerde, Hilfe holen",
    "muster": "Past simple: Was ist passiert?",
    "bild": "bilder/z10.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z13",
@@ -191,7 +207,7 @@
    "situationen": "Durchsagen verstehen, umbuchen, Ansprüche erfragen",
    "muster": "",
    "bild": "bilder/z13.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z14",
@@ -207,7 +223,7 @@
    "situationen": "Probleme beschreiben, Lösung verlangen, höflich, aber bestimmt bleiben",
    "muster": "",
    "bild": "bilder/z14.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z16",
@@ -223,7 +239,7 @@
    "situationen": "Zahlung klären, Geld abheben, um Hilfe bitten",
    "muster": "",
    "bild": "bilder/z16.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z17",
@@ -239,7 +255,7 @@
    "situationen": "Wegbeschreibungen verstehen, Taxi ansagen, Preis klären",
    "muster": "",
    "bild": "bilder/z17.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z18",
@@ -255,7 +271,7 @@
    "situationen": "Hilfe holen, dringende Situation erklären, Anweisungen befolgen",
    "muster": "",
    "bild": "bilder/z18.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z19",
@@ -271,7 +287,7 @@
    "situationen": "Verlust melden, Details beschreiben, Polizei und Botschaft",
    "muster": "",
    "bild": "bilder/z19.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z11",
@@ -287,7 +303,7 @@
    "situationen": "Mail ans Hotel, Telefon, Transfer, Mietwagen",
    "muster": "going to, will, Datum und Uhrzeit",
    "bild": "bilder/z11.webp",
-   "fertig": false
+   "fertig": true
   },
   {
    "id": "z12",
@@ -303,7 +319,7 @@
    "situationen": "vom Urlaub erzählen, empfehlen, Wenn ich könnte …",
    "muster": "Past simple und Present perfect, If-Sätze, would like",
    "bild": "bilder/z12.webp",
-   "fertig": false
+   "fertig": true
   }
  ]
 }

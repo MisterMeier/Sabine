@@ -14,11 +14,11 @@ App.zeigeReise = async el => {
 
   const karte = (z, band, r, wahl) => {
     const fertig = z.fertig;
-    const stempel = [1, 2, 3, 4].filter(i => App.S.stempel[z.id + '-l' + i]).length;
+    const st = App.lektionStatus(z.id);
     const b = h('button', { class: 'bk r' + (r % 5), type: 'button', 'aria-label': z.titel },
       h('span', { class: 'bk-bild', style: z.bild ? `background-image:url(${z.bild})` : '' },
         z.bild ? null : h('span', { class: 'bk-nr' }, z.nr),
-        h('span', { class: 'bk-marke' }, stempel ? `${stempel} von 4 Stempeln` : (fertig ? 'Bereit' : 'In Vorbereitung'))),
+        h('span', { class: 'bk-marke' }, st === 'fertig' ? '✓ Geschafft' : st === 'begonnen' ? 'Angefangen' : (fertig ? 'Neu' : 'In Vorbereitung'))),
       h('span', { class: 'bk-titel' }, z.titel));
     b.onclick = () => wahl(z, b);
     return b;

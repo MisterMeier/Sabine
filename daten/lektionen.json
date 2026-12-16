@@ -1,0 +1,2018 @@
+{
+"lektionen": {
+"z01": {
+"szene": "Du sitzt in einem Café an der Promenade. Die Bedienung kommt an deinen Tisch.",
+"dialog": [
+{
+"w": "P",
+"en": "Good morning! What can I get you?",
+"de": "Guten Morgen! Was darf ich Ihnen bringen?"
+},
+{
+"w": "S",
+"en": "Could I have a cappuccino, please?",
+"de": "Könnte ich bitte einen Cappuccino haben?"
+},
+{
+"w": "P",
+"en": "Of course. Anything to eat?",
+"de": "Natürlich. Etwas zu essen?"
+},
+{
+"w": "S",
+"en": "Yes, what kind of cake do you have?",
+"de": "Ja, was für Kuchen haben Sie?"
+},
+{
+"w": "P",
+"en": "We've got lemon cake, carrot cake and chocolate brownies.",
+"de": "Wir haben Zitronenkuchen, Karottenkuchen und Schokoladen-Brownies."
+},
+{
+"w": "S",
+"en": "I'd like a piece of lemon cake, please.",
+"de": "Ich hätte gern ein Stück Zitronenkuchen, bitte."
+},
+{
+"w": "P",
+"en": "Would you like oat milk or regular milk in your cappuccino?",
+"de": "Möchten Sie Hafermilch oder normale Milch im Cappuccino?"
+},
+{
+"w": "S",
+"en": "Regular milk is fine, thank you.",
+"de": "Normale Milch ist gut, danke."
+},
+{
+"w": "S",
+"en": "Could I have the bill, please? Can I pay by card?",
+"de": "Könnte ich bitte die Rechnung haben? Kann ich mit Karte zahlen?"
+},
+{
+"w": "P",
+"en": "Sure, that's seven pounds twenty. Just tap your card here.",
+"de": "Klar, das macht sieben Pfund zwanzig. Halten Sie Ihre Karte einfach hier dran."
+},
+{
+"w": "S",
+"en": "Thank you. Keep the change.",
+"de": "Danke. Stimmt so."
+}
+],
+"woerter": [
+{
+"en": "Could I have …, please?",
+"de": "Könnte ich bitte … haben?"
+},
+{
+"en": "What kind of … do you have?",
+"de": "Was für … haben Sie?"
+},
+{
+"en": "a piece of cake",
+"de": "ein Stück Kuchen"
+},
+{
+"en": "oat milk",
+"de": "Hafermilch"
+},
+{
+"en": "Is that to have here or to take away?",
+"de": "Zum Hiertrinken oder zum Mitnehmen?"
+},
+{
+"en": "Could I have the bill, please?",
+"de": "Könnte ich bitte die Rechnung haben?"
+},
+{
+"en": "Can I pay by card?",
+"de": "Kann ich mit Karte zahlen?"
+},
+{
+"en": "Keep the change.",
+"de": "Stimmt so."
+}
+],
+"kann": [
+"Ich kann höflich etwas zu trinken und zu essen bestellen.",
+"Ich kann nachfragen, was es gibt.",
+"Ich kann bezahlen und Trinkgeld geben."
+]
+},
+"z02": {
+"szene": "Du kommst nach der Anreise an der Rezeption deines Hotels an.",
+"dialog": [
+{
+"w": "P",
+"en": "Good afternoon, welcome to the Sea View Hotel. How can I help?",
+"de": "Guten Tag, willkommen im Sea View Hotel. Wie kann ich helfen?"
+},
+{
+"w": "S",
+"en": "Hello, I have a reservation. My name is Sabine Meier.",
+"de": "Hallo, ich habe reserviert. Mein Name ist Sabine Meier."
+},
+{
+"w": "P",
+"en": "Let me check. Yes, a double room for seven nights. Could I see your passport, please?",
+"de": "Ich schaue nach. Ja, ein Doppelzimmer für sieben Nächte. Dürfte ich Ihren Pass sehen?"
+},
+{
+"w": "S",
+"en": "Here you are. Is breakfast included?",
+"de": "Bitte schön. Ist das Frühstück inbegriffen?"
+},
+{
+"w": "P",
+"en": "Yes, breakfast is from seven till half past ten in the restaurant.",
+"de": "Ja, Frühstück gibt es von sieben bis halb elf im Restaurant."
+},
+{
+"w": "S",
+"en": "Lovely. Could I have a room with a sea view?",
+"de": "Schön. Könnte ich ein Zimmer mit Meerblick bekommen?"
+},
+{
+"w": "P",
+"en": "You're in luck. Room 412 has a balcony facing the sea.",
+"de": "Sie haben Glück. Zimmer 412 hat einen Balkon zum Meer."
+},
+{
+"w": "S",
+"en": "What's the Wi-Fi password, please?",
+"de": "Wie lautet bitte das WLAN-Passwort?"
+},
+{
+"w": "P",
+"en": "It's on your key card. The lift is just behind you.",
+"de": "Es steht auf Ihrer Schlüsselkarte. Der Aufzug ist gleich hinter Ihnen."
+},
+{
+"w": "S",
+"en": "Thank you very much. What time is check-out?",
+"de": "Vielen Dank. Wann ist der Check-out?"
+},
+{
+"w": "P",
+"en": "Check-out is at eleven. Enjoy your stay!",
+"de": "Check-out ist um elf. Einen schönen Aufenthalt!"
+}
+],
+"woerter": [
+{
+"en": "I have a reservation.",
+"de": "Ich habe reserviert."
+},
+{
+"en": "a double room",
+"de": "ein Doppelzimmer"
+},
+{
+"en": "Is breakfast included?",
+"de": "Ist das Frühstück inbegriffen?"
+},
+{
+"en": "a room with a sea view",
+"de": "ein Zimmer mit Meerblick"
+},
+{
+"en": "the key card",
+"de": "die Schlüsselkarte"
+},
+{
+"en": "the lift",
+"de": "der Aufzug (britisch)"
+},
+{
+"en": "What time is check-out?",
+"de": "Wann ist der Check-out?"
+},
+{
+"en": "Enjoy your stay!",
+"de": "Einen schönen Aufenthalt!"
+}
+],
+"kann": [
+"Ich kann im Hotel einchecken.",
+"Ich kann nach Frühstück, WLAN und Check-out fragen.",
+"Ich kann einen Wunsch zum Zimmer äußern."
+]
+},
+"z03": {
+"szene": "Du stehst am Check-in-Schalter am Flughafen.",
+"dialog": [
+{
+"w": "P",
+"en": "Good morning. Where are you flying to today?",
+"de": "Guten Morgen. Wohin fliegen Sie heute?"
+},
+{
+"w": "S",
+"en": "To Athens. Here's my passport.",
+"de": "Nach Athen. Hier ist mein Pass."
+},
+{
+"w": "P",
+"en": "Thank you. Are you checking in any bags?",
+"de": "Danke. Geben Sie Gepäck auf?"
+},
+{
+"w": "S",
+"en": "Yes, one suitcase. And this is my hand luggage.",
+"de": "Ja, einen Koffer. Und das ist mein Handgepäck."
+},
+{
+"w": "P",
+"en": "Did you pack your bag yourself?",
+"de": "Haben Sie Ihre Tasche selbst gepackt?"
+},
+{
+"w": "S",
+"en": "Yes, I did.",
+"de": "Ja, habe ich."
+},
+{
+"w": "P",
+"en": "Would you prefer a window or an aisle seat?",
+"de": "Möchten Sie lieber einen Fensterplatz oder einen Gangplatz?"
+},
+{
+"w": "S",
+"en": "An aisle seat, please. Which gate is it?",
+"de": "Einen Gangplatz, bitte. Welches Gate ist es?"
+},
+{
+"w": "P",
+"en": "Gate B22. Boarding starts at ten forty.",
+"de": "Gate B22. Das Boarding beginnt um zehn Uhr vierzig."
+},
+{
+"w": "S",
+"en": "Is the flight on time?",
+"de": "Ist der Flug pünktlich?"
+},
+{
+"w": "P",
+"en": "Yes, it's on time at the moment. Have a good flight!",
+"de": "Ja, im Moment ist er pünktlich. Guten Flug!"
+}
+],
+"woerter": [
+{
+"en": "Are you checking in any bags?",
+"de": "Geben Sie Gepäck auf?"
+},
+{
+"en": "hand luggage",
+"de": "Handgepäck"
+},
+{
+"en": "a window seat",
+"de": "ein Fensterplatz"
+},
+{
+"en": "an aisle seat",
+"de": "ein Gangplatz"
+},
+{
+"en": "the gate",
+"de": "das Gate, der Flugsteig"
+},
+{
+"en": "Boarding starts at …",
+"de": "Das Boarding beginnt um …"
+},
+{
+"en": "Is the flight on time?",
+"de": "Ist der Flug pünktlich?"
+},
+{
+"en": "delayed",
+"de": "verspätet"
+}
+],
+"kann": [
+"Ich kann am Schalter einchecken.",
+"Ich kann einen Sitzplatz wählen.",
+"Ich kann nach Gate und Uhrzeit fragen."
+]
+},
+"z04": {
+"szene": "Du bist gerade an Bord gegangen und suchst deine Kabine. Ein Crewmitglied hilft dir.",
+"dialog": [
+{
+"w": "P",
+"en": "Welcome aboard! May I see your cruise card?",
+"de": "Willkommen an Bord! Darf ich Ihre Bordkarte sehen?"
+},
+{
+"w": "S",
+"en": "Here you are. I'm looking for cabin 7215.",
+"de": "Bitte. Ich suche Kabine 7215."
+},
+{
+"w": "P",
+"en": "That's on deck seven. Take the lift on your left and turn right.",
+"de": "Das ist auf Deck sieben. Nehmen Sie den Aufzug links und gehen Sie dann rechts."
+},
+{
+"w": "S",
+"en": "Thank you. When is the safety drill?",
+"de": "Danke. Wann ist die Sicherheitsübung?"
+},
+{
+"w": "P",
+"en": "It's at four o'clock. Your muster station is printed on your card.",
+"de": "Um vier Uhr. Ihre Sammelstelle steht auf Ihrer Karte."
+},
+{
+"w": "S",
+"en": "Sorry, what's a muster station?",
+"de": "Entschuldigung, was ist eine Sammelstelle?"
+},
+{
+"w": "P",
+"en": "It's the place where you meet in an emergency. Yours is station C, in the theatre.",
+"de": "Das ist der Ort, an dem Sie sich im Notfall treffen. Ihre ist Station C, im Theater."
+},
+{
+"w": "S",
+"en": "I see. And where can I have dinner tonight?",
+"de": "Verstehe. Und wo kann ich heute zu Abend essen?"
+},
+{
+"w": "P",
+"en": "The main restaurant opens at six on deck five.",
+"de": "Das Hauptrestaurant öffnet um sechs auf Deck fünf."
+},
+{
+"w": "S",
+"en": "What time does the ship leave?",
+"de": "Wann legt das Schiff ab?"
+},
+{
+"w": "P",
+"en": "We sail at seven. Enjoy the cruise!",
+"de": "Wir legen um sieben ab. Viel Spaß auf der Kreuzfahrt!"
+}
+],
+"woerter": [
+{
+"en": "the cruise card",
+"de": "die Bordkarte"
+},
+{
+"en": "cabin",
+"de": "Kabine"
+},
+{
+"en": "deck",
+"de": "Deck"
+},
+{
+"en": "the safety drill",
+"de": "die Sicherheitsübung"
+},
+{
+"en": "muster station",
+"de": "Sammelstelle"
+},
+{
+"en": "Sorry, what's a …?",
+"de": "Entschuldigung, was ist ein …?"
+},
+{
+"en": "What time does the ship leave?",
+"de": "Wann legt das Schiff ab?"
+},
+{
+"en": "We sail at seven.",
+"de": "Wir legen um sieben ab."
+}
+],
+"kann": [
+"Ich kann an Bord nach dem Weg zur Kabine fragen.",
+"Ich kann nachfragen, wenn ich ein Wort nicht verstehe.",
+"Ich kann Uhrzeiten an Bord erfragen."
+]
+},
+"z06": {
+"szene": "Das Schiff liegt im Hafen. Du fragst in der Touristeninformation am Hafen nach.",
+"dialog": [
+{
+"w": "S",
+"en": "Excuse me, how do I get to the old town?",
+"de": "Entschuldigung, wie komme ich in die Altstadt?"
+},
+{
+"w": "P",
+"en": "You can walk. It's about fifteen minutes along the harbour.",
+"de": "Sie können laufen. Es sind etwa fünfzehn Minuten am Hafen entlang."
+},
+{
+"w": "S",
+"en": "Is there a bus as well?",
+"de": "Gibt es auch einen Bus?"
+},
+{
+"w": "P",
+"en": "Yes, the shuttle bus leaves every twenty minutes from the stop over there.",
+"de": "Ja, der Shuttlebus fährt alle zwanzig Minuten von der Haltestelle dort drüben."
+},
+{
+"w": "S",
+"en": "How much is a ticket?",
+"de": "Was kostet eine Fahrkarte?"
+},
+{
+"w": "P",
+"en": "Three euros return.",
+"de": "Drei Euro hin und zurück."
+},
+{
+"w": "S",
+"en": "Is the cathedral open today?",
+"de": "Ist die Kathedrale heute geöffnet?"
+},
+{
+"w": "P",
+"en": "Yes, until five. There's a guided tour in English at two.",
+"de": "Ja, bis fünf. Um zwei gibt es eine Führung auf Englisch."
+},
+{
+"w": "S",
+"en": "Great. My ship leaves at six. Is that enough time?",
+"de": "Prima. Mein Schiff legt um sechs ab. Reicht die Zeit?"
+},
+{
+"w": "P",
+"en": "Yes, but take the bus back by half past four to be safe.",
+"de": "Ja, aber nehmen Sie sicherheitshalber spätestens um halb fünf den Bus zurück."
+},
+{
+"w": "S",
+"en": "Thank you so much for your help.",
+"de": "Vielen Dank für Ihre Hilfe."
+}
+],
+"woerter": [
+{
+"en": "How do I get to …?",
+"de": "Wie komme ich zu …?"
+},
+{
+"en": "the old town",
+"de": "die Altstadt"
+},
+{
+"en": "along the harbour",
+"de": "am Hafen entlang"
+},
+{
+"en": "every twenty minutes",
+"de": "alle zwanzig Minuten"
+},
+{
+"en": "a return ticket",
+"de": "eine Hin- und Rückfahrkarte"
+},
+{
+"en": "a guided tour",
+"de": "eine Führung"
+},
+{
+"en": "to be safe",
+"de": "sicherheitshalber"
+},
+{
+"en": "Is that enough time?",
+"de": "Reicht die Zeit?"
+}
+],
+"kann": [
+"Ich kann nach dem Weg und dem Bus fragen.",
+"Ich kann nach Öffnungszeiten und Führungen fragen.",
+"Ich kann meine Zeit bis zur Abfahrt planen."
+]
+},
+"z07": {
+"szene": "Du bist auf einem Markt und möchtest Obst und ein Mitbringsel kaufen.",
+"dialog": [
+{
+"w": "S",
+"en": "Hello! How much are the oranges?",
+"de": "Hallo! Was kosten die Orangen?"
+},
+{
+"w": "P",
+"en": "Two euros a kilo.",
+"de": "Zwei Euro das Kilo."
+},
+{
+"w": "S",
+"en": "Could I have half a kilo, please?",
+"de": "Könnte ich ein halbes Kilo haben?"
+},
+{
+"w": "P",
+"en": "Here you are. Anything else?",
+"de": "Bitte schön. Sonst noch etwas?"
+},
+{
+"w": "S",
+"en": "Yes, I'm looking for a present for my friend. How much is this scarf?",
+"de": "Ja, ich suche ein Geschenk für meine Freundin. Was kostet dieser Schal?"
+},
+{
+"w": "P",
+"en": "That one is thirty euros. It's pure silk.",
+"de": "Der kostet dreißig Euro. Das ist reine Seide."
+},
+{
+"w": "S",
+"en": "It's lovely, but that's a bit expensive. Do you have it in blue?",
+"de": "Er ist schön, aber etwas teuer. Haben Sie ihn in Blau?"
+},
+{
+"w": "P",
+"en": "Yes, here. For you, twenty-five.",
+"de": "Ja, hier. Für Sie fünfundzwanzig."
+},
+{
+"w": "S",
+"en": "Could you do it for twenty?",
+"de": "Ginge es für zwanzig?"
+},
+{
+"w": "P",
+"en": "Twenty-two, and that's my best price.",
+"de": "Zweiundzwanzig, und das ist mein bester Preis."
+},
+{
+"w": "S",
+"en": "OK, it's a deal. Thank you!",
+"de": "Okay, abgemacht. Danke!"
+}
+],
+"woerter": [
+{
+"en": "How much are …?",
+"de": "Was kosten …?"
+},
+{
+"en": "half a kilo",
+"de": "ein halbes Kilo"
+},
+{
+"en": "Anything else?",
+"de": "Sonst noch etwas?"
+},
+{
+"en": "a present",
+"de": "ein Geschenk"
+},
+{
+"en": "a bit expensive",
+"de": "etwas teuer"
+},
+{
+"en": "Do you have it in blue?",
+"de": "Haben Sie es in Blau?"
+},
+{
+"en": "Could you do it for …?",
+"de": "Ginge es für …?"
+},
+{
+"en": "It's a deal.",
+"de": "Abgemacht."
+}
+],
+"kann": [
+"Ich kann nach Preisen und Mengen fragen.",
+"Ich kann nach einer anderen Farbe oder Größe fragen.",
+"Ich kann freundlich handeln."
+]
+},
+"z08": {
+"szene": "Am Nachmittag sitzt du an Deck. Ein freundliches Paar aus Kanada setzt sich an deinen Tisch.",
+"dialog": [
+{
+"w": "P",
+"en": "Hi! Do you mind if we sit here?",
+"de": "Hallo! Stört es Sie, wenn wir uns hierher setzen?"
+},
+{
+"w": "S",
+"en": "Not at all, please sit down.",
+"de": "Überhaupt nicht, bitte setzen Sie sich."
+},
+{
+"w": "P",
+"en": "Thanks. I'm Linda, and this is my husband, Mike. We're from Toronto.",
+"de": "Danke. Ich bin Linda, und das ist mein Mann Mike. Wir sind aus Toronto."
+},
+{
+"w": "S",
+"en": "Nice to meet you. I'm Sabine, from Germany.",
+"de": "Schön, Sie kennenzulernen. Ich bin Sabine, aus Deutschland."
+},
+{
+"w": "P",
+"en": "Oh, lovely! Which part of Germany?",
+"de": "Oh, schön! Aus welchem Teil Deutschlands?"
+},
+{
+"w": "S",
+"en": "From Bavaria, in the south. Have you been to Germany?",
+"de": "Aus Bayern, im Süden. Waren Sie schon einmal in Deutschland?"
+},
+{
+"w": "P",
+"en": "Yes, we went to Munich years ago. We loved it.",
+"de": "Ja, wir waren vor Jahren in München. Es hat uns sehr gefallen."
+},
+{
+"w": "S",
+"en": "Is this your first cruise?",
+"de": "Ist das Ihre erste Kreuzfahrt?"
+},
+{
+"w": "P",
+"en": "No, our third. What about you?",
+"de": "Nein, unsere dritte. Und Sie?"
+},
+{
+"w": "S",
+"en": "It's my second. I really enjoy the sea days.",
+"de": "Meine zweite. Ich genieße die Seetage sehr."
+},
+{
+"w": "P",
+"en": "Us too! Are you going on the excursion tomorrow?",
+"de": "Wir auch! Machen Sie morgen den Ausflug mit?"
+},
+{
+"w": "S",
+"en": "I'm not sure yet. What would you recommend?",
+"de": "Ich bin noch unsicher. Was würden Sie empfehlen?"
+}
+],
+"woerter": [
+{
+"en": "Do you mind if we sit here?",
+"de": "Stört es, wenn wir uns hierher setzen?"
+},
+{
+"en": "Not at all.",
+"de": "Überhaupt nicht."
+},
+{
+"en": "Nice to meet you.",
+"de": "Schön, Sie kennenzulernen."
+},
+{
+"en": "Which part of …?",
+"de": "Aus welchem Teil von …?"
+},
+{
+"en": "Have you been to …?",
+"de": "Waren Sie schon einmal in …?"
+},
+{
+"en": "What about you?",
+"de": "Und Sie?"
+},
+{
+"en": "a sea day",
+"de": "ein Seetag"
+},
+{
+"en": "What would you recommend?",
+"de": "Was würden Sie empfehlen?"
+}
+],
+"kann": [
+"Ich kann mich vorstellen und sagen, woher ich komme.",
+"Ich kann Fragen zurückgeben und ein Gespräch am Laufen halten.",
+"Ich kann nach Empfehlungen fragen."
+]
+},
+"z20": {
+"szene": "Abends an der Bar im Hotel. Neben dir sitzt eine Frau aus England. Ihr kommt ins Gespräch.",
+"dialog": [
+{
+"w": "P",
+"en": "Hello! Are you on holiday here too?",
+"de": "Hallo! Sind Sie auch im Urlaub hier?"
+},
+{
+"w": "S",
+"en": "Yes, I arrived on Saturday. And you?",
+"de": "Ja, ich bin am Samstag angekommen. Und Sie?"
+},
+{
+"w": "P",
+"en": "We came on Monday. I'm Helen, by the way.",
+"de": "Wir sind am Montag gekommen. Ich bin übrigens Helen."
+},
+{
+"w": "S",
+"en": "I'm Sabine. Where are you from, Helen?",
+"de": "Ich bin Sabine. Woher kommen Sie, Helen?"
+},
+{
+"w": "P",
+"en": "From Bristol, in the south-west of England. Do you have family?",
+"de": "Aus Bristol, im Südwesten Englands. Haben Sie Familie?"
+},
+{
+"w": "S",
+"en": "Yes, I have a son. He's a teacher. Do you have children?",
+"de": "Ja, ich habe einen Sohn. Er ist Lehrer. Haben Sie Kinder?"
+},
+{
+"w": "P",
+"en": "Two daughters and three grandchildren! Can I get you a drink?",
+"de": "Zwei Töchter und drei Enkelkinder! Darf ich Ihnen etwas zu trinken holen?"
+},
+{
+"w": "S",
+"en": "That's very kind. A glass of white wine, please.",
+"de": "Das ist sehr nett. Ein Glas Weißwein, bitte."
+},
+{
+"w": "P",
+"en": "Cheers! So, what do you like doing at home?",
+"de": "Prost! Und was machen Sie zu Hause gern?"
+},
+{
+"w": "S",
+"en": "I love walking and reading. And I'm learning English!",
+"de": "Ich gehe gern wandern und lese gern. Und ich lerne Englisch!"
+},
+{
+"w": "P",
+"en": "Well, your English is very good.",
+"de": "Also, Ihr Englisch ist sehr gut."
+},
+{
+"w": "S",
+"en": "Thank you, that's kind of you. The next round is on me.",
+"de": "Danke, das ist nett von Ihnen. Die nächste Runde geht auf mich."
+}
+],
+"woerter": [
+{
+"en": "Are you on holiday here too?",
+"de": "Sind Sie auch im Urlaub hier?"
+},
+{
+"en": "by the way",
+"de": "übrigens"
+},
+{
+"en": "Where are you from?",
+"de": "Woher kommen Sie?"
+},
+{
+"en": "Do you have children?",
+"de": "Haben Sie Kinder?"
+},
+{
+"en": "grandchildren",
+"de": "Enkelkinder"
+},
+{
+"en": "Can I get you a drink?",
+"de": "Darf ich Ihnen etwas zu trinken holen?"
+},
+{
+"en": "Cheers!",
+"de": "Prost! / Danke! (britisch)"
+},
+{
+"en": "What do you like doing?",
+"de": "Was machen Sie gern?"
+},
+{
+"en": "The next round is on me.",
+"de": "Die nächste Runde geht auf mich."
+}
+],
+"kann": [
+"Ich kann mit Fremden ins Gespräch kommen.",
+"Ich kann über Familie und Hobbys sprechen.",
+"Ich kann ein Getränk annehmen und eine Runde ausgeben."
+]
+},
+"z05": {
+"szene": "Du rufst in einem Restaurant an und gehst am Abend dort essen.",
+"dialog": [
+{
+"w": "S",
+"en": "Good evening. Do you have a table for two at eight?",
+"de": "Guten Abend. Haben Sie einen Tisch für zwei um acht?"
+},
+{
+"w": "P",
+"en": "Yes, we do. Inside or on the terrace?",
+"de": "Ja. Drinnen oder auf der Terrasse?"
+},
+{
+"w": "S",
+"en": "On the terrace, please.",
+"de": "Auf der Terrasse, bitte."
+},
+{
+"w": "P",
+"en": "Here's the menu. Can I get you something to drink?",
+"de": "Hier ist die Karte. Darf ich Ihnen etwas zu trinken bringen?"
+},
+{
+"w": "S",
+"en": "A bottle of still water, please. What's the fish of the day?",
+"de": "Eine Flasche stilles Wasser, bitte. Was ist der Fisch des Tages?"
+},
+{
+"w": "P",
+"en": "Grilled sea bass with potatoes and salad.",
+"de": "Gegrillter Wolfsbarsch mit Kartoffeln und Salat."
+},
+{
+"w": "S",
+"en": "Does it contain nuts? I'm allergic to nuts.",
+"de": "Sind Nüsse darin? Ich bin allergisch gegen Nüsse."
+},
+{
+"w": "P",
+"en": "No, it doesn't. I'll tell the chef, just to be sure.",
+"de": "Nein. Ich sage es zur Sicherheit dem Koch."
+},
+{
+"w": "S",
+"en": "Thank you. Then I'll have the sea bass, please.",
+"de": "Danke. Dann nehme ich den Wolfsbarsch, bitte."
+},
+{
+"w": "P",
+"en": "How was everything?",
+"de": "Wie war alles?"
+},
+{
+"w": "S",
+"en": "Delicious, thank you. Could we have the bill, please?",
+"de": "Köstlich, danke. Könnten wir bitte die Rechnung haben?"
+},
+{
+"w": "P",
+"en": "Of course. Service isn't included.",
+"de": "Natürlich. Der Service ist nicht inbegriffen."
+}
+],
+"woerter": [
+{
+"en": "a table for two",
+"de": "ein Tisch für zwei"
+},
+{
+"en": "inside or on the terrace",
+"de": "drinnen oder auf der Terrasse"
+},
+{
+"en": "still water",
+"de": "stilles Wasser"
+},
+{
+"en": "sparkling water",
+"de": "Wasser mit Kohlensäure"
+},
+{
+"en": "the fish of the day",
+"de": "der Fisch des Tages"
+},
+{
+"en": "I'm allergic to …",
+"de": "Ich bin allergisch gegen …"
+},
+{
+"en": "I'll have …",
+"de": "Ich nehme …"
+},
+{
+"en": "Service isn't included.",
+"de": "Der Service ist nicht inbegriffen."
+}
+],
+"kann": [
+"Ich kann einen Tisch reservieren.",
+"Ich kann nach Gerichten und Zutaten fragen.",
+"Ich kann eine Allergie erklären und bezahlen."
+]
+},
+"z09": {
+"szene": "Du hast seit gestern Halsschmerzen und gehst in eine Apotheke.",
+"dialog": [
+{
+"w": "P",
+"en": "Hello, how can I help you?",
+"de": "Hallo, wie kann ich Ihnen helfen?"
+},
+{
+"w": "S",
+"en": "Hello. I have a sore throat and a bit of a cough.",
+"de": "Hallo. Ich habe Halsschmerzen und ein bisschen Husten."
+},
+{
+"w": "P",
+"en": "How long have you had it?",
+"de": "Seit wann haben Sie das?"
+},
+{
+"w": "S",
+"en": "Since yesterday morning.",
+"de": "Seit gestern Morgen."
+},
+{
+"w": "P",
+"en": "Do you have a temperature?",
+"de": "Haben Sie Fieber?"
+},
+{
+"w": "S",
+"en": "No, I don't think so. But I feel tired.",
+"de": "Nein, ich glaube nicht. Aber ich bin müde."
+},
+{
+"w": "P",
+"en": "Are you taking any other medicine?",
+"de": "Nehmen Sie noch andere Medikamente?"
+},
+{
+"w": "S",
+"en": "Only something for my blood pressure.",
+"de": "Nur etwas für meinen Blutdruck."
+},
+{
+"w": "P",
+"en": "Then these lozenges are fine. Take one every three hours.",
+"de": "Dann sind diese Lutschtabletten in Ordnung. Nehmen Sie alle drei Stunden eine."
+},
+{
+"w": "S",
+"en": "How many can I take in a day?",
+"de": "Wie viele darf ich am Tag nehmen?"
+},
+{
+"w": "P",
+"en": "No more than eight. If it isn't better in three days, please see a doctor.",
+"de": "Nicht mehr als acht. Wenn es in drei Tagen nicht besser ist, gehen Sie bitte zum Arzt."
+},
+{
+"w": "S",
+"en": "Thank you. Where is the nearest doctor?",
+"de": "Danke. Wo ist der nächste Arzt?"
+}
+],
+"woerter": [
+{
+"en": "a sore throat",
+"de": "Halsschmerzen"
+},
+{
+"en": "a cough",
+"de": "Husten"
+},
+{
+"en": "a temperature",
+"de": "Fieber"
+},
+{
+"en": "How long have you had it?",
+"de": "Seit wann haben Sie das?"
+},
+{
+"en": "since yesterday",
+"de": "seit gestern"
+},
+{
+"en": "medicine",
+"de": "Medikament"
+},
+{
+"en": "every three hours",
+"de": "alle drei Stunden"
+},
+{
+"en": "see a doctor",
+"de": "zum Arzt gehen"
+}
+],
+"kann": [
+"Ich kann beschreiben, was mir fehlt.",
+"Ich kann sagen, seit wann ich Beschwerden habe.",
+"Ich kann Anweisungen zur Einnahme verstehen."
+]
+},
+"z15": {
+"szene": "Du hast im Restaurant Nudeln bestellt. Das Essen kommt, aber es stimmt etwas nicht.",
+"dialog": [
+{
+"w": "S",
+"en": "Excuse me, I'm sorry, but this isn't what I ordered.",
+"de": "Entschuldigung, aber das habe ich nicht bestellt."
+},
+{
+"w": "P",
+"en": "Oh, I'm so sorry. What did you order?",
+"de": "Oh, das tut mir sehr leid. Was hatten Sie bestellt?"
+},
+{
+"w": "S",
+"en": "I ordered the pasta with vegetables, not with chicken.",
+"de": "Ich hatte die Nudeln mit Gemüse bestellt, nicht mit Hähnchen."
+},
+{
+"w": "P",
+"en": "You're right. I'll bring you the right one straight away.",
+"de": "Sie haben recht. Ich bringe Ihnen sofort das richtige."
+},
+{
+"w": "P",
+"en": "Here you are. Again, I do apologise.",
+"de": "Bitte schön. Noch einmal, ich entschuldige mich."
+},
+{
+"w": "S",
+"en": "Thank you. Actually, it's a bit cold.",
+"de": "Danke. Allerdings ist es etwas kalt."
+},
+{
+"w": "P",
+"en": "I'm very sorry. I'll ask the kitchen to make a fresh one.",
+"de": "Das tut mir sehr leid. Ich lasse die Küche ein frisches machen."
+},
+{
+"w": "S",
+"en": "That's kind, but we're in a bit of a hurry.",
+"de": "Das ist nett, aber wir haben es etwas eilig."
+},
+{
+"w": "P",
+"en": "I understand. The meal is on the house, of course.",
+"de": "Ich verstehe. Das Essen geht natürlich aufs Haus."
+},
+{
+"w": "S",
+"en": "Oh, thank you. That's very nice of you.",
+"de": "Oh, danke. Das ist sehr nett von Ihnen."
+}
+],
+"woerter": [
+{
+"en": "This isn't what I ordered.",
+"de": "Das habe ich nicht bestellt."
+},
+{
+"en": "I ordered …",
+"de": "Ich habe … bestellt."
+},
+{
+"en": "straight away",
+"de": "sofort"
+},
+{
+"en": "I do apologise.",
+"de": "Ich entschuldige mich."
+},
+{
+"en": "Actually, …",
+"de": "Allerdings … / Eigentlich …"
+},
+{
+"en": "a bit cold",
+"de": "etwas kalt"
+},
+{
+"en": "We're in a bit of a hurry.",
+"de": "Wir haben es etwas eilig."
+},
+{
+"en": "It's on the house.",
+"de": "Es geht aufs Haus."
+}
+],
+"kann": [
+"Ich kann höflich sagen, dass etwas nicht stimmt.",
+"Ich kann um Ersatz bitten.",
+"Ich kann freundlich bleiben, auch wenn ich mich ärgere."
+]
+},
+"z10": {
+"szene": "Am Gepäckband kommt dein Koffer nicht. Du gehst zum Schalter für Gepäckermittlung.",
+"dialog": [
+{
+"w": "S",
+"en": "Hello, my suitcase hasn't arrived.",
+"de": "Hallo, mein Koffer ist nicht angekommen."
+},
+{
+"w": "P",
+"en": "I'm sorry to hear that. Which flight were you on?",
+"de": "Das tut mir leid. Mit welchem Flug sind Sie gekommen?"
+},
+{
+"w": "S",
+"en": "The flight from Munich, LH 1756.",
+"de": "Mit dem Flug aus München, LH 1756."
+},
+{
+"w": "P",
+"en": "Can I see your baggage tag, please?",
+"de": "Darf ich bitte Ihren Gepäckabschnitt sehen?"
+},
+{
+"w": "S",
+"en": "Here it is. It's on the back of my boarding pass.",
+"de": "Hier. Er klebt hinten auf meiner Bordkarte."
+},
+{
+"w": "P",
+"en": "Thank you. Can you describe the suitcase?",
+"de": "Danke. Können Sie den Koffer beschreiben?"
+},
+{
+"w": "S",
+"en": "It's a large dark blue suitcase with four wheels and a red ribbon.",
+"de": "Ein großer dunkelblauer Koffer mit vier Rollen und einem roten Band."
+},
+{
+"w": "P",
+"en": "It's probably still in Munich. It should arrive on the next flight this evening.",
+"de": "Er ist wahrscheinlich noch in München. Er sollte heute Abend mit dem nächsten Flug kommen."
+},
+{
+"w": "S",
+"en": "Can you deliver it to my hotel?",
+"de": "Können Sie ihn in mein Hotel liefern?"
+},
+{
+"w": "P",
+"en": "Yes. Please write the address of your hotel here.",
+"de": "Ja. Schreiben Sie bitte hier die Adresse Ihres Hotels hin."
+},
+{
+"w": "S",
+"en": "And can I buy a few things I need? Will you pay for them?",
+"de": "Und darf ich ein paar nötige Dinge kaufen? Zahlen Sie das?"
+},
+{
+"w": "P",
+"en": "Yes, keep the receipts and send them to us with this reference number.",
+"de": "Ja, heben Sie die Belege auf und schicken Sie sie uns mit dieser Vorgangsnummer."
+}
+],
+"woerter": [
+{
+"en": "My suitcase hasn't arrived.",
+"de": "Mein Koffer ist nicht angekommen."
+},
+{
+"en": "the baggage tag",
+"de": "der Gepäckabschnitt"
+},
+{
+"en": "Can you describe …?",
+"de": "Können Sie … beschreiben?"
+},
+{
+"en": "dark blue",
+"de": "dunkelblau"
+},
+{
+"en": "wheels",
+"de": "Rollen, Räder"
+},
+{
+"en": "deliver",
+"de": "liefern"
+},
+{
+"en": "the receipt",
+"de": "der Beleg, die Quittung"
+},
+{
+"en": "the reference number",
+"de": "die Vorgangsnummer"
+}
+],
+"kann": [
+"Ich kann einen verlorenen Koffer melden.",
+"Ich kann meinen Koffer beschreiben.",
+"Ich kann nach Lieferung und Kosten fragen."
+]
+},
+"z13": {
+"szene": "Auf der Anzeigetafel steht bei deinem Flug „cancelled“. Du gehst zum Schalter der Fluggesellschaft.",
+"dialog": [
+{
+"w": "S",
+"en": "Excuse me, my flight to Munich has been cancelled. What should I do?",
+"de": "Entschuldigung, mein Flug nach München wurde gestrichen. Was soll ich tun?"
+},
+{
+"w": "P",
+"en": "I'm very sorry. Can I have your booking reference?",
+"de": "Das tut mir sehr leid. Kann ich Ihre Buchungsnummer haben?"
+},
+{
+"w": "S",
+"en": "Yes, it's K-L-7-4-Q-P.",
+"de": "Ja, sie lautet K-L-7-4-Q-P."
+},
+{
+"w": "P",
+"en": "Thank you. The next flight with free seats leaves tomorrow at nine.",
+"de": "Danke. Der nächste Flug mit freien Plätzen geht morgen um neun."
+},
+{
+"w": "S",
+"en": "Is there nothing earlier? Maybe with a different airline?",
+"de": "Gibt es nichts früher? Vielleicht mit einer anderen Fluggesellschaft?"
+},
+{
+"w": "P",
+"en": "Let me check. No, I'm afraid tomorrow morning is the earliest.",
+"de": "Ich schaue nach. Nein, leider ist morgen früh das Früheste."
+},
+{
+"w": "S",
+"en": "Where will I sleep tonight?",
+"de": "Wo schlafe ich heute Nacht?"
+},
+{
+"w": "P",
+"en": "We'll book you a hotel near the airport. Here's a voucher for dinner, too.",
+"de": "Wir buchen Ihnen ein Hotel am Flughafen. Hier ist auch ein Gutschein fürs Abendessen."
+},
+{
+"w": "S",
+"en": "Thank you. Can I get compensation as well?",
+"de": "Danke. Bekomme ich auch eine Entschädigung?"
+},
+{
+"w": "P",
+"en": "You can apply online. The details are on this leaflet.",
+"de": "Sie können das online beantragen. Die Infos stehen auf diesem Faltblatt."
+},
+{
+"w": "S",
+"en": "Could you write down the new flight number for me, please?",
+"de": "Könnten Sie mir bitte die neue Flugnummer aufschreiben?"
+}
+],
+"woerter": [
+{
+"en": "cancelled",
+"de": "gestrichen, abgesagt"
+},
+{
+"en": "the booking reference",
+"de": "die Buchungsnummer"
+},
+{
+"en": "free seats",
+"de": "freie Plätze"
+},
+{
+"en": "I'm afraid …",
+"de": "Leider …"
+},
+{
+"en": "a different airline",
+"de": "eine andere Fluggesellschaft"
+},
+{
+"en": "a voucher",
+"de": "ein Gutschein"
+},
+{
+"en": "compensation",
+"de": "Entschädigung"
+},
+{
+"en": "Could you write it down, please?",
+"de": "Könnten Sie es bitte aufschreiben?"
+}
+],
+"kann": [
+"Ich kann nach einem gestrichenen Flug fragen, was ich tun soll.",
+"Ich kann nach Hotel und Gutschein fragen.",
+"Ich kann mir wichtige Angaben aufschreiben lassen."
+]
+},
+"z14": {
+"szene": "In deinem Hotelzimmer funktioniert die Klimaanlage nicht und das Wasser bleibt kalt. Du rufst die Rezeption an.",
+"dialog": [
+{
+"w": "P",
+"en": "Reception, good evening. How can I help?",
+"de": "Rezeption, guten Abend. Wie kann ich helfen?"
+},
+{
+"w": "S",
+"en": "Hello, this is room 308. I'm afraid the air conditioning isn't working.",
+"de": "Hallo, hier ist Zimmer 308. Leider funktioniert die Klimaanlage nicht."
+},
+{
+"w": "P",
+"en": "I'm sorry. Have you tried the remote control on the wall?",
+"de": "Das tut mir leid. Haben Sie die Fernbedienung an der Wand probiert?"
+},
+{
+"w": "S",
+"en": "Yes, I have. Nothing happens. And there's no hot water in the shower.",
+"de": "Ja, habe ich. Es passiert nichts. Und in der Dusche gibt es kein warmes Wasser."
+},
+{
+"w": "P",
+"en": "I'll send someone from maintenance right away.",
+"de": "Ich schicke sofort jemanden vom Hausmeisterdienst."
+},
+{
+"w": "S",
+"en": "Thank you. How long will it take?",
+"de": "Danke. Wie lange wird es dauern?"
+},
+{
+"w": "P",
+"en": "About twenty minutes.",
+"de": "Ungefähr zwanzig Minuten."
+},
+{
+"w": "S",
+"en": "And if they can't fix it tonight, could I change rooms?",
+"de": "Und wenn sie es heute Abend nicht reparieren können, könnte ich das Zimmer wechseln?"
+},
+{
+"w": "P",
+"en": "Of course. We'll find you another room if necessary.",
+"de": "Natürlich. Wir finden Ihnen notfalls ein anderes Zimmer."
+},
+{
+"w": "S",
+"en": "That would be great. Thank you for your help.",
+"de": "Das wäre toll. Danke für Ihre Hilfe."
+}
+],
+"woerter": [
+{
+"en": "I'm afraid … isn't working.",
+"de": "Leider funktioniert … nicht."
+},
+{
+"en": "the air conditioning",
+"de": "die Klimaanlage"
+},
+{
+"en": "the remote control",
+"de": "die Fernbedienung"
+},
+{
+"en": "Nothing happens.",
+"de": "Es passiert nichts."
+},
+{
+"en": "hot water",
+"de": "warmes Wasser"
+},
+{
+"en": "How long will it take?",
+"de": "Wie lange dauert es?"
+},
+{
+"en": "fix",
+"de": "reparieren"
+},
+{
+"en": "change rooms",
+"de": "das Zimmer wechseln"
+}
+],
+"kann": [
+"Ich kann ein Problem im Zimmer beschreiben.",
+"Ich kann fragen, wie lange es dauert.",
+"Ich kann höflich, aber bestimmt eine Lösung verlangen."
+]
+},
+"z16": {
+"szene": "Im Supermarkt wird deine Karte an der Kasse abgelehnt.",
+"dialog": [
+{
+"w": "P",
+"en": "I'm sorry, your card has been declined.",
+"de": "Tut mir leid, Ihre Karte wurde abgelehnt."
+},
+{
+"w": "S",
+"en": "Oh dear. Could you try again, please?",
+"de": "Ach je. Könnten Sie es bitte noch einmal versuchen?"
+},
+{
+"w": "P",
+"en": "Sure. Please insert your card this time and enter your PIN.",
+"de": "Klar. Stecken Sie die Karte diesmal bitte ein und geben Sie Ihre PIN ein."
+},
+{
+"w": "P",
+"en": "No, it still doesn't work.",
+"de": "Nein, es geht immer noch nicht."
+},
+{
+"w": "S",
+"en": "Can I pay with a different card?",
+"de": "Kann ich mit einer anderen Karte zahlen?"
+},
+{
+"w": "P",
+"en": "Yes, of course.",
+"de": "Ja, natürlich."
+},
+{
+"w": "P",
+"en": "That one's fine. Thank you.",
+"de": "Die geht. Danke."
+},
+{
+"w": "S",
+"en": "Thank you. Is there a cash machine near here?",
+"de": "Danke. Gibt es hier in der Nähe einen Geldautomaten?"
+},
+{
+"w": "P",
+"en": "Yes, there's one outside the bank on the corner.",
+"de": "Ja, an der Bank an der Ecke ist einer."
+},
+{
+"w": "S",
+"en": "Does it charge a fee?",
+"de": "Kostet das eine Gebühr?"
+},
+{
+"w": "P",
+"en": "I'm not sure. It shows the fee on the screen before you take the money.",
+"de": "Ich weiß nicht genau. Die Gebühr wird auf dem Bildschirm angezeigt, bevor Sie das Geld nehmen."
+}
+],
+"woerter": [
+{
+"en": "Your card has been declined.",
+"de": "Ihre Karte wurde abgelehnt."
+},
+{
+"en": "Could you try again?",
+"de": "Könnten Sie es noch einmal versuchen?"
+},
+{
+"en": "insert your card",
+"de": "die Karte einstecken"
+},
+{
+"en": "enter your PIN",
+"de": "die PIN eingeben"
+},
+{
+"en": "a different card",
+"de": "eine andere Karte"
+},
+{
+"en": "a cash machine",
+"de": "ein Geldautomat (britisch)"
+},
+{
+"en": "a fee",
+"de": "eine Gebühr"
+},
+{
+"en": "the screen",
+"de": "der Bildschirm"
+}
+],
+"kann": [
+"Ich kann reagieren, wenn meine Karte nicht geht.",
+"Ich kann nach einem Geldautomaten fragen.",
+"Ich kann nach Gebühren fragen."
+]
+},
+"z17": {
+"szene": "Du hast dich in einer fremden Stadt verlaufen und möchtest zurück zum Hafen.",
+"dialog": [
+{
+"w": "S",
+"en": "Excuse me, I think I'm lost. Could you help me?",
+"de": "Entschuldigung, ich glaube, ich habe mich verlaufen. Können Sie mir helfen?"
+},
+{
+"w": "P",
+"en": "Of course. Where do you want to go?",
+"de": "Natürlich. Wohin möchten Sie?"
+},
+{
+"w": "S",
+"en": "To the cruise terminal. Is it far?",
+"de": "Zum Kreuzfahrtterminal. Ist es weit?"
+},
+{
+"w": "P",
+"en": "It's about thirty minutes on foot. Go straight on, then turn left at the church.",
+"de": "Zu Fuß etwa dreißig Minuten. Gehen Sie geradeaus, dann bei der Kirche links."
+},
+{
+"w": "S",
+"en": "Sorry, could you say that again more slowly?",
+"de": "Entschuldigung, könnten Sie das noch einmal langsamer sagen?"
+},
+{
+"w": "P",
+"en": "Straight on. Left at the church. Then follow the signs to the port.",
+"de": "Geradeaus. Bei der Kirche links. Dann den Schildern zum Hafen folgen."
+},
+{
+"w": "S",
+"en": "Thank you. Maybe I should take a taxi. Where can I find one?",
+"de": "Danke. Vielleicht nehme ich lieber ein Taxi. Wo finde ich eins?"
+},
+{
+"w": "P",
+"en": "There's a taxi rank in the square.",
+"de": "Auf dem Platz ist ein Taxistand."
+},
+{
+"w": "S",
+"en": "To the cruise terminal, please. How much will it be?",
+"de": "Zum Kreuzfahrtterminal, bitte. Wie viel wird es kosten? (zum Taxifahrer)"
+},
+{
+"w": "P",
+"en": "About fifteen euros.",
+"de": "Etwa fünfzehn Euro."
+},
+{
+"w": "S",
+"en": "OK. Could you use the meter, please?",
+"de": "Okay. Könnten Sie bitte das Taxameter einschalten?"
+}
+],
+"woerter": [
+{
+"en": "I think I'm lost.",
+"de": "Ich glaube, ich habe mich verlaufen."
+},
+{
+"en": "Is it far?",
+"de": "Ist es weit?"
+},
+{
+"en": "on foot",
+"de": "zu Fuß"
+},
+{
+"en": "go straight on",
+"de": "geradeaus gehen"
+},
+{
+"en": "turn left",
+"de": "links abbiegen"
+},
+{
+"en": "more slowly",
+"de": "langsamer"
+},
+{
+"en": "a taxi rank",
+"de": "ein Taxistand"
+},
+{
+"en": "the meter",
+"de": "das Taxameter"
+}
+],
+"kann": [
+"Ich kann sagen, dass ich mich verlaufen habe.",
+"Ich kann eine Wegbeschreibung verstehen und nachfragen.",
+"Ich kann ein Taxi nehmen und den Preis klären."
+]
+},
+"z18": {
+"szene": "Du kommst zu spät zum Hafen. Das Schiff ist noch da, aber die Gangway ist schon zu.",
+"dialog": [
+{
+"w": "S",
+"en": "Excuse me, please help me! That's my ship, and I'm a passenger.",
+"de": "Entschuldigung, bitte helfen Sie mir! Das ist mein Schiff, und ich bin Passagierin."
+},
+{
+"w": "P",
+"en": "Calm down, madam. What's your name and cabin number?",
+"de": "Beruhigen Sie sich. Wie ist Ihr Name und Ihre Kabinennummer?"
+},
+{
+"w": "S",
+"en": "Sabine Meier, cabin 7215. Here's my cruise card.",
+"de": "Sabine Meier, Kabine 7215. Hier ist meine Bordkarte."
+},
+{
+"w": "P",
+"en": "Thank you. I'll call the ship's agent now.",
+"de": "Danke. Ich rufe jetzt den Hafenagenten des Schiffes an."
+},
+{
+"w": "S",
+"en": "Is it too late to get on board?",
+"de": "Ist es zu spät, um an Bord zu gehen?"
+},
+{
+"w": "P",
+"en": "I'm afraid the ship is leaving. But the agent will help you get to the next port.",
+"de": "Leider legt das Schiff ab. Aber der Agent hilft Ihnen, zum nächsten Hafen zu kommen."
+},
+{
+"w": "S",
+"en": "Where is the next port?",
+"de": "Wo ist der nächste Hafen?"
+},
+{
+"w": "P",
+"en": "In Naples, tomorrow morning. You can go by train.",
+"de": "In Neapel, morgen früh. Sie können mit dem Zug fahren."
+},
+{
+"w": "S",
+"en": "Who will pay for the train and the hotel?",
+"de": "Wer bezahlt den Zug und das Hotel?"
+},
+{
+"w": "P",
+"en": "I'm afraid you'll have to pay. Your travel insurance may help.",
+"de": "Leider müssen Sie selbst zahlen. Vielleicht hilft Ihre Reiseversicherung."
+},
+{
+"w": "S",
+"en": "Could you please tell the ship that I'm coming to Naples?",
+"de": "Könnten Sie bitte dem Schiff Bescheid sagen, dass ich nach Neapel komme?"
+}
+],
+"woerter": [
+{
+"en": "Please help me!",
+"de": "Bitte helfen Sie mir!"
+},
+{
+"en": "a passenger",
+"de": "ein Passagier, eine Passagierin"
+},
+{
+"en": "Calm down.",
+"de": "Beruhigen Sie sich."
+},
+{
+"en": "Is it too late?",
+"de": "Ist es zu spät?"
+},
+{
+"en": "get on board",
+"de": "an Bord gehen"
+},
+{
+"en": "the next port",
+"de": "der nächste Hafen"
+},
+{
+"en": "travel insurance",
+"de": "Reiseversicherung"
+},
+{
+"en": "Could you tell … that …?",
+"de": "Könnten Sie … Bescheid sagen, dass …?"
+}
+],
+"kann": [
+"Ich kann in einer dringenden Lage um Hilfe bitten.",
+"Ich kann wichtige Angaben (Name, Kabine) machen.",
+"Ich kann fragen, wie es weitergeht und wer zahlt."
+]
+},
+"z19": {
+"szene": "Deine Handtasche ist weg. Du gehst zur Polizei, um einen Bericht für die Versicherung zu bekommen.",
+"dialog": [
+{
+"w": "P",
+"en": "Good afternoon. What can I do for you?",
+"de": "Guten Tag. Was kann ich für Sie tun?"
+},
+{
+"w": "S",
+"en": "I'd like to report a theft. My handbag has been stolen.",
+"de": "Ich möchte einen Diebstahl anzeigen. Meine Handtasche wurde gestohlen."
+},
+{
+"w": "P",
+"en": "I'm sorry. When and where did it happen?",
+"de": "Das tut mir leid. Wann und wo ist es passiert?"
+},
+{
+"w": "S",
+"en": "About an hour ago, in a café near the market.",
+"de": "Vor etwa einer Stunde, in einem Café beim Markt."
+},
+{
+"w": "P",
+"en": "What was in the bag?",
+"de": "Was war in der Tasche?"
+},
+{
+"w": "S",
+"en": "My purse, my phone and my sunglasses. Luckily my passport is in the hotel safe.",
+"de": "Mein Geldbeutel, mein Handy und meine Sonnenbrille. Zum Glück ist mein Pass im Hotelsafe."
+},
+{
+"w": "P",
+"en": "Can you describe the bag?",
+"de": "Können Sie die Tasche beschreiben?"
+},
+{
+"w": "S",
+"en": "It's a small brown leather bag.",
+"de": "Eine kleine braune Ledertasche."
+},
+{
+"w": "P",
+"en": "Please fill in this form. You'll get a copy of the report for your insurance.",
+"de": "Bitte füllen Sie dieses Formular aus. Sie bekommen eine Kopie des Berichts für Ihre Versicherung."
+},
+{
+"w": "S",
+"en": "Thank you. I also need to block my bank cards. Can I use a phone?",
+"de": "Danke. Ich muss auch meine Bankkarten sperren. Kann ich ein Telefon benutzen?"
+},
+{
+"w": "P",
+"en": "Of course, you can use ours.",
+"de": "Natürlich, Sie können unseres benutzen."
+}
+],
+"woerter": [
+{
+"en": "I'd like to report a theft.",
+"de": "Ich möchte einen Diebstahl anzeigen."
+},
+{
+"en": "… has been stolen.",
+"de": "… wurde gestohlen."
+},
+{
+"en": "When and where did it happen?",
+"de": "Wann und wo ist es passiert?"
+},
+{
+"en": "my purse",
+"de": "mein Geldbeutel"
+},
+{
+"en": "luckily",
+"de": "zum Glück"
+},
+{
+"en": "leather",
+"de": "Leder"
+},
+{
+"en": "fill in a form",
+"de": "ein Formular ausfüllen"
+},
+{
+"en": "block my cards",
+"de": "meine Karten sperren"
+}
+],
+"kann": [
+"Ich kann einen Diebstahl melden.",
+"Ich kann beschreiben, was passiert ist und was fehlt.",
+"Ich kann um einen Bericht für die Versicherung bitten."
+]
+},
+"z11": {
+"szene": "Du rufst ein kleines Hotel an, um für deine nächste Reise ein Zimmer und einen Transfer zu buchen.",
+"dialog": [
+{
+"w": "P",
+"en": "Hotel Bella Vista, good morning.",
+"de": "Hotel Bella Vista, guten Morgen."
+},
+{
+"w": "S",
+"en": "Good morning. I'd like to book a room from the fifth to the twelfth of May.",
+"de": "Guten Morgen. Ich möchte ein Zimmer vom fünften bis zum zwölften Mai buchen."
+},
+{
+"w": "P",
+"en": "For how many people?",
+"de": "Für wie viele Personen?"
+},
+{
+"w": "S",
+"en": "Just for me. A single room, please, if possible with a balcony.",
+"de": "Nur für mich. Ein Einzelzimmer, wenn möglich mit Balkon."
+},
+{
+"w": "P",
+"en": "We have one with a balcony for ninety euros a night, including breakfast.",
+"de": "Wir haben eines mit Balkon für neunzig Euro pro Nacht, mit Frühstück."
+},
+{
+"w": "S",
+"en": "That sounds good. Do you also offer an airport transfer?",
+"de": "Das klingt gut. Bieten Sie auch einen Flughafentransfer an?"
+},
+{
+"w": "P",
+"en": "Yes, it's thirty euros each way. What time does your flight land?",
+"de": "Ja, dreißig Euro pro Strecke. Wann landet Ihr Flug?"
+},
+{
+"w": "S",
+"en": "At quarter past three in the afternoon.",
+"de": "Um Viertel nach drei am Nachmittag."
+},
+{
+"w": "P",
+"en": "Fine. Could you give me your email address?",
+"de": "Gut. Könnten Sie mir Ihre E-Mail-Adresse geben?"
+},
+{
+"w": "S",
+"en": "Yes. Could you send me a confirmation, please?",
+"de": "Ja. Könnten Sie mir bitte eine Bestätigung schicken?"
+},
+{
+"w": "P",
+"en": "Of course. Is there anything else?",
+"de": "Natürlich. Sonst noch etwas?"
+},
+{
+"w": "S",
+"en": "Can I cancel for free?",
+"de": "Kann ich kostenlos stornieren?"
+},
+{
+"w": "P",
+"en": "Yes, up to seven days before you arrive.",
+"de": "Ja, bis sieben Tage vor der Anreise."
+}
+],
+"woerter": [
+{
+"en": "I'd like to book …",
+"de": "Ich möchte … buchen."
+},
+{
+"en": "from the fifth to the twelfth of May",
+"de": "vom fünften bis zum zwölften Mai"
+},
+{
+"en": "a single room",
+"de": "ein Einzelzimmer"
+},
+{
+"en": "including breakfast",
+"de": "mit Frühstück"
+},
+{
+"en": "an airport transfer",
+"de": "ein Flughafentransfer"
+},
+{
+"en": "each way",
+"de": "pro Strecke"
+},
+{
+"en": "a confirmation",
+"de": "eine Bestätigung"
+},
+{
+"en": "cancel for free",
+"de": "kostenlos stornieren"
+}
+],
+"kann": [
+"Ich kann ein Zimmer telefonisch buchen.",
+"Ich kann Daten und Uhrzeiten nennen.",
+"Ich kann nach Transfer, Bestätigung und Storno fragen."
+]
+},
+"z12": {
+"szene": "Du bist zurück zu Hause. Deine englische Freundin Jane ruft an und fragt nach deiner Reise.",
+"dialog": [
+{
+"w": "P",
+"en": "Hi Sabine! You're back! How was your trip?",
+"de": "Hallo Sabine! Du bist zurück! Wie war deine Reise?"
+},
+{
+"w": "S",
+"en": "It was wonderful, thank you. The weather was perfect.",
+"de": "Wunderbar, danke. Das Wetter war perfekt."
+},
+{
+"w": "P",
+"en": "Where did you go?",
+"de": "Wo warst du?"
+},
+{
+"w": "S",
+"en": "We went to Greece. We visited Athens and three islands.",
+"de": "Wir waren in Griechenland. Wir haben Athen und drei Inseln besucht."
+},
+{
+"w": "P",
+"en": "What was the best part?",
+"de": "Was war das Schönste?"
+},
+{
+"w": "S",
+"en": "I loved Santorini. The sunset was amazing.",
+"de": "Santorini hat mir sehr gefallen. Der Sonnenuntergang war fantastisch."
+},
+{
+"w": "P",
+"en": "Did anything go wrong?",
+"de": "Ist etwas schiefgegangen?"
+},
+{
+"w": "S",
+"en": "Well, my suitcase arrived a day late, but it was fine in the end.",
+"de": "Na ja, mein Koffer kam einen Tag zu spät, aber am Ende war alles gut."
+},
+{
+"w": "P",
+"en": "And where do you want to go next?",
+"de": "Und wohin möchtest du als Nächstes?"
+},
+{
+"w": "S",
+"en": "I'd love to see Scotland. If I have time, I'll go next summer.",
+"de": "Ich würde gern Schottland sehen. Wenn ich Zeit habe, fahre ich nächsten Sommer."
+},
+{
+"w": "P",
+"en": "That's a great idea. You'll love it.",
+"de": "Das ist eine tolle Idee. Es wird dir gefallen."
+},
+{
+"w": "S",
+"en": "I hope so! Maybe you could come with me.",
+"de": "Das hoffe ich! Vielleicht könntest du mitkommen."
+}
+],
+"woerter": [
+{
+"en": "How was your trip?",
+"de": "Wie war deine Reise?"
+},
+{
+"en": "We went to …",
+"de": "Wir waren in … / Wir sind nach … gefahren."
+},
+{
+"en": "the best part",
+"de": "das Schönste"
+},
+{
+"en": "amazing",
+"de": "fantastisch, toll"
+},
+{
+"en": "Did anything go wrong?",
+"de": "Ist etwas schiefgegangen?"
+},
+{
+"en": "in the end",
+"de": "am Ende"
+},
+{
+"en": "I'd love to see …",
+"de": "Ich würde gern … sehen."
+},
+{
+"en": "If I have time, I'll …",
+"de": "Wenn ich Zeit habe, werde ich …"
+}
+],
+"kann": [
+"Ich kann von einer Reise in der Vergangenheit erzählen.",
+"Ich kann sagen, was mir am besten gefallen hat.",
+"Ich kann Wünsche und Pläne mit „I'd love to“ und „If …“ äußern."
+]
+}
+}
+}
