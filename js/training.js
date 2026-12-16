@@ -20,10 +20,13 @@ App.lernzeit = sek => {
 };
 
 async function planen(kurz) {
+  try { await App.grundWeiter(); } catch (e) {}
   const alle = await App.alleKarten();
   const faellig = alle.filter(k => App.kk.faellig(App.kk.zustand(k.id)));
-  const neu = alle.filter(k => !App.kk.zustand(k.id));
-  const maxGesamt = kurz ? 8 : 22, maxNeu = kurz ? 2 : 6;
+  const heutige = new Set(App.S.grund.heute || []);
+  const neu = alle.filter(k => !App.kk.zustand(k.id)).sort((a, b) => heutige.has(b.id) - heutige.has(a.id));
+  const pro = App.S.grund.pro || 8;
+  const maxGesamt = kurz ? 8 : Math.max(22, pro + 14), maxNeu = kurz ? Math.ceil(pro / 2) : pro;
   const wdh = App.mischen(faellig).slice(0, maxGesamt);
   wdh.push(...neu.slice(0, Math.max(0, Math.min(maxNeu, maxGesamt - wdh.length))));
   // Zu wenig fällig? Dann Wörter auffrischen, die sie schon kennt

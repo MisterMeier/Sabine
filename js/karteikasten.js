@@ -29,9 +29,26 @@ App.themenGestartet = async () => {
   if (!Object.keys(App.S.themen).length) { ['hoeflich', 'cafe'].forEach(i => App.S.themen[i] = true); App.speichern(); }
   return themen.filter(t => App.S.themen[t.id]);
 };
+App.grundwortschatz = async () => (await App.daten('grundwortschatz')).woerter;
+
+// Jeden Trainingstag kommen ein paar neue Wörter aus dem Grundwortschatz dazu
+App.grundWeiter = async () => {
+  const g = App.S.grund, heute = App.todayISO();
+  const w = await App.grundwortschatz();
+  if (g.datum !== heute) {
+    const von = Math.min(g.pos, w.length);
+    g.pos = Math.min(w.length, von + g.pro);
+    g.heute = w.slice(von, g.pos).map(x => x.id);
+    g.datum = heute;
+    App.speichern();
+  }
+  return g;
+};
+
 App.alleKarten = async () => {
   let karten = [];
   try { karten = (await App.themenGestartet()).flatMap(t => t.woerter); } catch (e) {}
+  try { karten = karten.concat((await App.grundwortschatz()).slice(0, App.S.grund.pos)); } catch (e) {}
   const eigene = App.S.eigene.map(w => ({ id: 'e-' + w.id, en: w.en, de: w.de, eigen: true }));
   return [...karten, ...eigene];
 };

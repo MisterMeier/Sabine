@@ -21,14 +21,30 @@ App.zeigeThema = async (el, id) => {
       App.knopf('▶ Anhören', () => App.sprich(x.en), 'zweit')))));
 };
 
+async function grundKachel() {
+  let w = [];
+  try { w = await App.grundwortschatz(); } catch (e) { return null; }
+  const g = App.S.grund, sicher = w.slice(0, g.pos).filter(x => { const c = App.kk.zustand(x.id); return c && c.f >= 2; }).length;
+  const wahl = h('div', { class: 'reihe' }, [4, 6, 8, 10, 12].map(n =>
+    h('button', { class: 'knopf zweit', type: 'button', 'aria-pressed': String(g.pro === n), onclick: () => { g.pro = n; App.speichern(); location.reload(); } }, String(n))));
+  return h('div', { class: 'kachel' },
+    h('h2', null, 'Dein Grundwortschatz'),
+    h('p', null, `${w.length} Wörter von A2 bis B2, nach Wichtigkeit sortiert. Jeden Übungstag kommen neue Wörter dazu, bis du alle kennst.`),
+    h('p', { class: 'status' }, `${g.pos} gestartet · ${sicher} schon sicher · noch ${w.length - g.pos} offen`),
+    h('p', null, h('b', null, 'Neue Wörter pro Tag:')), wahl,
+    h('p', { class: 'leise klein' }, 'Tipp: 8 am Tag sind etwa 240 im Monat. Wenn es zu viel wird, nimm weniger.'));
+}
+
 App.zeigeWoerter = async el => {
   const { themen } = await App.daten('wortschatz');
   const en = h('input', { type: 'text', id: 'w-en', lang: 'en', autocapitalize: 'none', placeholder: 'z. B. sunscreen' });
   const de = h('input', { type: 'text', id: 'w-de', placeholder: 'z. B. Sonnencreme' });
   const liste = App.S.eigene.slice().reverse();
 
+  const gk = await grundKachel();
   el.replaceChildren(
     App.tipp('Hier ist dein Wortschatz. Wähle Themen für dein Training. Eigene Wörter schreibst du weiter unten auf.'),
+    gk,
     h('h2', null, 'Wortschatz nach Themen'),
     h('div', { class: 'gitter themen' }, themen.map(t => {
       const an = !!App.S.themen[t.id];
