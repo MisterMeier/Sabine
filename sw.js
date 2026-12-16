@@ -1,8 +1,8 @@
 // Offline: zuerst aus dem Netz (damit Updates sofort da sind, Grenze 6 Sekunden), sonst aus dem Zwischenspeicher.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.14.0';
+const VERSION = 'sabine-0.15.0';
 const DATEIEN = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/spiele.css', 'js/spiele-motor.js', 'js/spiele.js', 'daten/unregelmaessige-verben.txt', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',
   'js/reise.js', 'js/karte.js', 'js/lesen.js', 'js/pakete.js', 'js/reisen.js', 'js/lektion.js', 'js/korrektur.js', 'js/situation.js', 'js/weiterbauen.js', 'js/grammatik.js', 'js/woerter.js', 'js/mehr.js', 'js/start.js',
   'daten/ziele.json', 'daten/lesen.json', 'daten/grundwortschatz.json', 'daten/videos.json', 'daten/lektionen.json', 'daten/laender-info.json', 'daten/lexikon.json', 'daten/situationen.json', 'daten/rechtschreibung.json', 'daten/wortschatz.json', 'daten/grammatik.json', 'daten/welt.json', 'daten/flughaefen.json', 'daten/vorab.json',

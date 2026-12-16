@@ -1,0 +1,91 @@
+/* Sabine-Spiele – Oberfläche im Milchglas-Stil. Nutzt die Variablen aus tokens.css; ohne tokens.css gelten die Ersatzwerte hinten (var(--x, Ersatz)). */
+.sg{--p:var(--c-primary,#3d4bf0);--p2:var(--c-primary-2,#6a3df0);--ink:var(--c-ink,#161c3a);--ink2:var(--c-ink-2,#4a5178);--ink3:var(--c-ink-3,#8a90b2);
+  --ok:var(--c-ok,#1f9a63);--oks:var(--c-ok-soft,#ddf5e9);--hint:var(--c-hint,#e9a20f);--hints:var(--c-hint-soft,#fdf1d4);--soft:var(--c-primary-soft,#e6e8fd);
+  --ease:var(--ease-spring,cubic-bezier(.34,1.56,.64,1));--out:var(--ease-out,cubic-bezier(.2,.8,.2,1));
+  font-family:var(--f-body,"Nunito",ui-rounded,system-ui,-apple-system,sans-serif);color:var(--ink);max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.sg *{box-sizing:border-box}
+.sg-top{display:flex;align-items:center;gap:12px}
+.sg-top h2{font-family:var(--f-display,"Baloo 2",ui-rounded,system-ui,sans-serif);font-size:30px;line-height:1;margin:0;flex:1}
+.sg-chip{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:var(--soft);color:var(--p);font-weight:800;font-size:15px}
+.sg-card{background:var(--glass,rgba(255,255,255,.62));backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid var(--glass-line,rgba(255,255,255,.85));
+  border-radius:28px;box-shadow:var(--sh-glass,inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(30,40,110,.05),0 14px 34px rgba(40,50,130,.10));padding:24px;display:flex;flex-direction:column;gap:16px;align-items:center;text-align:center}
+.sg-q{font-family:var(--f-display,"Baloo 2",ui-rounded,system-ui,sans-serif);font-size:30px;line-height:1.15;overflow-wrap:anywhere;hyphens:auto}
+.sg-sub{font-size:15px;color:var(--ink2);font-weight:700}
+.sg button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;min-height:44px;color:inherit;-webkit-tap-highlight-color:transparent;transition:transform .22s var(--ease),box-shadow .22s var(--out),background .22s var(--out)}
+.sg button:active{transform:scale(.96)}
+.sg button:disabled{opacity:.45;pointer-events:none}
+.sg button:focus-visible,.sg input:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.sg-btn{padding:12px 24px;border-radius:999px;font-weight:800;background:#fff;color:var(--p);box-shadow:var(--sh-glass,0 8px 20px rgba(40,50,130,.12))}
+.sg-btn.main{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:var(--sh-hero,0 14px 30px rgba(61,75,240,.35))}
+.sg-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.sg-say{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;display:grid;place-items:center;box-shadow:var(--sh-hero,0 14px 30px rgba(61,75,240,.35))}
+.sg-say svg{width:30px;height:30px}
+/* Memory */
+.sg-mem{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;width:100%}
+.sg-mc{aspect-ratio:4/3;border-radius:20px;background:linear-gradient(135deg,var(--p),var(--p2));color:transparent;font-weight:800;font-size:17px;padding:6px;display:grid;place-items:center;box-shadow:var(--sh-glass,0 8px 20px rgba(40,50,130,.12));overflow-wrap:anywhere;hyphens:auto}
+.sg-mc.up{background:#fff;color:var(--ink);animation:sg-flip .42s var(--ease)}
+.sg-mc.done{background:var(--oks);color:var(--ok);animation:sg-pop .5s var(--ease)}
+.sg-mc.up.en{border:2px solid var(--p)}
+@keyframes sg-flip{0%{transform:rotateY(90deg) scale(.9)}100%{transform:none}}
+@keyframes sg-pop{0%{transform:scale(1)}40%{transform:scale(1.1)}100%{transform:scale(1)}}
+/* Wort-Werkstatt / Satzbau: Felder + Steine */
+.sg-word{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-family:var(--f-display,"Baloo 2",ui-rounded,system-ui,sans-serif);font-size:34px;font-weight:800}
+.sg-word b{min-width:28px;text-align:center}
+.sg-gap{display:inline-block;min-width:34px;height:46px;border-bottom:4px solid var(--ink3);border-radius:8px 8px 0 0;line-height:46px}
+.sg-gap.cur{border-color:var(--p);background:var(--soft)}
+.sg-gap.in{border-color:var(--ok);color:var(--ok);animation:sg-pop .4s var(--ease)}
+.sg-tiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.sg-t{min-width:52px;padding:8px 14px;border-radius:16px;background:#fff;font-weight:800;font-size:22px;box-shadow:var(--sh-glass,0 8px 20px rgba(40,50,130,.12));animation:sg-up .4s var(--ease) both;animation-delay:calc(var(--i,0)*40ms)}
+.sg-t.u{visibility:hidden}
+.sg-t.no{animation:sg-shake .4s var(--out);background:var(--hints)}
+@keyframes sg-up{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes sg-shake{0%,100%{transform:none}20%{transform:translateX(-7px)}45%{transform:translateX(6px)}70%{transform:translateX(-3px)}}
+.sg-line{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-content:flex-start;width:100%;min-height:72px;padding:12px;border-radius:20px;background:rgba(255,255,255,.6);border:2px dashed var(--ink3)}
+.sg-line.ok{border:2px solid var(--ok);background:var(--oks)}
+.sg-line.no{border-color:var(--hint);background:var(--hints)}
+.sg-t.s{font-size:19px;min-width:0}
+/* Hör-Treffer */
+.sg-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.sg-o{padding:16px;border-radius:20px;background:#fff;font-weight:800;font-size:19px;box-shadow:var(--sh-glass,0 8px 20px rgba(40,50,130,.12));overflow-wrap:anywhere;hyphens:auto;animation:sg-up .4s var(--ease) both;animation-delay:calc(var(--i,0)*40ms)}
+.sg-o.ok{background:var(--oks);color:var(--ok)}
+.sg-o.no{background:var(--hints);color:#7a5200}
+/* Verben */
+.sg-in{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.sg-in label{display:flex;flex-direction:column;gap:6px;text-align:left;font-size:13px;font-weight:800;color:var(--ink3)}
+.sg-in input{font:inherit;font-size:22px;font-weight:800;padding:12px 16px;border-radius:16px;border:2px solid transparent;background:#fff;color:var(--ink);box-shadow:var(--sh-glass,0 8px 20px rgba(40,50,130,.12));min-height:52px;width:100%}
+.sg-in input.ok{border-color:var(--ok);background:var(--oks)}
+.sg-in input.no{border-color:var(--hint);background:var(--hints)}
+/* Rückmeldung + Ergebnis */
+.sg-fb{min-height:26px;font-weight:800;color:var(--ink2)}
+.sg-fb.ok{color:var(--ok)}.sg-fb.no{color:#7a5200}
+.sg-big{font-family:var(--f-display,"Baloo 2",ui-rounded,system-ui,sans-serif);font-weight:800;font-size:72px;line-height:.9}
+.sg-list{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left}
+.sg-list div{padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.7);font-weight:700}
+.sg-bar{width:100%;height:8px;border-radius:99px;background:var(--soft);overflow:hidden}.sg-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--p2));border-radius:99px;transition:width .5s var(--out)}
+@media (max-width:600px){.sg-mem{grid-template-columns:repeat(3,1fr)}.sg-opts,.sg-in{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.sg *{animation:none!important;transition:none!important}}
+
+/* ---- Anpassung an die Bedienregeln der App (Größen, Farben aus app.css) ---- */
+.sg{--c-primary:var(--haupt);--c-primary-2:var(--haupt-2);--c-primary-soft:var(--haupt-hell);--c-ink:var(--text);--c-ink-2:var(--leise);--c-ink-3:var(--leise);
+  --c-ok:var(--gut);--c-ok-soft:var(--gut-hell);--c-hint:var(--fast);--c-hint-soft:var(--fast-hell);--glass:var(--glas);--glass-line:var(--glas-linie);
+  --sh-glass:var(--sch-glas);--sh-hero:var(--sch-held);--f-display:var(--anzeige);--f-body:var(--text-schrift);--ease-spring:var(--feder);--ease-out:var(--weich);
+  font-size:calc(1.375rem*var(--z));max-width:860px}
+.sg-top h2{font-size:calc(2rem*var(--z))}
+.sg-chip,.sg-sub{font-size:1em;color:var(--leise)}
+.sg-q{font-size:calc(2rem*var(--z))}
+.sg button{min-height:60px}
+.sg-btn{font-size:1em;padding:14px 28px}
+.sg-mc{font-size:1em;min-height:84px}
+.sg-t{font-size:1em;min-height:60px;min-width:60px}
+.sg-o{font-size:1em;min-height:60px}
+.sg-in input{font-size:1em;min-height:60px}
+.sg-in label{font-size:1em}
+.sg-say{width:72px;height:72px}
+@media (max-width:640px){.sg-mem{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){.sg *{animation:none!important;transition:none!important}}
+.sg .sg-mc{color:#fff}
+.sg .sg-mc.up{color:var(--text)}
+.sg .sg-mc.done{color:var(--gut)}
+.sg .sg-say{color:#fff}
+.sg .sg-btn.main{color:#fff}
+.sg .sg-btn{color:var(--haupt)}

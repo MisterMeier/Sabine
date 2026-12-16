@@ -15,6 +15,7 @@ const ROUTEN = {
   'karte/neu': { titel: 'Eintragen', zurueck: 'karte', zeige: el => App.zeigeKarteNeu(el) },
   grammatik: { titel: 'So funktioniert’s', zeige: el => App.zeigeGrammatik(el) },
   lesen: { titel: 'The Travel Times', zeige: el => App.zeigeLesen(el) },
+  spiele: { titel: 'Spiele', zeige: el => App.zeigeSpiele(el) },
   woerter: { titel: 'Mein Vokabelheft', zeige: el => App.zeigeWoerter(el) },
   mehr: { titel: 'Mehr', zeige: el => App.zeigeMehr(el) }
 };
@@ -59,7 +60,7 @@ async function startseite(el) {
     weiter = zl.find(z => App.lektionStatus(z.id) === 'begonnen') || zl.find(z => z.fertig && App.lektionStatus(z.id) !== 'fertig');
   } catch (e) {}
   const geschafft = Object.values(App.S.lektionen || {}).filter(x => x.fertig).length;
-  const kurz = [['lesen', 'Lesen', 'Texte mit Übersetzung per Tippen'], ['grammatik', 'Grammatik', 'Kurz erklärt, mit Übungen'], ['woerter', 'Vokabelheft', 'Deine Wörter und Themen'], ['karte', 'Weltkarte', 'Reisen, Kalender, Reisepass']];
+  const kurz = [['lesen', 'Lesen', 'Texte mit Übersetzung per Tippen'], ['grammatik', 'Grammatik', 'Kurz erklärt, mit Übungen'], ['woerter', 'Vokabelheft', 'Deine Wörter und Themen'], ['spiele', 'Spiele', 'Memory, Hör-Treffer und mehr'], ['karte', 'Weltkarte', 'Reisen, Kalender, Reisepass']];
 
   el.replaceChildren(
     erinnerung,
@@ -102,7 +103,7 @@ async function zeigen() {
   App.leise();
     document.getElementById('dialog').hidden = true;
   const pfad = (location.hash || '#start').slice(1);
-  const r = ROUTEN[pfad] || (pfad.startsWith('lektion/') ? { titel: 'Sabines Reise', zurueck: 'reise', nav: 'reise', zeige: el => App.zeigeLektion(el, pfad.slice(8)) } : pfad.startsWith('karte/land/') ? { titel: 'Länder-Info', zurueck: 'karte/pass', nav: 'karte', zeige: el => App.zeigeLand(el, pfad.slice(10)) } : pfad.startsWith('grammatik/') ? { titel: 'So funktioniert’s', zurueck: 'grammatik', zeige: el => App.zeigeGrammatikThema(el, pfad.slice(10)) } : pfad.startsWith('woerter/') ? { titel: 'Vokabelheft', zurueck: 'woerter', zeige: el => App.zeigeThema(el, pfad.slice(8)) } : pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
+  const r = ROUTEN[pfad] || (pfad.startsWith('lektion/') ? { titel: 'Sabines Reise', zurueck: 'reise', nav: 'reise', zeige: el => App.zeigeLektion(el, pfad.slice(8)) } : pfad.startsWith('karte/land/') ? { titel: 'Länder-Info', zurueck: 'karte/pass', nav: 'karte', zeige: el => App.zeigeLand(el, pfad.slice(10)) } : pfad.startsWith('grammatik/') ? { titel: 'So funktioniert’s', zurueck: 'grammatik', zeige: el => App.zeigeGrammatikThema(el, pfad.slice(10)) } : pfad.startsWith('spiele/') ? { titel: 'Spiele', zurueck: 'spiele', zeige: el => App.zeigeSpiel(el, pfad.slice(7)) } : pfad.startsWith('woerter/') ? { titel: 'Vokabelheft', zurueck: 'woerter', zeige: el => App.zeigeThema(el, pfad.slice(8)) } : pfad.startsWith('lesen/') ? { titel: 'The Travel Times', zurueck: 'lesen', zeige: el => App.zeigeArtikel(el, pfad.slice(6)) } : ROUTEN.start);
   titel.textContent = typeof r.titel === 'function' ? r.titel() : r.titel;
   document.title = titel.textContent + ' · Englisch auf Reisen';
   zurueckZiel = r.zurueck || null;
