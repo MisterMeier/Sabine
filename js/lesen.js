@@ -4,8 +4,10 @@
 const h = App.h;
 
 // Videotipps (nur eigene Pakete): Link öffnet YouTube, Fragen bleiben in der App. Nichts wird eingebettet.
-const videos = () => App.pakete.alle().filter(p => p.typ === 'video').flatMap(p => p.inhalt.videos);
+let EIGENE_VIDEOS = [];
+const videos = () => EIGENE_VIDEOS.concat(App.pakete.alle().filter(p => p.typ === 'video').flatMap(p => p.inhalt.videos));
 const videoKachel = v => {
+  v.fragen = v.fragen || [];
   const fragen = h('div', { class: 'stapel' });
   const zeigen = () => fragen.replaceChildren(...v.fragen.map((f, i) => {
     const rueck = h('p', { class: 'leise' });
@@ -14,12 +16,14 @@ const videoKachel = v => {
   }));
   return h('div', { class: 'kachel' }, h('span', { class: 'niveau' }, v.niveau), h('h3', null, v.titel),
     h('p', { class: 'leise klein' }, [v.kanal, v.warum].filter(Boolean).join(' · ')),
+    v.aufgabe ? h('p', null, h('b', null, 'Aufgabe: '), v.aufgabe) : null,
     h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: v.url, target: '_blank', rel: 'noopener noreferrer' }, 'Video auf YouTube öffnen'),
       v.fragen.length ? App.knopf('Fragen dazu', zeigen) : null), fragen);
 };
 
 App.zeigeLesen = async el => {
   const { artikel } = await App.daten('lesen');
+  try { EIGENE_VIDEOS = (await App.daten('videos')).videos; } catch (e) { EIGENE_VIDEOS = []; }
   el.replaceChildren(
     App.tipp('Lies in Ruhe. Du darfst jedes Wort nachschauen und dir den Text vorlesen lassen. Danach gibt es drei kurze Fragen.'),
     h('div', { class: 'gitter' }, artikel.map(a => {
@@ -30,7 +34,7 @@ App.zeigeLesen = async el => {
         h('p', { class: 'leise klein', lang: 'en' }, a.fakt),
         h('span', { class: 'status' }, punkte != null ? `Gelesen · ${punkte} von 3 Fragen richtig` : 'Jetzt lesen'));
     })),
-    videos().length ? [h('h2', { style: 'margin-top:32px' }, 'Videotipps'), videos().map(videoKachel)] : null);
+    videos().length ? [h('h2', { style: 'margin-top:32px' }, 'Videos zum Üben (Aussprache und mehr)'), h('p', { class: 'leise' }, 'Die Videos öffnen sich auf YouTube. Dafür brauchst du Internet.'), videos().map(videoKachel)] : null);
 };
 
 // ---- Tippen auf ein Wort: deutsche Übersetzung ----

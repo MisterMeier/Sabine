@@ -1,0 +1,52 @@
+{
+ "videos": [
+  {
+   "titel": "The Sounds of English (Playlist)",
+   "kanal": "BBC Learning English",
+   "url": "https://www.youtube.com/playlist?list=PLD6B222E02447DC07",
+   "niveau": "A2",
+   "warum": "Jeder Laut des britischen Englisch in einem kurzen Video, mit Mundbild.",
+   "aufgabe": "Such dir ein Video zu einem Laut aus, der dir schwerfällt (zum Beispiel „th“). Sprich danach drei Wörter laut nach."
+  },
+  {
+   "titel": "British English Pronunciation",
+   "kanal": "English with Lucy",
+   "url": "https://www.youtube.com/@EnglishwithLucy",
+   "niveau": "B1",
+   "warum": "Klare britische Aussprache und die häufigsten Stolperwörter.",
+   "aufgabe": "Such auf dem Kanal nach „British English Pronunciation“. Schau ein Video und schreib dir drei Wörter auf, die du anders gesagt hast."
+  },
+  {
+   "titel": "Pronunciation with Emma",
+   "kanal": "Pronunciation with Emma",
+   "url": "https://www.youtube.com/@Pronunciationwithemma",
+   "niveau": "B1",
+   "warum": "Eine britische Aussprachetrainerin, nur Aussprache und Betonung.",
+   "aufgabe": "Schau ein kurzes Video und sprich die Beispielsätze mit."
+  },
+  {
+   "titel": "Aussprache und Betonung",
+   "kanal": "ETJ English",
+   "url": "https://www.youtube.com/@ETJEnglish",
+   "niveau": "B1",
+   "warum": "Kurze Videos (etwa zehn Minuten) zu britischer Aussprache, Wortschatz und Grammatik.",
+   "aufgabe": "Such ein Video zu einem Thema aus deiner letzten Lektion."
+  },
+  {
+   "titel": "Amerikanische Aussprache",
+   "kanal": "Rachel's English",
+   "url": "https://www.youtube.com/results?search_query=Rachel%27s+English+American+pronunciation",
+   "niveau": "B1",
+   "warum": "Gut, wenn du Amerikanern zuhören willst (zum Beispiel in den USA oder auf Kreuzfahrten).",
+   "aufgabe": "Hör dir ein Video an und achte darauf, wie sich Amerikanisch von Britisch unterscheidet."
+  },
+  {
+   "titel": "Learning English: Alltag und Reisen",
+   "kanal": "BBC Learning English",
+   "url": "https://www.youtube.com/results?search_query=BBC+Learning+English+travel",
+   "niveau": "A2",
+   "warum": "Kurze Alltagsgespräche zu Reisen, Hotel und Restaurant.",
+   "aufgabe": "Hör ein Gespräch zweimal an. Sag danach: Worum ging es?"
+  }
+ ]
+}

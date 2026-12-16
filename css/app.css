@@ -461,3 +461,27 @@ p, .text-en { hyphens: auto; -webkit-hyphens: auto; }
 .kann-liste li { padding: 12px 0 12px 44px; position: relative; border-bottom: 1px solid var(--rand); }
 .kann-liste li::before { content: '✓'; position: absolute; left: 6px; top: 10px; width: 28px; height: 28px; border-radius: 50%; background: var(--gut); color: #fff; display: grid; place-items: center; font-weight: 800; }
 @media (max-width: 640px) { .dz { max-width: 95%; } }
+
+/* Startseite neu */
+.held { border-radius: 32px; background-size: cover; background-position: center; margin-bottom: 24px; overflow: hidden; box-shadow: var(--sch-hoch, 0 14px 40px rgba(7,63,72,.2)); }
+.held-text { padding: 56px 32px 32px; background: linear-gradient(90deg, rgba(4,38,46,.92) 0%, rgba(4,38,46,.78) 55%, rgba(4,38,46,.25) 100%); color: #fff; min-height: 320px; display: flex; flex-direction: column; justify-content: flex-end; }
+.held-text h2 { color: #fff; font-size: 2.2em; margin: 4px 0 6px; }
+.held-text p { color: #fff; margin: 0 0 16px; }
+.held-klein { font-weight: 800; }
+.held .knopf.zweit { background: #fff; }
+.held .knopf.haupt { background: #fff; color: var(--haupt-dunkel); border-color: #fff; }
+.start-reihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 20px; align-items: stretch; }
+.start-reihe .kachel { margin: 0; }
+.weiter-kachel { padding: 0; overflow: hidden; }
+.weiter-kachel > * { margin-left: 24px; margin-right: 24px; }
+.weiter-bild { display: block; height: 150px; background-size: cover; background-position: center; margin: 0 0 14px; }
+.weiter-kachel .fakt-kopf { display: block; font-weight: 800; }
+.weiter-kachel .status { margin-bottom: 20px; }
+.schnell { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.schnell .kachel { margin: 0; }
+@media (max-width: 640px) { .held-text { padding: 40px 20px 22px; min-height: 280px; background: linear-gradient(180deg, rgba(4,38,46,.55), rgba(4,38,46,.92)); } .held-text h2 { font-size: 1.8em; } }
+
+.weiter-kachel > * { margin-left: 0; margin-right: 0; }
+.weiter-kachel .weiter-text { padding: 0 24px 22px; }
+.weiter-kachel .status { margin-bottom: 0; }
+.start-reihe { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

@@ -52,31 +52,44 @@ async function startseite(el) {
       h('a', { class: 'knopf haupt', href: '#mehr/sicherung' }, 'Jetzt sichern'),
       App.knopf('Später', () => { App.S.erinnertAm = App.todayISO(); App.speichern(); startseite(el); }))) : null;
 
+  // Nächste Station auf Sabines Reise: erst angefangene, sonst die erste neue
+  let weiter = null;
+  try {
+    const zl = (await App.daten('ziele')).ziele;
+    weiter = zl.find(z => App.lektionStatus(z.id) === 'begonnen') || zl.find(z => z.fertig && App.lektionStatus(z.id) !== 'fertig');
+  } catch (e) {}
+  const geschafft = Object.values(App.S.lektionen || {}).filter(x => x.fertig).length;
+  const kurz = [['lesen', 'Lesen', 'Texte mit Übersetzung per Tippen'], ['grammatik', 'Grammatik', 'Kurz erklärt, mit Übungen'], ['woerter', 'Vokabelheft', 'Deine Wörter und Themen'], ['karte', 'Weltkarte', 'Reisen, Kalender, Reisepass']];
+
   el.replaceChildren(
     erinnerung,
-    !App.S.tage.length ? App.tipp(h('span', null, 'Schön, dass du da bist! Wenn du magst, lies zuerst ', h('a', { href: '#mehr/anfang' }, 'So fängst du an'), '.')) : null,
-    h('div', { class: 'start-gitter' },
-      h('div', { class: 'start-haupt' },
-        h('a', { class: 'knopf haupt gross', href: '#training' }, 'Heute: 12 Minuten Englisch'),
-        h('a', { class: 'knopf zweit breit', href: '#training/kurz' }, 'Wenig Zeit heute (5 Minuten)'),
-        h('div', { class: 'kachel', style: 'margin-top:24px' },
-          h('h3', null, 'Meine Woche'),
-          h('p', { style: 'margin:0' }, anzahl >= 4 ? `${anzahl} Tage – eine gute Reisewoche!` : `${anzahl} von 4 Tagen`),
-          h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
-            w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))),
-      h('div', null,
+    h('section', { class: 'held', style: 'background-image:url(bilder/start.webp)' },
+      h('div', { class: 'held-text' },
+        h('p', { class: 'held-klein' }, !App.S.tage.length ? 'Schön, dass du da bist!' : anzahl >= 4 ? `${anzahl} Tage in dieser Woche – eine gute Reisewoche!` : `Diese Woche: ${anzahl} von 4 Tagen`),
+        h('h2', null, 'Bereit für heute?'),
+        h('p', null, 'Wörter, Grammatik und eine Situation – etwa zwölf Minuten.'),
+        h('div', { class: 'reihe' },
+          h('a', { class: 'knopf haupt gross', href: '#training' }, 'Heute: 12 Minuten Englisch'),
+          h('a', { class: 'knopf zweit', href: '#training/kurz' }, 'Wenig Zeit (5 Minuten)')))),
+    !App.S.tage.length ? App.tipp(h('span', null, 'Wenn du magst, lies zuerst ', h('a', { href: '#mehr/anfang' }, 'So fängst du an'), '.')) : null,
+    h('div', { class: 'start-reihe' },
+      weiter ? h('a', { class: 'kachel klick weiter-kachel', href: '#lektion/' + weiter.id },
+        h('span', { class: 'weiter-bild', style: `background-image:url(${weiter.bild})`, 'aria-hidden': 'true' }),
+        h('div', { class: 'weiter-text' },
+          h('span', { class: 'fakt-kopf', style: 'color:var(--haupt-dunkel)' }, App.lektionStatus(weiter.id) === 'begonnen' ? 'Da machst du weiter' : 'Als Nächstes auf Sabines Reise'),
+          h('h3', null, weiter.titel), h('p', { class: 'leise', style: 'margin:0' }, weiter.kurz),
+          h('p', { class: 'status', style: 'margin:8px 0 0' }, geschafft ? `${geschafft} Stationen geschafft` : 'Station starten'))) : null,
       await App.reiseKachel(),
       fakt ? h('a', { class: 'kachel klick fakt', href: '#lesen/' + fakt.id },
         h('span', { class: 'fakt-kopf' }, 'Fun fact of the day'),
         h('p', { class: 'fakt-text', lang: 'en' }, fakt.fakt),
-        h('span', { class: 'status' }, 'Den ganzen Artikel lesen')) : null,
-      h('a', { class: 'kachel klick reise-kachel', href: '#reise' },
-        h('span', { class: 'reise-bild', style: 'background-image:url(bilder/start.webp)', 'aria-hidden': 'true' }),
-        h('h3', null, 'Sabines Reise'),
-        h('p', { style: 'margin:0' }, 'Café, Flughafen, Hotel – und was du tust, wenn etwas schiefgeht.'),
-        h('p', { class: 'status', style: 'margin:8px 0 0' }, 'Situation aussuchen')),
-      await App.karteKachel())
-    )
+        h('span', { class: 'status' }, 'Den ganzen Artikel lesen')) : null),
+    h('h2', { style: 'margin-top:12px' }, 'Mehr zum Üben'),
+    h('div', { class: 'schnell' }, kurz.map(([r, t, u]) => h('a', { class: 'kachel klick schnell-kachel', href: '#' + r }, h('h3', null, t), h('p', { class: 'leise', style: 'margin:0' }, u)))),
+    h('h2', { style: 'margin-top:28px' }, 'Meine Woche'),
+    h('div', { class: 'kachel' },
+      h('div', { class: 'woche', 'aria-label': `Diese Woche an ${anzahl} Tagen geübt` },
+        w.map(t => h('div', { class: 'tag' + (t.ja ? ' ja' : '') + (t.heute ? ' heute' : '') }, h('i'), t.name))))
   );
 }
 
