@@ -406,7 +406,7 @@
      "satz": "Is there ___ milk?",
      "optionen": [
       "any",
-      "some",
+      "many",
       "a"
      ],
      "r": 0
@@ -876,7 +876,7 @@
     },
     {
      "en": "What would you do if you lost your passport?",
-     "de": "Was würdest du tun, wenn du deinen Pass verlierst?"
+     "de": "Was würdest du tun, wenn du deinen Pass verlieren würdest?"
     }
    ],
    "fehler": [
@@ -1235,7 +1235,7 @@
      "satz": "Do you have ___ rooms for tonight?",
      "optionen": [
       "any",
-      "some",
+      "a",
       "much"
      ],
      "r": 0
@@ -1600,10 +1600,10 @@
     },
     {
      "typ": "wahl",
-     "satz": "Could you ___ me at the station at six?",
+     "satz": "Could you ___ my sister at the station at six?",
      "optionen": [
       "pick up",
-      "look for",
+      "get on",
       "set off"
      ],
      "r": 0

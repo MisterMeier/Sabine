@@ -1,6 +1,7 @@
-// Offline: zuerst aus dem Netz (damit Updates sofort da sind, Grenze 6 Sekunden), sonst aus dem Zwischenspeicher.
+// Offline zuerst: Alles kommt sofort aus dem Zwischenspeicher, auch bei schlechtem Netz auf dem Schiff.
+// Eine neue VERSION lädt im Hintergrund alles frisch und gilt beim nächsten Öffnen.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.16.0';
+const VERSION = 'sabine-0.17.0';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/spiele.css', 'js/spiele-motor.js', 'js/spiele.js', 'js/klassiker.js', 'daten/unregelmaessige-verben.txt', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',
@@ -11,7 +12,7 @@ const DATEIEN = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(DATEIEN.map(d => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
@@ -23,17 +24,10 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   e.respondWith((async () => {
     const cache = await caches.open(VERSION);
-    try {
-      const netz = await Promise.race([
-        fetch(req),
-        new Promise((_, nein) => setTimeout(() => nein(new Error('zu langsam')), 6000))
-      ]);
-      if (netz && netz.ok) cache.put(req, netz.clone());
-      return netz;
-    } catch (err) {
-      const alt = await cache.match(req, { ignoreSearch: true }) || (req.mode === 'navigate' && await cache.match('index.html'));
-      if (alt) return alt;
-      throw err;
-    }
+    const da = await cache.match(req, { ignoreSearch: true }) || (req.mode === 'navigate' && await cache.match('index.html'));
+    if (da) return da;
+    const netz = await fetch(req);
+    if (netz.ok) e.waitUntil(cache.put(req, netz.clone()));
+    return netz;
   })());
 });

@@ -56,8 +56,9 @@ function next(S){S.i++;S.x=null;S.G.init&&S.i<S.total&&S.G.init(S);paint(S)}
 function miss(S,it){if(!S.wrong.includes(it))S.wrong.push(it)}
 function finish(S){if(S.dead)return;S.done=true;S.first=S.total-S.wrong.length;
   const w=S.wrong.map(it=>`<div>${esc(it.en||it.inf)} – ${esc(it.inf?it.past+' · '+it.pp:it.de)}</div>`).join('');
-  S.el.innerHTML=shell(S,`<div class="sg-card"><div class="sg-big">${S.first}<small style="font-size:30px"> von ${S.total}</small></div>
-  <div class="sg-q">${S.first===S.total?'Alles gleich beim ersten Mal. Wunderbar!':'Geschafft. Das Schwierige siehst du gleich noch einmal.'}</div>
+  const mem=S.game==='memory';
+  S.el.innerHTML=shell(S,`<div class="sg-card">${mem?'':`<div class="sg-big">${S.first}<small style="font-size:30px"> von ${S.total}</small></div>`}
+  <div class="sg-q">${mem?'Alle Paare gefunden. Wunderbar!':S.first===S.total?'Alles gleich beim ersten Mal. Wunderbar!':'Geschafft. Das Schwierige siehst du gleich noch einmal.'}</div>
   ${w?`<div class="sg-list" aria-label="Zum Wiederholen">${w}</div>`:''}
   <div class="sg-row"><button class="sg-btn main" data-sg="again">Nochmal</button><button class="sg-btn" data-sg="close">Fertig</button></div></div>`);
   S.o.onDone&&S.o.onDone({game:S.game,total:S.total,firstTry:S.first,wrong:S.wrong.slice()})}
@@ -76,7 +77,7 @@ GAMES.memory={pick:(a,o)=>pickN(a,o,6),
     if(X.up.length<2){paint(S);return}
     X.tries++;const [a1,b1]=X.up.map(n=>X.c[n]);
     if(a1.k===b1.k&&a1.s!==b1.s){X.done[a1.k]=1;X.up=[];S.i=Object.keys(X.done).length;if(S.i>=S.total){S.i=S.total-1;paint(S);wait(()=>{S.i=S.total;finish(S)},700)}else paint(S);return}
-    miss(S,S.items[a1.k]);miss(S,S.items[b1.k]);X.lock=true;paint(S);
+    X.lock=true;paint(S);
     wait(()=>{if(S.dead)return;X.up=[];X.lock=false;paint(S)},1100)}};
 /* ---------- Wort-Werkstatt ---------- */
 GAMES.werkstatt={pick:(a,o)=>pickN(a.filter(x=>x.en&&x.en.length<=16&&!/[^a-z '\-]/i.test(x.en.split('/')[0])),o,8),

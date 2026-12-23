@@ -13,7 +13,7 @@ const REGELN = [
   [/\b(could|can|would|will|should|must) to\b/i, 'Nach „could“, „can“ und „would“ steht kein „to“.', 'I can help. / I could help.'],
   [/\bi am agree\b/i, 'Im Englischen heißt es nicht „am agree“.', 'I agree.'],
   [/\bi have (\d+|[a-z]+-?[a-z]*) years?\b/i, 'Das Alter sagt man mit „to be“, nicht mit „have“.', 'I am 62 (years old).'],
-  [/\b(he|she|it) (go|have|do|like|live|work|want|need|come|speak|eat|drink|know|think)\b/i, 'Bei he, she, it kommt ein -s ans Verb.', 'He goes. / She likes. / It works.'],
+  [/^(?!.*\b(do|does|did|can|could|will|would|should|must|may|might|let|make|help|see|if)\b).*\b(he|she|it) (go|have|do|like|live|work|want|need|come|speak|eat|drink|know|think)\b/i, 'Bei he, she, it kommt ein -s ans Verb.', 'He goes. / She likes. / It works.'],
   [/\b(i|you|we|they) (goes|has|does|likes|lives|works|wants|needs|comes|speaks)\b/i, 'Bei I, you, we, they bleibt das Verb ohne -s.', 'I go. / We like.'],
   [/\bdo you can\b|\bdo you must\b|\bdo you should\b/i, 'Bei „can“, „must“, „should“ braucht man kein „do“.', 'Can you …?'],
   [/\bmore (better|cheaper|bigger|faster|older|nicer|easier)\b/i, 'Das Wort ist schon die Steigerung.', 'better, cheaper, bigger …'],

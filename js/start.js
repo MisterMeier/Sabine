@@ -111,7 +111,7 @@ async function zeigen() {
   zurueck.hidden = !r.zurueck;
   const nav = r.nav || pfad.split('/')[0];
   document.querySelectorAll('#nav a').forEach(a => {
-    const an = a.dataset.nav === nav || (!ROUTEN[pfad] && a.dataset.nav === 'start');
+    const an = a.dataset.nav === ({ spiele: 'start', klassiker: 'start' }[nav] || nav);
     a.classList.toggle('aktiv', an);
     if (an) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });

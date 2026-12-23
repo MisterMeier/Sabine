@@ -363,7 +363,7 @@
 "absaetze": [
 "A cruise ship is like a small floating town, and your cabin is your home on the water. There are four main types. An inside cabin has no window and is the cheapest. An ocean-view cabin has a window that does not open. A balcony cabin lets you sit outside and watch the sea. Suites are the biggest and the most expensive. The cheapest cabins and the suites are often the first to sell out, so it is wise to book early.",
 "Think about where the cabin is. If you worry about rough water, choose a cabin on a lower deck, close to the middle of the ship. There you will feel the movement least. If you are a light sleeper, avoid cabins near the lifts, the main hall or the night club, because these places can be noisy.",
-"Cabins are small, so most people put their suitcases under the bed. Bring a power strip, because there are often only a few sockets. Leave your iron at home, because many ships do not allow heating appliances. Finally, lock your passport and other valuables in the safe, and take a copy of your passport with you when you go ashore."
+"Cabins are small, so most people put their suitcases under the bed. There are often only a few sockets, so bring a small USB charger with several ports. Many ships do not allow extension leads. Leave your iron at home, because many ships do not allow heating appliances. Finally, lock your passport and other valuables in the safe, and take a copy of your passport with you when you go ashore."
 ],
 "woerter": [
 {
@@ -409,11 +409,11 @@
 "r": 0
 },
 {
-"f": "Why should you bring a power strip?",
+"f": "Why should you bring a USB charger with several ports?",
 "o": [
 "There are often only a few sockets.",
 "The ship has no electricity.",
-"Power strips are free on board.",
+"USB chargers are free on board.",
 "The sockets are outside the cabin."
 ],
 "r": 0
@@ -502,8 +502,8 @@
 "fakt": "Jet lag depends on the time difference, not on the length of the flight.",
 "absaetze": [
 "Jet lag is the tired and confused feeling after you fly across several time zones. Your body clock still shows the time at home, but the sun outside says something different. How bad it is depends on the time difference, not on the length of the flight. Most people find flying east harder than flying west.",
-"You can prepare. If possible, go to bed a little earlier or later for a few days before you leave. On the plane, change your watch to the local time as soon as you sit down. If it will be night when you land, try to sleep on the plane. If you arrive in the evening, stay awake with a film, a book or a cup of coffee.",
-"After you arrive, daylight is your best friend. Go outside on the first day, even if you are tired, and eat your meals at local times. Do not drink a lot of alcohol in the first days. A short walk in the afternoon is better than a long nap. As a rule of thumb, your body needs about one day to adjust for each hour of time difference. The trip home is often harder than the trip out."
+"You can prepare. If possible, go to bed a little earlier or later for a few days before you leave. On the plane, change your watch to the local time as soon as you sit down. If you land in the morning, try to sleep on the plane. If you arrive in the evening, stay awake with a film, a book or a cup of coffee.",
+"After you arrive, daylight is your best friend. Go outside on the first day, even if you are tired, and eat your meals at local times. Do not drink a lot of alcohol in the first days. A short walk in the afternoon is better than a long nap. As a rule of thumb, your body needs about one day to adjust for each hour of time difference. After a holiday in America, the flight home to Europe is often the harder one."
 ],
 "woerter": [
 {
@@ -539,7 +539,7 @@
 "r": 0
 },
 {
-"f": "What does the text recommend if you land at night?",
+"f": "What does the text recommend if you land in the morning?",
 "o": [
 "Sleep on the plane",
 "Stay awake all night",

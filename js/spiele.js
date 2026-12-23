@@ -27,6 +27,7 @@ App.zeigeSpiel = async (el, key) => {
     const txt = await fetch('daten/unregelmaessige-verben.txt').then(r => r.text());
     items = App.mischen(SabineSpiele.parseVerben(txt)).slice(0, 10);
   } else {
+    try { await App.grundWeiter(); } catch (e) {}
     const alle = (await App.alleKarten()).filter(k => k.en && k.de);
     if (key === 'satzbau') karten = alle.filter(k => k.b && k.bd && k.b.split(/\s+/).length >= 3 && k.b.split(/\s+/).length <= 9).map(k => ({ id: k.id, en: k.b, de: k.bd }));
     else karten = alle.map(k => ({ id: k.id, en: ohneTo(k.en), de: kurzDe(k.de) }));
@@ -45,9 +46,10 @@ App.zeigeSpiel = async (el, key) => {
   const spiel = SabineSpiele.start(key, host, items, {
     n: items.length,
     onDone: erg => {
-      if (key === 'verben') return;
+      // Memory ist Merken von Plätzen, Satzbau prüft den ganzen Satz: Beides sagt nichts über das einzelne Wort
+      if (!['werkstatt', 'hoertreffer'].includes(key)) return;
       const falsch = new Set(erg.wrong.map(x => x.id));
-      items.forEach(it => { if (!it.id) return; if (falsch.has(it.id)) App.kk.falsch(it.id); else if (key !== 'satzbau') App.kk.richtig(it.id); });
+      items.forEach(it => { if (!it.id) return; if (falsch.has(it.id)) { if (App.kk.zustand(it.id)) App.kk.falsch(it.id); } else if (App.kk.zustand(it.id)) App.kk.richtig(it.id); });
       App.speichern();
     },
     onClose: () => { SabineSpiele.stop(spiel); location.hash = 'spiele'; }

@@ -1232,7 +1232,7 @@
 },
 {
 "w": "P",
-"en": "Thank you. The next flight with free seats leaves tomorrow at nine.",
+"en": "Thank you. The next flight with available seats leaves tomorrow at nine.",
 "de": "Danke. Der nächste Flug mit freien Plätzen geht morgen um neun."
 },
 {
@@ -1281,7 +1281,7 @@
 "de": "die Buchungsnummer"
 },
 {
-"en": "free seats",
+"en":"available seats",
 "de": "freie Plätze"
 },
 {

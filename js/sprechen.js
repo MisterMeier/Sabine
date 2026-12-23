@@ -33,7 +33,7 @@ App.sprich = (text, { lang = 'en-GB', audio = null, langsam = false } = {}) => n
     return;
   }
   try {
-    const u = new SpeechSynthesisUtterance(text);
+    const u = new SpeechSynthesisUtterance(String(text).replace(/…/g, ' ').replace(/[()]/g, ',').replace(/\s*\/\s*/g, ', '));
     u.lang = lang; const v = App.bestVoice(lang); if (v) u.voice = v;
     u.rate = langsam ? 0.75 : 0.95;
     u.onend = () => res(true); u.onerror = () => res(false);

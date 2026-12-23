@@ -3,7 +3,7 @@
 const App = window.App = {};
 
 App.KEY = 'sabine-v1';
-App.VERSION = '0.16.0';
+App.VERSION = '0.17.0';
 App.BEGLEITERIN = 'Emma';
 
 const pad2 = n => String(n).padStart(2, '0');
@@ -22,7 +22,7 @@ App.standard = () => ({
   grammatik: {},       // Grammatik: Thema-ID → beste Punktzahl
   lektionen: {},       // Sabines Reise: Ziel-ID → {schritte, fertig}
   reisen: [],          // Reisekalender {id, land (ISO), titel, von, bis}
-  grund: { pos: 0, datum: '', heute: [], pro: 8 },   // Grundwortschatz: so weit eingeführt, heutiger Tag, neue Wörter pro Tag
+  grund: { datum: '', heute: [], pro: 8 },   // Grundwortschatz: heutiger Tag, seine neuen Wörter, Anzahl pro Tag
   situationen: {},     // Training „Situation“: ID → {n: Versuche, gut: gelungen}
   pakete: [],          // von ihrem Claude erzeugte Inhalte {id, typ, titel, datum, inhalt}
   gelesen: {},         // Lesen: Artikel-ID → beste Punktzahl
@@ -41,7 +41,9 @@ App.standard = () => ({
 App.laden = () => {
   let s = null;
   try { s = JSON.parse(localStorage.getItem(App.KEY) || 'null'); } catch (e) { s = null; }
-  return Object.assign(App.standard(), s && typeof s === 'object' ? s : {});
+  const neu = Object.assign(App.standard(), s && typeof s === 'object' ? s : {});
+  neu.grund = Object.assign(App.standard().grund, neu.grund);
+  return neu;
 };
 
 App.S = App.laden();

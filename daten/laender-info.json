@@ -89,7 +89,7 @@
 "trinkgeld": "Etwa zehn Prozent, man sagt den Betrag beim Bezahlen.",
 "reisezeit": "April bis Oktober.",
 "englisch": "In Prag gut, sonst weniger.",
-"tipp": "Wechsle Geld nicht an der Straße. Nimm Geldautomaten oder Banken.",
+"tipp": "Wechsle Geld nicht auf der Straße. Nimm Geldautomaten oder Banken.",
 "saetze": [
 "Could we have the bill, please?",
 "How do I get to the castle?",
@@ -253,7 +253,7 @@
 "saetze": [
 "Lovely weather today!",
 "Could I have a pint of lager, please?",
-"What would you recommend to see?"
+"What would you recommend seeing?"
 ]
 },
 {
@@ -317,7 +317,7 @@
 "saetze": [
 "How much is it?",
 "That is too expensive for me.",
-"Thank you, no thank you."
+"No, thank you. I'm just looking."
 ]
 },
 {
@@ -459,7 +459,7 @@
 "englisch": "In Touristenorten gut.",
 "tipp": "Zur Begrüßung legt man die Hände zusammen („Wai“). Den Kopf anderer Menschen berührt man nicht, und die Füße zeigen nicht auf andere.",
 "saetze": [
-"Could I have less spicy, please?",
+"Could I have it less spicy, please?",
 "How much is the boat tour?",
 "Is this seat free?"
 ]

@@ -139,3 +139,7 @@
 .zw-pfeile { display: grid; justify-items: center; gap: 10px; margin-top: 16px; }
 .zw-mitte { display: flex; gap: 10px; }
 .zw-pfeile .knopf { min-width: 150px; }
+
+.sg-chip { white-space: nowrap; }
+#zurueck { white-space: nowrap; flex: none; }
+@media (max-width: 640px) { .sg-top { flex-wrap: wrap; } .sg-top h2 { flex: 1 1 100%; } .kl-leiste .knopf { font-size: .9em; padding-left: 16px; padding-right: 16px; } }

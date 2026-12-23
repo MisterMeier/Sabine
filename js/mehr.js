@@ -147,7 +147,7 @@ function quellen(el) {
     App.tipp('Die App ist selbst geschrieben. Für ein paar Hilfen durften wir freie Quellen nutzen. Dafür sagen wir Danke.'),
     q('Wikivoyage', 'Vier Lesetexte (Kabine, Hafentag, Jetlag, Handeln) sind frei nach Wikivoyage-Artikeln gekürzt und vereinfacht.', 'Lizenz CC BY-SA 4.0', 'https://en.wikivoyage.org'),
     q('CEFR-J Wordlist und Grammar Profile', 'Hilfe bei der Einordnung von Wortschatz und Grammatik nach Niveau und für die Rechtschreibhilfe. Tono Laboratory, Tokyo University of Foreign Studies.', 'Freie Nutzung mit Quellenangabe', 'https://www.cefr-j.org'),
-    q('Tatoeba', 'Eine Wortliste für die Rechtschreibhilfe und die Beispielsätze im Grundwortschatz stammen aus dem Tatoeba-Projekt (die deutschen Übersetzungen der Sätze auch).', 'Lizenz CC BY 2.0 FR', 'https://tatoeba.org'),
+    q('Tatoeba', 'Eine Wortliste für die Rechtschreibhilfe und die Beispielsätze im Grundwortschatz stammen aus dem Tatoeba-Projekt (die deutschen Übersetzungen der Sätze auch, teils angepasst).', 'Lizenz CC BY 2.0 FR', 'https://tatoeba.org'),
     q('Videotipps', 'BBC Learning English, English with Lucy, Pronunciation with Emma, ETJ English und Rachel’s English. Die Videos laufen auf YouTube und gehören ihren Machern.', 'Nur Verweise, nichts eingebettet', null),
     q('Schriften', 'Baloo 2 und Nunito liegen als Dateien in der App. Es wird nichts aus dem Internet geladen.', 'Open Font License', null),
     h('p', { class: 'leise klein' }, 'Alle anderen Texte, Dialoge und Aufgaben sind eigens für diese App geschrieben.'));

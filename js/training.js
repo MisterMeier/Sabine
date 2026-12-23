@@ -22,13 +22,24 @@ App.lernzeit = sek => {
 async function planen(kurz) {
   try { await App.grundWeiter(); } catch (e) {}
   const alle = await App.alleKarten();
-  const faellig = alle.filter(k => App.kk.faellig(App.kk.zustand(k.id)));
+  // Älteste zuerst, damit nichts liegen bleibt
+  const faellig = App.mischen(alle.filter(k => App.kk.faellig(App.kk.zustand(k.id))))
+    .sort((a, b) => (App.kk.zustand(a.id).due || '').localeCompare(App.kk.zustand(b.id).due || ''));
   const heutige = new Set(App.S.grund.heute || []);
-  const neu = alle.filter(k => !App.kk.zustand(k.id)).sort((a, b) => heutige.has(b.id) - heutige.has(a.id));
+  const neu = alle.filter(k => !App.kk.zustand(k.id));
   const pro = App.S.grund.pro || 8;
-  const maxGesamt = kurz ? 8 : Math.max(22, pro + 14), maxNeu = kurz ? Math.ceil(pro / 2) : pro;
-  const wdh = App.mischen(faellig).slice(0, maxGesamt);
-  wdh.push(...neu.slice(0, Math.max(0, Math.min(maxNeu, maxGesamt - wdh.length))));
+  // Warten schon viele Wiederholungen, gibt es weniger Neues. So wächst kein Berg.
+  const bremse = faellig.length > 90 ? 0.25 : faellig.length > 50 ? 0.5 : 1;
+  const maxGesamt = kurz ? 8 : Math.max(26, pro * 4), maxNeu = Math.max(1, Math.round((kurz ? Math.ceil(pro / 2) : pro) * bremse));
+  // Neues: eigene Wörter und Sätze aus Lektionen und Themen bekommen bis zur Hälfte der Plätze, der Rest ist Grundwortschatz
+  const eigeneNeu = neu.filter(k => k.eigen), lektionNeu = neu.filter(k => /^p?lek|^lek-/.test(k.id)), grundNeu = neu.filter(k => heutige.has(k.id));
+  const themenNeu = neu.filter(k => !k.eigen && !heutige.has(k.id) && !lektionNeu.includes(k));
+  const vorne = [...eigeneNeu.slice().reverse(), ...lektionNeu, ...themenNeu];
+  const nThema = Math.min(vorne.length, Math.max(Math.ceil(maxNeu / 2), maxNeu - grundNeu.length));
+  const neueHeute = [...vorne.slice(0, nThema), ...grundNeu.slice(0, maxNeu - nThema)];
+  const wdh = App.mischen(faellig.slice(0, maxGesamt - neueHeute.length));
+  // Neue Wörter gut verteilt zwischen die Wiederholungen
+  neueHeute.forEach((k, i) => wdh.splice(Math.min(wdh.length, Math.round((i + 0.5) * (faellig.length ? 2.5 : 1))), 0, k));
   // Zu wenig fällig? Dann Wörter auffrischen, die sie schon kennt
   if (wdh.length < maxGesamt) {
     const ids = new Set(wdh.map(k => k.id));
@@ -37,7 +48,7 @@ async function planen(kurz) {
   // Noch immer zu wenig (ganz am Anfang)? Dann ein paar weitere neue Wörter
   if (wdh.length < Math.min(maxGesamt, 10)) {
     const ids = new Set(wdh.map(k => k.id));
-    wdh.push(...neu.filter(k => !ids.has(k.id)).slice(0, Math.min(maxGesamt, 10) - wdh.length));
+    wdh.push(...[...vorne, ...grundNeu].filter(k => !ids.has(k.id)).slice(0, Math.min(maxGesamt, 10) - wdh.length));
   }
 
   // Grammatik: aus Themen, die sie schon angesehen hat, sonst aus den ersten A2-Themen
@@ -114,7 +125,8 @@ function ende(body) {
       h('h2', null, 'Geschafft für heute!'),
       h('p', null, T.geuebt ? `Du hast ${T.geuebt} Karten geübt. Heute warst du etwa ${min} Minuten auf Englisch unterwegs.` : 'Schön, dass du da warst.'),
       h('p', { class: 'leise' }, 'Was du noch nicht sicher weißt, kommt in den nächsten Tagen von allein wieder.')),
-    h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: '#start' }, 'Zur Startseite'))
+    h('div', { class: 'reihe' }, h('a', { class: 'knopf haupt', href: '#start' }, 'Zur Startseite'),
+      App.knopf('Noch eine Runde', () => App.zeigeTraining(document.getElementById('inhalt'), T.kurz), 'zweit'))
   );
 }
 
@@ -155,6 +167,20 @@ function situationStation(body, el) {
 
 const beispiel = k => k.b ? h('div', { class: 'beispiel' }, h('span', { lang: 'en' }, k.b), k.bd ? h('span', { class: 'leise' }, k.bd) : null) : null;
 
+// quiet / quite, desert / dessert: Das ist kein Tippfehler, sondern ein anderes Wort
+async function echtesWort(k, wert) {
+  const a = App.vokNorm(wert);
+  if (a.includes(' ')) return false;
+  if (T.alle.some(x => App.vokNorm(x.en) === a)) return true;
+  try { const { w } = await App.daten('rechtschreibung'); return w.includes(a); } catch (e) { return false; }
+}
+// Anderes Wort mit derselben Bedeutung getippt? Das ist auch richtig.
+async function andersRichtig(k, wert) {
+  let alle = T.alle;
+  try { alle = alle.concat(await App.grundwortschatz()); } catch (e) {}
+  return alle.find(x => x.id !== k.id && App.vokGleich(x.de, k.de) && App.vokOk(x.en, wert)) || null;
+}
+
 // Hilfe für unsichere Momente: Anfangsbuchstabe, Satz mit Lücke, Anhören
 function hilfeBox(k, art) {
   const box = h('div', { class: 'hilfebox', hidden: true });
@@ -176,7 +202,7 @@ function karte(body, el, s, k, liste) {
   if (c && c.f >= 2 && format === 'tippen' && Math.random() < 0.35) format = 'hoeren';
   if (format.startsWith('wahl') && T.alle.length < 6) format = 'flip';
   const richtung = format === 'sprechen' ? 'de-en' : 'en-de';
-  const falsche = feld => App.mischen(T.alle.filter(x => x.id !== k.id && x[feld] && App.vokNorm(x[feld]) !== App.vokNorm(k[feld]))).slice(0, 3).map(x => x[feld]);
+  const falsche = feld => App.mischen(T.alle.filter(x => x.id !== k.id && x[feld] && !App.vokGleich(x.de, k.de) && !App.vokGleich(x.en, k.en))).slice(0, 3).map(x => x[feld]);
   const box = h('div', { class: 'karte' });
   const unten = h('div', { class: 'stapel' });
   const anhoeren = () => h('div', { class: 'reihe mitte' },
@@ -225,10 +251,10 @@ function karte(body, el, s, k, liste) {
       unten.replaceChildren(meldung, h('div', { class: 'loesung', lang: 'en' }, k.en), h('p', { class: 'leise' }, k.de), beispiel(k) || '',
         h('div', { class: 'reihe mitte' }, App.knopf('Weiter', () => antwort(ok), 'haupt')));
     };
-    const pruefen = App.knopf('Prüfen', () => {
+    const pruefen = App.knopf('Prüfen', async () => {
       if (!feld.value.trim()) return;
-      const ok = App.vokOk(k.en, feld.value);
-      fertig(ok, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut gehört!') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
+      const genau = App.vokOk(k.en, feld.value), ok = genau || (App.vokTipp(k.en, feld.value) && !await echtesWort(k, feld.value));
+      fertig(ok, ok ? h('div', { class: 'meldung gut' }, genau ? 'Sehr gut gehört!' : 'Gut gehört! Schau nur kurz auf die Schreibweise:') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
     }, 'haupt');
     feld.onkeydown = ev => { if (ev.key === 'Enter') pruefen.click(); };
     unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')), hilfeBox(k, 'hoeren'));
@@ -240,10 +266,14 @@ function karte(body, el, s, k, liste) {
       unten.replaceChildren(meldung, h('div', { class: 'loesung', lang: 'en' }, k.en), beispiel(k) || '', anhoeren(),
         h('div', { class: 'reihe mitte' }, App.knopf('Weiter', () => antwort(ok), 'haupt')));
     };
-    const pruefen = App.knopf('Prüfen', () => {
+    const pruefen = App.knopf('Prüfen', async () => {
       if (!feld.value.trim()) return;
-      const ok = App.vokOk(k.en, feld.value);
-      fertig(ok, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut!') : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
+      const wert = feld.value, ok = App.vokOk(k.en, wert), tipp = !ok && App.vokTipp(k.en, wert) && !await echtesWort(k, wert);
+      const anders = !ok && !tipp && await andersRichtig(k, wert);
+      fertig(ok || tipp || !!anders, ok ? h('div', { class: 'meldung gut' }, 'Sehr gut!')
+        : tipp ? h('div', { class: 'meldung gut' }, 'Richtig! Schau nur kurz auf die Schreibweise:')
+        : anders ? h('div', { class: 'meldung gut' }, `„${anders.en}“ passt auch! Hier war dieses Wort gesucht:`)
+        : h('div', { class: 'meldung fast' }, 'Fast. So heißt es:'));
     }, 'haupt');
     feld.onkeydown = ev => { if (ev.key === 'Enter') pruefen.click(); };
     unten.append(feld, h('div', { class: 'reihe mitte', style: 'margin-top:12px' }, pruefen, App.knopf('Lösung zeigen', () => fertig(false, h('div', { class: 'meldung info' }, 'Kein Problem. So heißt es:')), 'zweit')), hilfeBox(k, 'tippen'));
@@ -251,6 +281,12 @@ function karte(body, el, s, k, liste) {
     box.append(h('div', { class: 'wort', lang: 'en' }, k.en), anhoeren(), h('div', { class: 'hinweis' }, 'Was heißt das auf Deutsch?'));
     unten.append(h('div', { class: 'reihe mitte' }, App.knopf('Lösung zeigen', () => {
       box.append(h('div', { class: 'loesung' }, k.de), beispiel(k)); bewerten();
+      if (!c) unten.append(h('div', { class: 'reihe mitte' }, App.knopf('Kenne ich schon gut', async () => {
+        App.leise(); App.kk.bekannt(k.id); T.geuebt++; T.pos++;
+        // Dafür kommt ein anderes neues Wort dazu
+        if ((App.S.grund.heute || []).includes(k.id)) { const x = await App.grundErsatz(); if (x) { T.alle.push(x); liste.push(x); } }
+        zeichnen(el);
+      }, 'leise')));
     }, 'haupt')), hilfeBox(k, 'flip'));
   } else {
     box.append(h('div', { class: 'wort' }, k.de), h('div', { class: 'hinweis' }, 'Sag es auf Englisch.'));

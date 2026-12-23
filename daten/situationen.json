@@ -113,7 +113,7 @@
 "id": "bar05",
 "thema": "An der Bar",
 "niveau": "A2",
-"kontext": "Der Mann fragt, wie lange du schon reist.",
+"kontext": "Der Mann fragt, wie lange deine Reise dauert.",
 "partner": "How long are you travelling for?",
 "muss": [
 [
@@ -293,7 +293,7 @@
 "id": "bar11",
 "thema": "An der Bar",
 "niveau": "B1",
-"kontext": "Die Frau erzählt, ihr Mann habe Seekrankheit gehabt. Du möchtest Mitgefühl zeigen.",
+"kontext": "Die Frau erzählt, ihr Mann sei seekrank gewesen. Du möchtest Mitgefühl zeigen.",
 "partner": "My husband was seasick all night.",
 "muss": [
 [
