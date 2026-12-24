@@ -14,8 +14,8 @@ const zufall = n => Math.floor(Math.random() * n);
 App.zeigeKlassiker = el => el.replaceChildren(
   App.tipp('Spiele zum Entspannen. Hier gibt es keine Zeit und keine Punkte.'),
   h('div', { class: 'gitter' }, LISTE.map(([k, t, u]) =>
-    h('a', { class: 'kachel klick', href: '#klassiker/' + k }, h('h3', null, t), h('p', { class: 'leise' }, u)))),
-  h('p', { class: 'leise' }, h('a', { href: '#spiele' }, 'Zu den Englisch-Spielen')));
+    h('a', { class: 'kachel klick bildkachel', href: '#klassiker/' + k }, App.spielbild(k), h('div', { class: 'bk-text' }, h('h3', null, t), h('p', { class: 'leise', style: 'margin:0' }, u))))),
+  h('div', { class: 'reihe', style: 'margin-top:24px' }, h('a', { class: 'knopf zweit', href: '#spiele' }, 'Zu den Englisch-Spielen')));
 
 App.zeigeKlassikerSpiel = (el, key) => {
   const f = { sudoku, minen, solitaer, '2048': zwei048 }[key];

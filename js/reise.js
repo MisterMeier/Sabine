@@ -18,7 +18,7 @@ App.zeigeReise = async el => {
     const b = h('button', { class: 'bk r' + (r % 5), type: 'button', 'aria-label': z.titel },
       h('span', { class: 'bk-bild', style: z.bild ? `background-image:url(${z.bild})` : '' },
         z.bild ? null : h('span', { class: 'bk-nr' }, z.nr),
-        h('span', { class: 'bk-marke' }, st === 'fertig' ? '✓ Geschafft' : st === 'begonnen' ? 'Angefangen' : (fertig ? 'Neu' : 'In Vorbereitung'))),
+        st === 'fertig' || st === 'begonnen' || !fertig ? h('span', { class: 'bk-marke' }, st === 'fertig' ? '✓ Geschafft' : st === 'begonnen' ? 'Angefangen' : 'In Vorbereitung') : null),
       h('span', { class: 'bk-titel' }, z.titel));
     b.onclick = () => wahl(z, b);
     return b;

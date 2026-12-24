@@ -15,9 +15,18 @@ App.UNTERSEITEN = {
   quellen: 'Quellen und Dank'
 };
 
+const WOZU = {
+  einstellungen: 'Schriftgröße, Töne und dein Name',
+  sicherung: 'Deinen Lernstand speichern und zurückholen',
+  sprechtest: 'Funktionieren Stimme und Mikrofon?',
+  claude: 'Neue Themen, Texte und Übungen dazuholen',
+  anfang: 'Die App in wenigen Schritten erklärt',
+  datenschutz: 'Was gespeichert wird und wo',
+  quellen: 'Woher Texte, Sätze und Schriften kommen'
+};
 App.zeigeMehr = el => {
-  el.replaceChildren(h('div', { class: 'mehr-liste' },
-    Object.entries(App.UNTERSEITEN).map(([id, name]) => h('a', { class: 'knopf zweit', href: '#mehr/' + id }, name))),
+  el.replaceChildren(h('div', { class: 'kachel mehr-kasten' },
+    Object.entries(App.UNTERSEITEN).map(([id, name]) => h('a', { class: 'mehr-reihe', href: '#mehr/' + id }, h('b', null, name), h('span', null, WOZU[id]), App.symbol('weiter')))),
     h('p', { class: 'leise klein', style: 'margin-top:24px' }, 'Version ' + App.VERSION));
 };
 
@@ -149,7 +158,7 @@ function quellen(el) {
     q('CEFR-J Wordlist und Grammar Profile', 'Hilfe bei der Einordnung von Wortschatz und Grammatik nach Niveau und für die Rechtschreibhilfe. Tono Laboratory, Tokyo University of Foreign Studies.', 'Freie Nutzung mit Quellenangabe', 'https://www.cefr-j.org'),
     q('Tatoeba', 'Eine Wortliste für die Rechtschreibhilfe und die Beispielsätze im Grundwortschatz stammen aus dem Tatoeba-Projekt (die deutschen Übersetzungen der Sätze auch, teils angepasst).', 'Lizenz CC BY 2.0 FR', 'https://tatoeba.org'),
     q('Videotipps', 'BBC Learning English, English with Lucy, Pronunciation with Emma, ETJ English und Rachel’s English. Die Videos laufen auf YouTube und gehören ihren Machern.', 'Nur Verweise, nichts eingebettet', null),
-    q('Schriften', 'Baloo 2 und Nunito liegen als Dateien in der App. Es wird nichts aus dem Internet geladen.', 'Open Font License', null),
+    q('Schriften', 'Lora, Baloo 2 und Nunito liegen als Dateien in der App. Es wird nichts aus dem Internet geladen. Das Flugzeug-Symbol stammt aus der Sammlung Lucide (ISC-Lizenz).', 'Open Font License', null),
     h('p', { class: 'leise klein' }, 'Alle anderen Texte, Dialoge und Aufgaben sind eigens für diese App geschrieben.'));
 }
 

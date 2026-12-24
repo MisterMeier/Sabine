@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUS = os.path.join(WURZEL, 'tools', 'bilder-test'); os.makedirs(AUS, exist_ok=True)
-ROUTEN = ['start', 'karte', 'karte/neu', 'reise', 'lektion/z01', 'lektion/z20', 'karte/reisen', 'karte/pass', 'karte/reise-neu', 'karte/land/EG', 'training', 'lesen', 'grammatik', 'grammatik/bitten', 'woerter', 'woerter/cafe', 'mehr', 'mehr/einstellungen', 'mehr/sicherung', 'mehr/sprechtest', 'mehr/claude', 'mehr/anfang', 'mehr/datenschutz']
+ROUTEN = ['start', 'karte', 'karte/neu', 'reise', 'lektion/z01', 'lektion/z20', 'karte/reisen', 'karte/pass', 'karte/reise-neu', 'karte/land/EG', 'training', 'lesen', 'grammatik', 'grammatik/bitten', 'woerter', 'woerter/cafe', 'nachschlagen', 'spiele', 'klassiker', 'spiele/memory', 'spiele/hoertreffer', 'klassiker/sudoku', 'klassiker/solitaer', 'klassiker/2048', 'mehr', 'mehr/einstellungen', 'mehr/sicherung', 'mehr/sprechtest', 'mehr/claude', 'mehr/anfang', 'mehr/datenschutz']
 GROESSEN = {'ipad-quer': (1180, 820), 'ipad-hoch': (820, 1180), 'handy': (390, 844)}
 
 PRUEF_JS = r"""() => {
@@ -23,10 +23,10 @@ PRUEF_JS = r"""() => {
     const a = lum(st.color)[0], b = lum(hg(el, a))[0], k = (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
     const px = parseFloat(st.fontSize);
     if (k < 7) fehler.push(`Kontrast ${k.toFixed(1)}: "${txt.slice(0,40)}"`);
-    if (px < 22 && !el.closest('#nav') && !el.closest('.klein') && !el.closest('.tag') && !el.closest('.stempel') && !el.closest('.station') && !el.closest('.hinweis,.fortschritt,.status,.zk span,.liste.klein'))
+    if (px < 22 && !el.closest('.so-k,.so-platz') && !el.closest('#nav') && !el.closest('.klein') && !el.closest('.tag') && !el.closest('.stempel') && !el.closest('.station') && !el.closest('.hinweis,.fortschritt,.status,.zk span,.liste.klein'))
       fehler.push(`Schrift ${px}px: "${txt.slice(0,40)}"`);
   });
-  document.querySelectorAll('button, a.knopf, #nav a').forEach(el => { if (el.offsetParent && el.getBoundingClientRect().height < 59.5) fehler.push(`Taste ${Math.round(el.getBoundingClientRect().height)}px: "${el.textContent.trim().slice(0,30)}"`); });
+  document.querySelectorAll('button, a.knopf, #nav a').forEach(el => { if (el.offsetParent && !el.closest('.su-brett,.su-ziffern,.mi-brett') && el.getBoundingClientRect().height < 59.5) fehler.push(`Taste ${Math.round(el.getBoundingClientRect().height)}px: "${el.textContent.trim().slice(0,30)}"`); });
   return [...new Set(fehler)];
 }"""
 

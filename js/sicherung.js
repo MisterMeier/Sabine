@@ -33,6 +33,7 @@ App.sicherung = {
     const ok = await App.frage('Sicherung vom ' + App.datumDE(String(d.datum).slice(0, 10)) + ' zurückholen? Dein jetziger Stand wird dabei ersetzt.', 'Ja, zurückholen');
     if (!ok) return false;
     App.S = Object.assign(App.standard(), d.stand);
+    App.S.grund = Object.assign(App.standard().grund, App.S.grund);
     App.speichern();
     App.schriftSetzen();
     await App.hinweis('Fertig! Dein Lernstand ist wieder da.');

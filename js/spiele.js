@@ -16,7 +16,7 @@ App.zeigeSpiele = el => {
   el.replaceChildren(
     App.tipp('Kleine Spiele zum Auffrischen. Die Wörter kommen aus deinem Training. Was nicht gleich klappt, kommt später wieder.'),
     h('div', { class: 'gitter' }, SPIELE.map(([k, t, u]) =>
-      h('a', { class: 'kachel klick', href: '#spiele/' + k }, h('h3', null, t), h('p', { class: 'leise' }, u)))));
+      h('a', { class: 'kachel klick bildkachel', href: '#spiele/' + k }, App.spielbild(k), h('div', { class: 'bk-text' }, h('h3', null, t), h('p', { class: 'leise', style: 'margin:0' }, u))))));
 };
 
 App.zeigeSpiel = async (el, key) => {

@@ -256,7 +256,7 @@ input[type=text], textarea {
 .reise-bild { display: block; aspect-ratio: 16 / 7; background-size: cover; background-position: center; }
 
 /* =====================================================================
-   Milchglas-Ebene: Glaskarten, große Rundungen, Verlauf-Heldenknopf, federnde Bewegung.
+   Milchglas-Ebene (wird von edel.css überlagert): Glaskarten, große Rundungen, Verlauf-Heldenknopf, federnde Bewegung.
    Nur Variablen. Schriftgrößen, Tasten (≥ 60 px) und Kontrast bleiben wie oben festgelegt.
    ===================================================================== */
 :root {

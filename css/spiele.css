@@ -119,7 +119,7 @@
 .so-reihe { display: flex; gap: 10px; }
 .so-unten { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; }
 .so-spalte { position: relative; min-height: 120px; }
-.so-k, .so-platz { width: 100%; max-width: 92px; min-width: 52px; height: 96px; border-radius: 12px; border: 2px solid var(--rand); background: #fff; font: 800 calc(1.3rem*var(--z))/1 var(--text-schrift); color: var(--text); padding: 6px 0 0 8px; text-align: left; cursor: pointer; }
+.so-k, .so-platz { width: 100%; max-width: 92px; min-width: 52px; height: 96px; border-radius: 12px; border: 2px solid var(--rand); background: #fff; font: 800 calc(1.4rem*var(--z))/1 var(--text-schrift); color: var(--text); padding: 6px 0 0 8px; text-align: left; cursor: pointer; }
 .so-reihe .so-k, .so-reihe .so-platz { width: 84px; }
 .so-spalte .so-k { position: absolute; left: 0; }
 .so-k.rot { color: var(--warm); }
@@ -142,4 +142,4 @@
 
 .sg-chip { white-space: nowrap; }
 #zurueck { white-space: nowrap; flex: none; }
-@media (max-width: 640px) { .sg-top { flex-wrap: wrap; } .sg-top h2 { flex: 1 1 100%; } .kl-leiste .knopf { font-size: .9em; padding-left: 16px; padding-right: 16px; } }
+@media (max-width: 640px) { .sg-top { flex-wrap: wrap; } .sg-top h2 { flex: 1 1 100%; } .kl-leiste .knopf { padding-left: 16px; padding-right: 16px; } }

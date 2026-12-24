@@ -84,7 +84,7 @@ App.reiseZahlen = () => {
 const zahl = n => n.toLocaleString('de-DE');
 
 // ---------- Zeichnen ----------
-const FARBE = { meer: '#0a1b2a', land: '#1c3346', rand: '#2d4a60', besucht: '#2f7d8a', besuchtRand: '#5fb3bf', bogen: '#ffc94d', punkt: '#ffffff' };
+const FARBE = { meer: '#0f2438', land: '#24435e', rand: '#3a5b77', besucht: '#c79b52', besuchtRand: '#e6c68b', bogen: '#ffe2a8', punkt: '#ffffff' };
 
 function karteZeichnen(canvas, sicht) {
   const ctx = canvas.getContext('2d'), dpr = window.devicePixelRatio || 1;

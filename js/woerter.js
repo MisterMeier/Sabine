@@ -44,6 +44,7 @@ App.zeigeWoerter = async el => {
   const gk = await grundKachel(el);
   el.replaceChildren(
     App.tipp('Hier ist dein Wortschatz. Wähle Themen für dein Training. Eigene Wörter schreibst du weiter unten auf.'),
+    h('div', { class: 'reihe', style: 'margin-bottom:24px' }, h('a', { class: 'knopf zweit', href: '#nachschlagen' }, 'Wort nachschlagen')),
     gk,
     h('h2', null, 'Wortschatz nach Themen'),
     h('div', { class: 'gitter themen' }, themen.map(t => {

@@ -1,0 +1,186 @@
+/* Gestaltung „Reisepass“: dunkelblaues Leder und Messing wie Icon und Pass, dazu große Fotos auf ruhigem Grund.
+   Liegt über app.css und spiele.css. Bedienregeln bleiben: Text ≥ 22 px, Tasten ≥ 60 px, Kontrast ≥ 7:1. */
+:root {
+  --bg: #edf1f4; --flaeche: #fff; --text: #12263a; --leise: #3b4b5b; --rand: #c6d0d9;
+  --haupt: #17405e; --haupt-2: #17405e; --haupt-dunkel: #0f2a42; --haupt-hell: #e1eaf1;
+  --nacht: #0f2438; --nacht-2: #183550; --messing: #e6c68b; --messing-tief: #c79b52;
+  --warm: #6b430f; --warm-hell: #f8f0df; --akzent: #c79b52;
+  --glas: #fff; --glas-stark: #fff; --glas-linie: transparent; --glas-unschaerfe: 0px;
+  --r-klein: 8px; --r-mittel: 12px; --r-gross: 16px; --radius: 16px;
+  --grad-held: linear-gradient(#17405e, #17405e);
+  --sch-glas: 0 1px 2px rgba(15,36,56,.10), 0 6px 18px rgba(15,36,56,.06);
+  --sch-hoch: 0 2px 4px rgba(15,36,56,.12), 0 16px 36px rgba(15,36,56,.16);
+  --sch-held: none;
+  --anzeige: "Lora", ui-serif, "New York", Georgia, serif;
+}
+html { background: var(--bg); }
+h1, h2, h3, .nav-titel, .bk-titel, .fakt-kopf, .fakt-text { font-weight: 600; letter-spacing: -.005em; }
+h1 { font-size: 1.85em; }
+h2 { font-size: 1.45em; }
+p { hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
+.niveau { font-family: var(--text-schrift); }
+.kachel, .tipp, .detail, #nav { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.gross, .knopf.gross { font-family: var(--text-schrift); }
+#inhalt > * { animation: none; }
+
+/* Leiste: der Lederdeckel */
+#nav { margin: 0; top: 0; height: 100vh; height: 100dvh; border: 0; border-radius: 0; box-shadow: none; background: linear-gradient(170deg, var(--nacht-2), var(--nacht) 60%); min-width: 248px; padding-left: max(16px, env(safe-area-inset-left)); padding-right: 16px; gap: 4px; }
+.nav-titel { color: var(--messing); font-size: 1.15em; padding: 14px 14px 22px; display: flex; gap: 12px; align-items: center; line-height: 1.15; }
+.nav-titel svg { width: 46px; height: 46px; flex: none; }
+#nav a { color: #e3eaf0; border-radius: 12px; font-weight: 700; }
+#nav a .ic, #nav a.aktiv .ic { color: var(--messing); }
+#nav a.aktiv { background: var(--messing); color: var(--nacht); box-shadow: none; }
+#nav a.aktiv .ic { color: var(--nacht); }
+#kopf { padding-top: max(26px, env(safe-area-inset-top)); }
+:root { --abstand: 32px; }
+body[data-seite=start] #kopf { display: none; }
+body[data-seite=start] #inhalt { padding-top: 0; }
+
+/* Tasten */
+.knopf { border-radius: 12px; border-width: 1.5px; }
+.knopf.zweit, .knopf.leise { box-shadow: none; border-color: #8fa3b4; }
+.knopf.haupt { box-shadow: none; }
+.knopf.gross { border-radius: 14px; min-height: 76px; }
+.knopf:active, .kachel.klick:active, .bk:active { transform: scale(.98); }
+.station { border-radius: 12px; border-width: 1.5px; }
+.wahl .knopf[aria-pressed=true] { border-color: var(--haupt); }
+
+/* Kacheln */
+.kachel { border: 0; }
+.bildkachel .bk-text { padding: 18px 22px 22px; display: flex; flex-direction: column; flex: 1; align-items: flex-start; }
+.bildkachel h3 { margin-bottom: 4px; }
+.bildkachel .status { margin-top: auto; padding-top: 6px; }
+.kopfbild { height: 190px; }
+.gitter { gap: 24px; }
+.status { color: var(--warm); }
+
+/* Tipp von Emma: eine Notiz am Rand statt eines Kastens */
+.tipp { background: transparent; border: 0; padding: 4px 0 4px 70px; min-height: 54px; display: flow-root; max-width: 46em; margin-bottom: 24px; }
+.tipp::before { display: grid; place-items: center; content: "E"; left: 0; top: 4px; bottom: auto; width: 52px; height: 52px; border-radius: 50%; background: var(--nacht); color: var(--messing); font: 600 1.25em/1 var(--anzeige); }
+.tipp b { color: var(--text); }
+
+/* Startseite */
+.held { border-radius: 0; box-shadow: none; margin: 0 calc(-1 * var(--abstand)) 32px; background-position: center 60%; }
+.held-text { min-height: min(56vh, 470px); padding: max(40px, env(safe-area-inset-top)) var(--abstand) 34px; background: linear-gradient(to top, rgba(10,27,44,.92), rgba(10,27,44,.62) 42%, rgba(10,27,44,0) 76%); }
+.held-text h1 { color: #fff; font-size: 2.7em; margin: 0 0 6px; font-weight: 500; }
+.held-text p { max-width: 34em; }
+.held-text > * { text-shadow: 0 1px 14px rgba(10,27,44,.55); }
+.held-text .reihe { text-shadow: none; margin-top: 6px; }
+.held .knopf.haupt { background: var(--messing); border-color: var(--messing); color: var(--nacht); }
+.held .knopf.zweit { background: rgba(15,36,56,.88); border-color: #fff; color: #fff; min-height: 76px; }
+.held-klein { color: #fff; font-weight: 700; }
+
+/* Die Bordkarte: nächste Station */
+.bordkarte { display: grid; grid-template-columns: 240px 1fr 200px; text-decoration: none; color: inherit; border-radius: 16px; margin-bottom: 32px; filter: drop-shadow(0 2px 3px rgba(15,36,56,.14)) drop-shadow(0 12px 22px rgba(15,36,56,.10)); }
+.bordkarte > * { min-width: 0; }
+.bo-bild { background-size: cover; background-position: center; border-radius: 16px 0 0 16px; min-height: 230px; }
+.bo-text { background: #fff; padding: 22px 26px; display: flex; flex-direction: column; -webkit-mask: radial-gradient(circle 14px at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 14px at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle 14px at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 14px at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; }
+.bo-text h2 { margin: 0 0 4px; }
+.bo-text p { margin: 0 0 14px; color: var(--leise); }
+.bo-felder { display: flex; gap: 32px; margin: auto 0 0; }
+.bo-felder dt { font-size: 1em; color: var(--leise); line-height: 1.2; }
+.bo-felder dd { margin: 0; font: 600 1.2em/1.25 var(--anzeige); }
+.bo-abriss { background: var(--nacht); color: #fff; border-radius: 0 16px 16px 0; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; border-left: 3px dashed var(--bg); -webkit-mask: radial-gradient(circle 14px at 0 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 14px at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; mask: radial-gradient(circle 14px at 0 0, transparent 98%, #000) top / 100% 51% no-repeat, radial-gradient(circle 14px at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat; }
+.bo-abriss svg { width: 64px; height: 64px; }
+.bo-abriss b { color: var(--messing); font: 600 1.3em/1.2 var(--anzeige); }
+.start-reihe { grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 36px; }
+.kachel.fakt { background: #fff; color: var(--text); box-shadow: var(--sch-glas); }
+.kachel.fakt .fakt-kopf { color: var(--warm); font-family: var(--text-schrift); font-weight: 800; }
+.kachel.fakt .fakt-text { font-size: 1.3em; line-height: 1.35; }
+.kachel.fakt .status { color: var(--warm); text-decoration: none; }
+
+/* Fotokacheln mit Titel im Bild */
+.schnell { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.foto-kachel { position: relative; display: flex; align-items: flex-end; aspect-ratio: 5 / 4; border-radius: 16px; overflow: hidden; background-size: cover; background-position: center; text-decoration: none; color: #fff; box-shadow: var(--sch-glas); transition: box-shadow .2s; }
+.foto-kachel > span { display: block; width: 100%; padding: 70px 20px 16px; background: linear-gradient(to top, rgba(10,27,44,.94), rgba(10,27,44,.76) 55%, rgba(10,27,44,0)); }
+.foto-kachel b { display: block; font: 600 1.3em/1.2 var(--anzeige); }
+.foto-kachel small { font-size: 1em; line-height: 1.3; display: block; margin-top: 2px; }
+.zahlen div { border: 0; box-shadow: var(--sch-glas); }
+.zahlen b { font-family: var(--anzeige); font-weight: 600; font-size: 1.7em; }
+.woche-kachel { display: flex; gap: 20px 48px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.woche-kachel .woche { margin: 0; flex: 0 1 430px; }
+.tag i { border-width: 2px; }
+.tag.ja i { background: var(--nacht) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e6c68b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6.500 12.500 3.800 3.800 7.500-8'/%3E%3C/svg%3E") center / 80% no-repeat; border-color: var(--nacht); }
+.tag.heute i { border-color: var(--messing-tief); box-shadow: 0 0 0 3px var(--warm-hell); }
+
+/* Sabines Reise: Fotos tragen den Titel */
+.bk { position: relative; border: 0; border-radius: 16px; flex-basis: min(330px, 78vw); }
+.bk.bk-offen { border: 0; transform: none; outline: 4px solid var(--messing-tief); outline-offset: 3px; }
+@media (hover: hover) { .bk:hover { transform: none; } .kachel.klick:hover { transform: none; } .foto-kachel:hover { box-shadow: var(--sch-hoch); } }
+.bk-bild { aspect-ratio: 1 / 1; }
+.bk-titel { position: absolute; left: 0; right: 0; bottom: 0; min-height: 0; padding: 80px 20px 18px; font-size: 1.25em; background: linear-gradient(to top, rgba(10,27,44,.94), rgba(10,27,44,.76) 55%, rgba(10,27,44,0)); }
+.bk-marke { left: 14px; top: 14px; bottom: auto; background: var(--messing); color: var(--nacht); border-radius: 8px; }
+.band { gap: 18px; padding-bottom: 16px; }
+.detail { border: 0; }
+.detail-text .problem { color: var(--leise); }
+.lektion-kopf { border-radius: 16px; min-height: 320px; }
+.lektion-kopf > div { padding: 90px 28px 24px; background: linear-gradient(to top, rgba(10,27,44,.94), rgba(10,27,44,.72) 55%, rgba(10,27,44,0)); }
+.lektion-kopf h2 { font-size: 1.9em; }
+.dz { border-radius: 16px; box-shadow: var(--sch-glas); }
+
+/* Training */
+.karte { border: 0; border-radius: 16px; box-shadow: var(--sch-glas); padding: 48px 32px; min-height: 320px; gap: 16px; }
+.karte .wort { font-family: var(--anzeige); font-weight: 600; font-size: 2.1em; }
+.karte .loesung { font-family: var(--anzeige); }
+.artikel .text-en { font-family: var(--anzeige); }
+
+/* Mehr */
+.mehr-reihe { display: grid; grid-template-columns: 1fr 1.6em; align-items: center; gap: 4px 16px; padding: 20px 24px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--rand); }
+.mehr-reihe:last-child { border-bottom: 0; }
+.mehr-reihe b { font: 600 1.15em/1.25 var(--anzeige); }
+.mehr-reihe span { grid-column: 1; color: var(--leise); }
+.mehr-reihe svg { grid-column: 2; grid-row: 1 / 3; width: 1.4em; color: var(--warm); }
+.mehr-reihe:active { background: var(--haupt-hell); }
+.mehr-kasten { padding: 0; overflow: hidden; }
+
+/* Spielbilder */
+.spielbild { display: grid; place-items: center; height: 170px; background: var(--nacht); }
+.spielbild svg { height: 118px; width: auto; max-width: 86%; }
+
+/* Nachschlagen */
+.suchfeld { position: relative; margin-bottom: 20px; }
+.suchfeld input { min-height: 76px; font-size: 1.25em; padding-left: 66px; border-color: #8fa3b4; }
+.suchfeld svg { position: absolute; left: 20px; top: 50%; width: 32px; height: 32px; margin-top: -16px; color: var(--haupt); }
+.treffer-karte { display: flex; gap: 14px 24px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 14px; padding: 20px 24px; }
+.treffer-karte .txt { flex: 1 1 320px; min-width: 0; }
+.treffer-karte .en { font: 600 1.35em/1.25 var(--anzeige); }
+.chips { display: flex; flex-wrap: wrap; gap: 12px; }
+#nav a, .foto-kachel, .mehr-reihe, .kachel.klick, .bordkarte { -webkit-user-select: none; user-select: none; }
+.foto-kachel:focus-visible, .bordkarte:focus-visible, .mehr-reihe:focus-visible, .kachel:focus-visible { outline: 4px solid var(--messing-tief); outline-offset: 3px; }
+
+@media (max-width: 1000px) {
+  .bordkarte { grid-template-columns: 1fr 200px; }
+  .bo-bild { grid-column: 1 / 3; border-radius: 16px 16px 0 0; min-height: 200px; }
+  .bo-text { border-radius: 0 0 0 16px; } .bo-abriss { border-radius: 0 0 16px 0; }
+  .schnell { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+  :root { --abstand: 18px; }
+  #nav { margin: 0; top: auto; height: auto; min-width: 0; border-radius: 0; padding: 6px 4px max(6px, env(safe-area-inset-bottom)); gap: 0; }
+  .held-text h1 { font-size: 2em; } .held-text { min-height: 66vh; }
+  .held .knopf { width: 100%; }
+  .bordkarte { grid-template-columns: 1fr; }
+  .bo-bild { grid-column: 1; } .bo-text { border-radius: 0; -webkit-mask: none; mask: none; padding: 20px; }
+  .bo-abriss { border-radius: 0 0 16px 16px; border-left: 0; border-top: 3px dashed var(--bg); -webkit-mask: none; mask: none; flex-direction: row; align-items: center; }
+  .bo-abriss svg { width: 44px; height: 44px; }
+  .start-reihe { grid-template-columns: 1fr; }
+  .schnell { gap: 12px; } .foto-kachel { aspect-ratio: 1; } .foto-kachel small { display: none; } .foto-kachel > span { padding: 60px 14px 12px; } .foto-kachel b { font-size: 1.05em; hyphens: auto; -webkit-hyphens: auto; }
+  .karte { min-height: 240px; padding: 32px 20px; } .karte .wort { font-size: 1.7em; }
+  .tipp { padding-left: 62px; }
+}
+
+.bo-felder dt, .bo-felder dd { white-space: nowrap; }
+.bo-felder { gap: 12px 30px; flex-wrap: wrap; }
+.wahl + .klein { margin-top: 14px; }
+.kachel > p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) {
+  .nav-titel { display: none; }
+  #nav a { border-radius: 10px; }
+  .held-text { background: linear-gradient(to top, rgba(10,27,44,.94), rgba(10,27,44,.72) 55%, rgba(10,27,44,0) 92%); }
+}
+
+.so-k.rot { color: #9b1c1c; }
+.sg-mc, .sg-card { border-radius: 14px; }
+@media (max-width: 1000px) { .start-reihe { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .suchfeld input { font-size: 1em; } }
