@@ -3,7 +3,7 @@
 const App = window.App = {};
 
 App.KEY = 'sabine-v1';
-App.VERSION = '0.18.0';
+App.VERSION = '0.19.0';
 App.BEGLEITERIN = 'Emma';
 
 const pad2 = n => String(n).padStart(2, '0');
@@ -24,6 +24,7 @@ App.standard = () => ({
   reisen: [],          // Reisekalender {id, land (ISO), titel, von, bis}
   grund: { datum: '', heute: [], pro: 8 },   // Grundwortschatz: heutiger Tag, seine neuen Wörter, Anzahl pro Tag
   situationen: {},     // Training „Situation“: ID → {n: Versuche, gut: gelungen}
+  claudeWartet: '',    // Tag, an dem ein Auftrag kopiert wurde (Hinweis auf der Startseite)
   pakete: [],          // von ihrem Claude erzeugte Inhalte {id, typ, titel, datum, inhalt}
   gelesen: {},         // Lesen: Artikel-ID → beste Punktzahl
   tage: [],            // Tage mit Training ['JJJJ-MM-TT']

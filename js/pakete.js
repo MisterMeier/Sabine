@@ -8,7 +8,7 @@ const h = App.h;
 const text = (v, max = 600) => typeof v === 'string' && v.trim() && v.length <= max;
 const liste = (v, min = 1) => Array.isArray(v) && v.length >= min;
 const slug = t => String(t).toLowerCase().replace(/[äöüß]/g, c => ({ ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' }[c])).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30) || 'x';
-const NIVEAUS = ['A1', 'A2', 'B1', 'B2'];
+const NIVEAUS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const niveau = (n, std) => NIVEAUS.includes(n) ? n : std;
 const fehler = (wo, was) => { throw new Error(wo + ': ' + was); };
 
@@ -106,16 +106,22 @@ App.pakete = {
 
   // Text (aus dem Chat kopiert) einlesen. Wirft eine verständliche Meldung, wenn etwas nicht stimmt.
   einlesen(roh) {
-    let s = String(roh || '').trim();
-    const m = s.match(/```(?:json)?\s*([\s\S]*?)```/i);   // falls ihr Claude das Paket in einen Codeblock setzt
-    if (m) s = m[1].trim();
-    s = s.replace(/[“”]/g, '"').replace(/[‘’]/g, "'");
-    if (!s) throw new Error('Das Feld ist leer. Kopiere zuerst die Antwort von Claude.');
-    let d;
-    try { d = JSON.parse(s); } catch (e) { throw new Error('Das sieht nicht wie ein vollständiges Paket aus. Bitte kopiere die ganze Antwort von Claude, vom ersten bis zum letzten Zeichen.'); }
+    const ganz = String(roh || '').trim();
+    if (!ganz) throw new Error('Da ist noch nichts. Kopiere zuerst die Antwort von Claude.');
+    if (ganz.startsWith('Du hilfst mir beim Englischlernen')) throw new Error('Das ist noch dein Auftrag, nicht die Antwort. Füge ihn in Claude ein, schicke ihn ab und kopiere dann, was Claude schreibt.');
+    // Kandidaten: jeder Codeblock, dann alles zwischen der ersten { und der letzten }
+    const kand = [...ganz.matchAll(/```[a-z]*\s*([\s\S]*?)```/gi)].map(m => m[1].trim());
+    const i = ganz.indexOf('{'), j = ganz.lastIndexOf('}');
+    if (i >= 0 && j > i) kand.push(ganz.slice(i, j + 1));
+    // Erst unverändert lesen: „Anführungszeichen“ in deutschen Sätzen sind erlaubt. Nur wenn das scheitert, reparieren.
+    const versuche = [t => t, t => t.replace(/,(\s*[}\]])/g, '$1'),
+      t => t.replace(/,(\s*[}\]])/g, '$1').replace(/([{\[,:]\s*)[“”„]/g, '$1"').replace(/[“”](\s*[,:}\]])/g, '"$1')];
+    let d = null;
+    for (const t of kand) { for (const f of versuche) { try { const x = JSON.parse(f(t)); if (x && PRUEFER[x.typ]) { d = x; break; } d = d || x; } catch (e) {} } if (d && PRUEFER[d.typ]) break; }
+    if (!d) throw new Error('Das ist noch kein vollständiges Paket. Tippe in Claude am Kasten mit der Antwort auf „Kopieren“ und versuche es noch einmal.');
     if (!d || typeof d !== 'object' || !PRUEFER[d.typ]) throw new Error('Ich erkenne den Typ nicht. Er muss wortschatz, lesen, grammatik oder video sein.');
     let inhalt;
-    try { inhalt = PRUEFER[d.typ](d); } catch (e) { throw new Error('Da stimmt noch etwas nicht – ' + e.message + '. Sag das deinem Claude, er korrigiert es.'); }
+    try { inhalt = PRUEFER[d.typ](d); } catch (e) { throw Object.assign(new Error('Da stimmt noch etwas nicht. Claude kann es selbst korrigieren.'), { fuerClaude: e.message }); }
     return { typ: d.typ, titel: einzeltitel(d.typ, inhalt), inhalt };
   },
 

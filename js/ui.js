@@ -80,7 +80,10 @@ App.BILD_VON = {
   w: {'cafe': 'z01', 'restaurant': 'z05', 'hotel': 'z02', 'flughafen': 'z03', 'schiff': 'z04', 'sightseeing': 'z06', 'einkaufen': 'z07', 'smalltalk': 'z08', 'bar': 'z20', 'gesundheit': 'z09', 'probleme': 'z10', 'verkehr': 'z17', 'notfall': 'z19', 'redewendungen': 'z08'}, l: {'kreuzfahrt': 'z04', 'hafentag': 'z06'}, g: {'bitten': 'z05', 'indirekt': 'z02', 'passiv': 'z13', 'indirekterede': 'z08', 'zukunft': 'z11', 'perfekt': 'z12'} };
 App.kopfbild = (pfad, ton = 0) => {
   const m = /bilder\/([wlg])-(.+)\.webp$/.exec(pfad);
-  const von = m && (App.BILD_VON[m[1]][m[2]] || (/^lek-(z\d+)$/.exec(m[2]) || [])[1]);
+  // Pakete von Claude haben kein eigenes Foto: immer dasselbe passende Reisefoto je Paket
+  const allg = ['w-verben', 'g-usedto', 'g-gleich', 'w-natur', 'g-relativ', 'start', 'g-thereis'];
+  const eigen = m && m[2].startsWith('p-') && allg[[...m[2]].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7) % allg.length];
+  const von = m && (App.BILD_VON[m[1]][m[2]] || eigen || (/^lek-(z\d+)$/.exec(m[2]) || [])[1]);
   return h('span', { class: 'kopfbild ton' + (ton % 5), style: `background-image:url(${von ? 'bilder/' + von + '.webp' : pfad})`, 'aria-hidden': 'true' });
 };
 

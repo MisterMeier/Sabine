@@ -125,6 +125,8 @@ body[data-seite=start] #inhalt { padding-top: 0; }
 .karte .loesung { font-family: var(--anzeige); }
 .artikel .text-en { font-family: var(--anzeige); }
 
+.schritte { margin: 16px 0; padding-left: 1.6em; } .schritte li { margin-bottom: 10px; padding-left: 6px; } .schritte li::marker { font-family: var(--anzeige); font-weight: 600; color: var(--warm); }
+#antwort { margin-top: 24px; }
 /* Mehr */
 .mehr-reihe { display: grid; grid-template-columns: 1fr 1.6em; align-items: center; gap: 4px 16px; padding: 20px 24px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--rand); }
 .mehr-reihe:last-child { border-bottom: 0; }
@@ -184,3 +186,6 @@ body[data-seite=start] #inhalt { padding-top: 0; }
 .sg-mc, .sg-card { border-radius: 14px; }
 @media (max-width: 1000px) { .start-reihe { grid-template-columns: 1fr; } }
 @media (max-width: 700px) { .suchfeld input { font-size: 1em; } }
+
+#kopf h1 { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 700px) { #kopf h1 { font-size: 1.5em; } }

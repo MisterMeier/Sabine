@@ -1,7 +1,7 @@
 // Offline zuerst: Alles kommt sofort aus dem Zwischenspeicher, auch bei schlechtem Netz auf dem Schiff.
 // Eine neue VERSION lädt im Hintergrund alles frisch und gilt beim nächsten Öffnen.
 // Bei jeder Lieferung VERSION erhöhen. Neue Dateien in DATEIEN eintragen.
-const VERSION = 'sabine-0.18.0';
+const VERSION = 'sabine-0.19.0';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/spiele.css', 'css/edel.css', 'fonts/lora-latin.woff', 'js/nachschlagen.js', 'js/spiele-motor.js', 'js/spiele.js', 'js/klassiker.js', 'daten/unregelmaessige-verben.txt', 'fonts/fonts.css', 'fonts/baloo2-latin-1.woff2', 'fonts/baloo2-latin-ext-0.woff2', 'fonts/nunito-latin-3.woff2', 'fonts/nunito-latin-ext-2.woff2',
   'js/speicher.js', 'js/ui.js', 'js/karteikasten.js', 'js/sprechen.js', 'js/sicherung.js', 'js/training.js',

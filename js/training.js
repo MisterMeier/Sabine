@@ -34,7 +34,7 @@ async function planen(kurz) {
   // Neues: eigene Wörter und Sätze aus Lektionen und Themen bekommen bis zur Hälfte der Plätze, der Rest ist Grundwortschatz
   const eigeneNeu = neu.filter(k => k.eigen), lektionNeu = neu.filter(k => /^p?lek|^lek-/.test(k.id)), grundNeu = neu.filter(k => heutige.has(k.id));
   const themenNeu = neu.filter(k => !k.eigen && !heutige.has(k.id) && !lektionNeu.includes(k));
-  const vorne = [...eigeneNeu.slice().reverse(), ...lektionNeu, ...themenNeu];
+  const vorne = [...eigeneNeu.slice().reverse(), ...themenNeu.filter(k => k.id.startsWith('p-')), ...lektionNeu, ...themenNeu.filter(k => !k.id.startsWith('p-'))];
   const nThema = Math.min(vorne.length, Math.max(Math.ceil(maxNeu / 2), maxNeu - grundNeu.length));
   const neueHeute = [...vorne.slice(0, nThema), ...grundNeu.slice(0, maxNeu - nThema)];
   const wdh = App.mischen(faellig.slice(0, maxGesamt - neueHeute.length));

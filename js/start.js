@@ -87,6 +87,7 @@ async function startseite(el) {
           h('a', { class: 'knopf haupt gross', href: '#training' }, 'Heute üben: 12 Minuten'),
           h('a', { class: 'knopf zweit', href: '#training/kurz' }, 'Wenig Zeit: 5 Minuten')))),
     erinnerung,
+    App.S.claudeWartet === App.todayISO() ? h('div', { class: 'kachel treffer-karte' }, h('div', { class: 'txt' }, h('h3', { style: 'margin:0' }, 'Hat dein Claude geantwortet?'), h('p', { style: 'margin:0' }, 'Kopiere die Antwort und hol sie in die App.')), h('a', { class: 'knopf zweit', href: '#mehr/claude' }, 'Antwort einfügen')) : null,
     !App.S.tage.length ? App.tipp(h('span', null, 'Wenn du magst, lies zuerst ', h('a', { href: '#mehr/anfang' }, 'So fängst du an'), '.')) : null,
     weiter ? h('a', { class: 'bordkarte', href: '#lektion/' + weiter.id },
       h('span', { class: 'bo-bild', style: `background-image:url(${weiter.bild})`, 'aria-hidden': 'true' }),
